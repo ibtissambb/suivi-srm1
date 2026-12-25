@@ -1,0 +1,1514 @@
+{
+ "fiches": [
+  {
+   "id": "fondements-01",
+   "titre": "Le programme de fondements du droit",
+   "sections": [
+    {
+     "titre": "Introduction",
+     "texte": "L'importance de la quête du savoir. La présentation de la matière. La biographie de l'imam al-Juwaynī et son ouvrage.",
+     "ref": "Document « Programme de 1re année », p. 1"
+    },
+    {
+     "titre": "Première partie d'al-Waraqāt : les dix sections",
+     "texte": "1. La définition des fondements du droit.\n2. La norme légale (al-ḥukm šar'ī) et ses catégories.\n3. La science ('ilm), ses types et les moyens de l'acquérir.\n4. Les chapitres des fondements du droit et les divisions du discours.\n5. Le sens propre (ḥaqīqah) et le sens figuré (majāz).\n6. L'injonction (amr) et la prohibition (nahy).\n7. Le général ('ām) et le particulier (khāṣ).\n8. L'équivoque (mujmal) et le clarifié (mubayyan).\n9. L'apparent (ẓāhir) et l'interprété (mu'awwal).\n10. Les actes du Prophète ﷺ (al-af'āl).",
+     "ref": "Document « Programme de 1re année », p. 1"
+    },
+    {
+     "titre": "Où en est-on ?",
+     "texte": "Au 15 décembre, le cours en est au sens propre et au sens figuré, donc à la section 5. Les documents des sections 6 à 10 n'ont pas encore été reçus.",
+     "ref": "Résumé IA du 15 décembre 2026, points 1 à 8"
+    }
+   ]
+  },
+  {
+   "id": "fondements-02",
+   "titre": "L'importance de la quête du savoir",
+   "sections": [
+    {
+     "titre": "Une aspiration noble",
+     "texte": "Elle approfondit la foi et permet de remplir ses devoirs envers Allah. Ce n'est pas une simple accumulation de connaissances.",
+     "ref": "Document « Importance de la quête du savoir », p. 1"
+    },
+    {
+     "titre": "La première révélation",
+     "texte": "« Lis, au nom de ton Seigneur qui a créé » (al-'Alaq, 1-5) : une prescription de lire.\n« Seigneur donne-moi encore plus de savoir » (Ṭaha, 114).",
+     "ref": "Document « Importance de la quête du savoir », p. 1"
+    },
+    {
+     "titre": "Les héritiers des Prophètes",
+     "texte": "Hadith d'Abû ad-Dardâ' : qui emprunte une voie à la recherche d'un savoir, Allah lui facilite une voie vers le Paradis. Les savants sont les héritiers des Prophètes, qui n'ont légué que le savoir.",
+     "ref": "Document « Importance de la quête du savoir », p. 1 à 2"
+    },
+    {
+     "titre": "L'intention",
+     "texte": "Elle doit être sincère. Un hadith d'Abu Hurayra parle d'un homme qui a étudié pour qu'on dise de lui : « C'est un savant », et qui est jeté au Feu.",
+     "ref": "Document « Importance de la quête du savoir », p. 2"
+    },
+    {
+     "titre": "La mise en pratique",
+     "texte": "Le but est de mieux adorer Allah (Aḏ-ḏāriyāt, 56).\nAl-Ḫatīb al-Baġdādī : le savoir est comme un arbre, et l'action est le fruit de cet arbre.",
+     "ref": "Document « Importance de la quête du savoir », p. 2 à 3"
+    },
+    {
+     "titre": "Le comportement",
+     "texte": "Bon comportement, patience, persévérance et invocation.",
+     "ref": "Document « Importance de la quête du savoir », p. 3"
+    }
+   ],
+   "date": "vu le 8 septembre"
+  },
+  {
+   "id": "fondements-03",
+   "titre": "Que sont les fondements du droit ?",
+   "sections": [
+    {
+     "titre": "Le rôle de cette science ('ilm uṣūl al-fiqh)",
+     "texte": "La science sur laquelle le droit est établi et construit. Elle :\n1. détermine les sources (adila) des normes : Coran, Sunnah, consensus (ijmā'), analogie (qiyās) ;\n2. précise leurs conditions d'acceptation et le raisonnement pour les comprendre ;\n3. donne les conditions du muǧtahid, celui qui est apte à déduire des normes.",
+     "ref": "Document « Présentation des fondements du droit », p. 1"
+    },
+    {
+     "titre": "Une science-outil",
+     "texte": "Une science théorique avec un objectif pratique. Elle est l'outil pour accéder à une « science finalité » : le droit (fiqh).",
+     "ref": "Document « Présentation des fondements du droit », p. 1"
+    }
+   ],
+   "date": "vu le 8 et le 15 septembre"
+  },
+  {
+   "id": "fondements-04",
+   "titre": "La genèse des fondements du droit",
+   "sections": [
+    {
+     "titre": "Avant l'imam Šāfi'ī",
+     "texte": "Les juristes parmi les compagnons et leurs disciples utilisaient déjà les fondements de manière instinctive, comme le montrent leurs avis.",
+     "ref": "Document « Présentation des fondements du droit », p. 1"
+    },
+    {
+     "titre": "Al-Risālah",
+     "texte": "L'imam Šāfi'ī est considéré comme le précurseur. Il retranscrit cette connaissance, débat des questions de son époque et définit une méthodologie de l'iǧtihād.",
+     "ref": "Document « Présentation des fondements du droit », p. 1"
+    },
+    {
+     "titre": "Les quatre imams",
+     "texte": "Šāfi'ī est le seul à expliciter les fondements de son maḏhab. Pour Abu Ḥanifah, Malik et Ahmed Ibn Ḥanbal, leurs disciples les ont déduits de leurs textes et avis.",
+     "ref": "Document « Présentation des fondements du droit », p. 1"
+    }
+   ],
+   "date": "vu le 15 et le 22 septembre"
+  },
+  {
+   "id": "fondements-05",
+   "titre": "Les trois approches des fondements du droit",
+   "sections": [
+    {
+     "titre": "La méthode des théologiens, ou des šāfi'ites",
+     "texte": "Ṭarīqat al-mutakallimīn. Purement théorique, sans forcément tenir compte des avis des juristes. Peu d'exemples concrets.\nLivres : al-Taqrīb wa al-Iršād de Bāqilānī, al-Burhān de Juwaynī, al-Mu'tamad d'Abu Husayn al-Baṣrī, Rawdat al-nāẓir d'Ibn Qudāma.",
+     "ref": "Document « Présentation des fondements du droit », p. 2"
+    },
+    {
+     "titre": "La méthode des juristes, ou des hanafites",
+     "texte": "Ṭarīqat al-fuqahā'. Elle part des résultats du travail des juristes, avec beaucoup d'exemples et de cas.\nLivres : Kitāb Uṣul d'al-Saraḫsī, Kitāb al-Uṣul d'al-Ǧaṣāṣ.",
+     "ref": "Document « Présentation des fondements du droit », p. 2"
+    },
+    {
+     "titre": "La méthode de synthèse",
+     "texte": "Ṭarīqat al-jam'. Elle réunit les qualités des deux et montre que certaines règles théoriques ne sont pas applicables. Les savants contemporains la valorisent.\nLivres : al-Tahrīr d'Ibn al-Humām, Ǧam' al-Ǧawāmi' de Subkī.",
+     "ref": "Document « Présentation des fondements du droit », p. 2"
+    }
+   ],
+   "date": "vu le 15 et le 22 septembre"
+  },
+  {
+   "id": "fondements-06",
+   "titre": "L'imam al-Juwaynī",
+   "sections": [
+    {
+     "titre": "Son nom",
+     "texte": "Abd al-Malik b. 'Abdillāh b. Yūsuf al-Juwaynī al-Naysābūrī. Surnoms : Abu al-Ma'ālī, Diyâ' al-Dîn, Fakhr al-Dîn.",
+     "ref": "Document « Biographie de l'imam al-Juwaynī », p. 1"
+    },
+    {
+     "titre": "Sa naissance",
+     "texte": "Le 18 Muharram 419 (1028), à Naysābūr, dans le Khurasān. Son père est né à Juwayn, d'où son nom.",
+     "ref": "Document « Biographie de l'imam al-Juwaynī », p. 1"
+    },
+    {
+     "titre": "Sa formation",
+     "texte": "Une famille de savants. Son père, juriste, exégète et homme de littérature, lui enseigne les sciences religieuses. À vingt ans, il enseigne dans l'école de son père.",
+     "ref": "Document « Biographie de l'imam al-Juwaynī », p. 1"
+    },
+    {
+     "titre": "« L'imam des deux lieux saints »",
+     "texte": "En 446, il part à Bagdad, puis quatre ans dans le Hijāz, entre la Mecque et Médine, pour l'enseignement et la fatwa. À son retour, on construit pour lui al-Madrasa al-Niẓāmiya.",
+     "ref": "Document « Biographie de l'imam al-Juwaynī », p. 1"
+    },
+    {
+     "titre": "Ses professeurs",
+     "texte": "Abū Na'īm al-Aṣfahānī (hadith), al-Qādī Husayn al-Marwaḏî (maître des juristes shafi'ites du Khorassan), Abū al-Qāsim al-Isfarāyīnī (juriste et théologien).",
+     "ref": "Document « Biographie de l'imam al-Juwaynī », p. 2"
+    },
+    {
+     "titre": "Ses élèves",
+     "texte": "Abū Ḥāmid al-Ġazālī, auteur d'al-Mustasfā. Ilkiyā al-Harrasī, juriste et exégète.",
+     "ref": "Document « Biographie de l'imam al-Juwaynī », p. 2"
+    },
+    {
+     "titre": "Ses œuvres",
+     "texte": "Croyance : al-Šāmil, al-'Aqīda al-Niẓāmiya. Droit : Nihāyat al-Maṭlab. Fondements du droit : al-Talḫīṣ, al-Burhān, al-Waraqāt.",
+     "ref": "Document « Biographie de l'imam al-Juwaynī », p. 2"
+    },
+    {
+     "titre": "Sa mort",
+     "texte": "À Buštaniqāl, près de Naysābūr, en 478 (1085).",
+     "ref": "Document « Biographie de l'imam al-Juwaynī », p. 2"
+    },
+    {
+     "titre": "À vérifier : al-Isfarāyīnī",
+     "texte": "Le document cite Abū al-Qāsim al-Isfarāyīnī. Le résumé IA cite Abū Isḥāq al-Isfarāyīnī.",
+     "ref": "Document « Biographie de l'imam al-Juwaynī », p. 2 ; résumé IA du 22 septembre 2026, point 6"
+    },
+    {
+     "titre": "À vérifier : une date",
+     "texte": "Le document fait mourir Abū Na'īm en 403, alors que son élève al-Juwaynī naît en 419.",
+     "ref": "Document « Biographie de l'imam al-Juwaynī », p. 1 à 2"
+    }
+   ],
+   "date": "vu le 22 septembre"
+  },
+  {
+   "id": "fondements-07",
+   "titre": "Al-Waraqāt : uṣūl, far' et fiqh",
+   "sections": [
+    {
+     "titre": "Le titre",
+     "texte": "Des feuillets (waraqāt) qui incluent la connaissance de chapitres des uṣūl al-fiqh.",
+     "ref": "Document « 1. Introduction de Al-Waraqāt », p. 2"
+    },
+    {
+     "titre": "Une expression en deux éléments",
+     "texte": "Uṣūl (fondements) et fiqh (droit).",
+     "ref": "Document « 1. Introduction de Al-Waraqāt », p. 2"
+    },
+    {
+     "titre": "L'aṣl",
+     "texte": "« L'aṣl (fondement) est ce sur quoi autre chose est bâti. »",
+     "ref": "Document « 1. Introduction de Al-Waraqāt », p. 3"
+    },
+    {
+     "titre": "Le far'",
+     "texte": "« Le farʿ (ramification) est ce qui est bâti sur autre chose. »",
+     "ref": "Document « 1. Introduction de Al-Waraqāt », p. 3"
+    },
+    {
+     "titre": "Le fiqh",
+     "texte": "« Le fiqh est la connaissance des normes légales (aḥkām šarʿiyya) dont la voie d'accès est l'iǧtihād. »",
+     "ref": "Document « 1. Introduction de Al-Waraqāt », p. 3"
+    }
+   ],
+   "date": "vu le 22 et le 29 septembre"
+  },
+  {
+   "id": "fondements-08",
+   "titre": "Al-Waraqāt : les sept normes légales",
+   "sections": [
+    {
+     "titre": "1. L'obligatoire (wājib)",
+     "texte": "Accompli : récompensé. Délaissé : sanctionné.",
+     "ref": "Document « 2. Définition de la norme légale », p. 2"
+    },
+    {
+     "titre": "2. Le recommandé (mandūb)",
+     "texte": "Accompli : récompensé. Délaissé : non sanctionné.",
+     "ref": "Document « 2. Définition de la norme légale », p. 2"
+    },
+    {
+     "titre": "3. Le loisible (mubāḥ)",
+     "texte": "Accompli : non récompensé. Délaissé : non sanctionné.",
+     "ref": "Document « 2. Définition de la norme légale », p. 2"
+    },
+    {
+     "titre": "4. L'interdit (maḥẓūr)",
+     "texte": "Délaissé : récompensé. Accompli : sanctionné.",
+     "ref": "Document « 2. Définition de la norme légale », p. 2"
+    },
+    {
+     "titre": "5. Le désapprouvé (makrūh)",
+     "texte": "Délaissé : récompensé. Accompli : non sanctionné.",
+     "ref": "Document « 2. Définition de la norme légale », p. 2"
+    },
+    {
+     "titre": "6. Le valide (ṣaḥīḥ)",
+     "texte": "« Ce dont dépend l'effectivité de l'acte et qui est pris en considération. »",
+     "ref": "Document « 2. Définition de la norme légale », p. 2"
+    },
+    {
+     "titre": "7. Le nul (bāṭil)",
+     "texte": "« Ce dont l'effectivité ne dépend pas et n'est pas pris en considération. »",
+     "ref": "Document « 2. Définition de la norme légale », p. 2"
+    }
+   ],
+   "date": "vu le 29 septembre, le 6 et le 13 octobre"
+  },
+  {
+   "id": "fondements-09",
+   "titre": "Al-Waraqāt : la science et l'ignorance",
+   "sections": [
+    {
+     "titre": "Le fiqh et la science",
+     "texte": "« Le fiqh a un sens plus particulier que la science ('ilm). »",
+     "ref": "Document « 3. Définition de la science », p. 2"
+    },
+    {
+     "titre": "La science ('ilm)",
+     "texte": "« La connaissance (maʿrifa) de la chose connaissable (maʿlūm) telle qu'elle est réellement. »",
+     "ref": "Document « 3. Définition de la science », p. 2"
+    },
+    {
+     "titre": "L'ignorance (ǧahl)",
+     "texte": "« Le fait de concevoir la chose autrement qu'elle n'est en réalité. »",
+     "ref": "Document « 3. Définition de la science », p. 2"
+    },
+    {
+     "titre": "La science nécessaire (ʿilm ḍarūrī)",
+     "texte": "Elle ne résulte ni d'un examen rationnel ni d'une inférence. Elle vient des cinq sens (l'ouïe, la vue, l'odorat, le goût, le toucher) ou du tawātur.",
+     "ref": "Document « 3. Définition de la science », p. 2"
+    },
+    {
+     "titre": "La science acquise (ʿilm muktasab)",
+     "texte": "Elle résulte d'un examen rationnel et d'une inférence.",
+     "ref": "Document « 3. Définition de la science », p. 2"
+    }
+   ],
+   "date": "vu le 20 octobre et le 3 novembre"
+  },
+  {
+   "id": "fondements-10",
+   "titre": "Al-Waraqāt : examen, inférence, preuve, probabilité et doute",
+   "sections": [
+    {
+     "titre": "L'examen rationnel (naẓar)",
+     "texte": "« La réflexion sur la situation de la chose examinée. »",
+     "ref": "Document « 3. Définition de la science », p. 2"
+    },
+    {
+     "titre": "L'inférence (istidlāl)",
+     "texte": "« La recherche de preuves (adillah). »",
+     "ref": "Document « 3. Définition de la science », p. 2"
+    },
+    {
+     "titre": "La preuve (dalīl)",
+     "texte": "« Ce qui conduit à l'objet recherché. »",
+     "ref": "Document « 3. Définition de la science », p. 2"
+    },
+    {
+     "titre": "La probabilité (ẓann)",
+     "texte": "Envisager deux éventualités dont l'une est plus apparente que l'autre.",
+     "ref": "Document « 3. Définition de la science », p. 2"
+    },
+    {
+     "titre": "Le doute (šakk)",
+     "texte": "Envisager deux éventualités sans qu'aucune n'ait l'avantage sur l'autre.",
+     "ref": "Document « 3. Définition de la science », p. 2"
+    }
+   ],
+   "date": "vu le 3, le 10 et le 17 novembre"
+  },
+  {
+   "id": "fondements-11",
+   "titre": "Al-Waraqāt : définition et chapitres des fondements du droit",
+   "sections": [
+    {
+     "titre": "La définition",
+     "texte": "« Les voies (ṭuruq) [qui mènent au droit, c'est-à-dire ses preuves] envisagées de manière globale et la manière d'inférer (istidlāl) à partir d'elles. »",
+     "ref": "Document « 4. Les chapitres des fondements du droit », p. 1"
+    },
+    {
+     "titre": "« La manière d'inférer »",
+     "texte": "La hiérarchie des preuves selon leur préséance et leur subsidiarité, et ce qui en découle de règles propres aux muǧtahidūn.",
+     "ref": "Document « 4. Les chapitres des fondements du droit », p. 1"
+    },
+    {
+     "titre": "Les quatorze chapitres",
+     "texte": "1. Les divisions du discours.\n2. L'injonction et la prohibition.\n3. Le général et le particulier.\n4. L'équivoque et le clarifié.\n5. L'apparent et l'interprété.\n6. Les actes du Prophète ﷺ.\n7. L'abrogeant (nāsiḫ) et l'abrogé (mansūḫ).\n8. L'unanimité (iǧmāʿ).\n9. Les informations traditionnelles (aḫbār).\n10. L'analogie (qiyās).\n11. L'interdiction (ḥaẓr) et la loisibilité (ibāḥa).\n12. La hiérarchie des preuves.\n13. Les qualités du muftī et du mustaftī.\n14. Les règles propres aux muǧtahidūn.",
+     "ref": "Document « 4. Les chapitres des fondements du droit », p. 2"
+    }
+   ],
+   "date": "vu le 24 novembre et le 1er décembre"
+  },
+  {
+   "id": "fondements-12",
+   "titre": "Al-Waraqāt : les divisions du discours",
+   "sections": [
+    {
+     "titre": "La composition minimale",
+     "texte": "Deux noms.\nUn nom et un verbe.\nUn verbe et une particule (ḥarf).\nUn nom et une particule.",
+     "ref": "Document « 5. Les divisions du discours », p. 2"
+    },
+    {
+     "titre": "Première division",
+     "texte": "L'injonction (amr), la prohibition (nahy), l'information (ḫabar), l'interrogation (istiḫbār).",
+     "ref": "Document « 5. Les divisions du discours », p. 2"
+    },
+    {
+     "titre": "Également",
+     "texte": "Le souhait (tamannī), la proposition (ʿarḍ), le serment (qasam).",
+     "ref": "Document « 5. Les divisions du discours », p. 2"
+    },
+    {
+     "titre": "D'un autre point de vue",
+     "texte": "Le sens propre (ḥaqīqa) et le sens figuré (maǧāz).",
+     "ref": "Document « 5. Les divisions du discours », p. 2"
+    }
+   ],
+   "date": "vu le 1er et le 8 décembre"
+  },
+  {
+   "id": "fondements-13",
+   "titre": "Al-Waraqāt : le sens propre et le sens figuré",
+   "sections": [
+    {
+     "titre": "Le sens propre (ḥaqīqa)",
+     "texte": "« Ce qui reste conforme à son sens institué (mawḍūʿ). »\nCertains disent : ce qui est employé de manière conventionnelle par les locuteurs.",
+     "ref": "Document « 5. Les divisions du discours », p. 2"
+    },
+    {
+     "titre": "Ses trois types",
+     "texte": "Linguistique (luġawiyya), légal (šarʿiyya), usuel (ʿurfiyya).",
+     "ref": "Document « 5. Les divisions du discours », p. 2"
+    },
+    {
+     "titre": "Le sens figuré (maǧāz)",
+     "texte": "« Celui par lequel on dépasse le sens institué. »",
+     "ref": "Document « 5. Les divisions du discours », p. 2"
+    },
+    {
+     "titre": "Par explétion (ziyāda)",
+     "texte": "« Il n'y a rien qui Lui soit semblable », littéralement « comme Son semblable » (42 : 11).",
+     "ref": "Document « 5. Les divisions du discours », p. 2 à 3"
+    },
+    {
+     "titre": "Par ellipse (nuqṣān)",
+     "texte": "« Et interroge la ville », sous-entendu : les habitants de la ville (12 : 82).",
+     "ref": "Document « 5. Les divisions du discours », p. 2 à 3"
+    },
+    {
+     "titre": "Par translation (naql)",
+     "texte": "Le mot ġāʾiṭ, un terrain creux, employé pour l'excrément humain.",
+     "ref": "Document « 5. Les divisions du discours », p. 2 à 3"
+    },
+    {
+     "titre": "Par métaphore (isti'āra)",
+     "texte": "« Un mur qui voulait s'écrouler » (18 : 77).",
+     "ref": "Document « 5. Les divisions du discours », p. 2 à 3"
+    }
+   ],
+   "date": "vu le 8 et le 15 décembre"
+  },
+  {
+   "id": "fondements-14",
+   "titre": "Lire la transcription de l'arabe",
+   "sections": [
+    {
+     "titre": "Les lettres à connaître",
+     "texte": "ṯ : Ṯā, comme le th anglais. ǧ : Jīm. ḥ : ḥā. ḫ : Ḫā. ḏ : Ḏāl. š : Šīn. ġ : Ġayn. q : Qāf. ʿ : ʿayn. ' : Hamza.\nṣ, ḍ, ṭ, ẓ : lettres avec un point en dessous.",
+     "ref": "Document « Tableau de transcription », p. 1"
+    },
+    {
+     "titre": "Les voyelles longues",
+     "texte": "ā, ī, û.",
+     "ref": "Document « Tableau de transcription », p. 1"
+    },
+    {
+     "titre": "Des exemples",
+     "texte": "Mohamed : Muḥammad. Omar : ʿUmar. Ibrahim : Ibrāhīm.",
+     "ref": "Document « Tableau de transcription », p. 2"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-01",
+   "origine": "ia",
+   "titre": "Introduction aux fondements du droit",
+   "date": "cours du 8 septembre 2026",
+   "sections": [
+    {
+     "titre": "La quête du savoir",
+     "texte": "Un acte d'adoration, l'héritage des prophètes, et un moyen de connaître ses devoirs et de pratiquer.",
+     "ref": "Résumé IA du 8 septembre 2026, point 1"
+    },
+    {
+     "titre": "Les trois dimensions du message",
+     "texte": "La croyance, qui repose sur la certitude. La loi révélée, qui donne un statut à chaque acte. La spiritualité, le travail du cœur.\nLes fondements du droit se situent dans la deuxième.",
+     "ref": "Résumé IA du 8 septembre 2026, point 2"
+    },
+    {
+     "titre": "Des sources aux règles",
+     "texte": "Le Coran et la Sunnah indiquent les règles. Il faut étudier les textes, les comprendre et en déduire les normes : c'est l'ijtihād.",
+     "ref": "Résumé IA du 8 septembre 2026, point 3"
+    },
+    {
+     "titre": "Les deux bases",
+     "texte": "La croyance et la langue arabe. Le droit est le résultat, pas une source des fondements.",
+     "ref": "Résumé IA du 8 septembre 2026, point 4"
+    },
+    {
+     "titre": "Les trois fonctions",
+     "texte": "1. Déterminer les sources : Coran, Sunnah, ijmāʿ, qiyās. D'autres sont discutées, comme l'avis des compagnons ou la pratique de Médine.\n2. Déterminer comment les utiliser.\n3. Fixer les conditions de l'ijtihād et du mujtahid.",
+     "ref": "Résumé IA du 8 septembre 2026, point 5"
+    },
+    {
+     "titre": "Science-outil et science de finalité",
+     "texte": "Le fiqh est étudié pour connaître les jugements et les pratiquer. Les fondements du droit sont l'outil pour y accéder.",
+     "ref": "Résumé IA du 8 septembre 2026, point 6"
+    },
+    {
+     "titre": "Les situations nouvelles",
+     "texte": "Les sources ne changent pas. La méthode permet de savoir d'où tirer la règle, comment, et qui peut le faire.",
+     "ref": "Résumé IA du 8 septembre 2026, point 7"
+    },
+    {
+     "titre": "Certitude et divergence",
+     "texte": "Pas de divergence sur ce qui est certain. Elle est possible quand plusieurs compréhensions sont admises.\nSans les outils nécessaires, on suit un savant compétent en qui on a confiance.",
+     "ref": "Résumé IA du 8 septembre 2026, point 8"
+    },
+    {
+     "titre": "Exemple : le vin et la bière",
+     "texte": "La bière reçoit le jugement du vin, car elle partage le même critère : l'ivresse. C'est le qiyās.",
+     "ref": "Résumé IA du 8 septembre 2026, exemples"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-02",
+   "origine": "ia",
+   "titre": "Fonctions, genèse et méthodes d'étude",
+   "date": "cours du 15 septembre 2026",
+   "sections": [
+    {
+     "titre": "Une science-outil",
+     "texte": "Déterminer les sources, savoir les utiliser, analyser les textes, et savoir qui peut déduire les normes.",
+     "ref": "Résumé IA du 15 septembre 2026, point 1"
+    },
+    {
+     "titre": "Les quatre sources en accord",
+     "texte": "Le Coran, la Sunnah, l'ijmāʿ (unanimité), le qiyās (analogie).",
+     "ref": "Résumé IA du 15 septembre 2026, point 2"
+    },
+    {
+     "titre": "L'indication des textes (dalāla)",
+     "texte": "Obligation, interdiction, recommandation ou permission ? Portée générale ou limitée ? Quelles conditions ?",
+     "ref": "Résumé IA du 15 septembre 2026, point 3"
+    },
+    {
+     "titre": "Avant al-Shāfiʿī",
+     "texte": "Les Compagnons et leurs successeurs pratiquaient déjà l'ijtihād avec une méthode, sans ouvrage structuré.",
+     "ref": "Résumé IA du 15 septembre 2026, point 4"
+    },
+    {
+     "titre": "L'imam al-Shāfiʿī",
+     "texte": "Présenté comme le premier à compiler les fondements, dans al-Risāla. L'ancienne version, puis la nouvelle écrite en Égypte, celle qui nous est parvenue.",
+     "ref": "Résumé IA du 15 septembre 2026, point 5"
+    },
+    {
+     "titre": "Pourquoi théoriser ?",
+     "texte": "L'expansion du monde musulman, de nouvelles questions, l'éloignement de l'époque du Prophète ﷺ, le besoin de vérifier les transmissions et les avis.",
+     "ref": "Résumé IA du 15 septembre 2026, point 6"
+    },
+    {
+     "titre": "Les quatre écoles",
+     "texte": "Seul al-Shāfiʿī a écrit lui-même ses fondements. Pour les autres imams, leurs disciples les ont déduits.",
+     "ref": "Résumé IA du 15 septembre 2026, point 7"
+    },
+    {
+     "titre": "Les trois méthodes",
+     "texte": "Celle des théologiens, ou de la majorité : théorique, les règles d'abord.\nCelle des juristes, associée aux hanafites : elle part des avis et de la pratique.\nCelle de synthèse : elle réunit les deux.",
+     "ref": "Résumé IA du 15 septembre 2026, points 8 et 9"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-03",
+   "origine": "ia",
+   "titre": "Al-Juwaynī et l'introduction aux Waraqāt",
+   "date": "cours du 22 septembre 2026",
+   "sections": [
+    {
+     "titre": "Deux méthodes à nuancer",
+     "texte": "La méthode des juristes (ṭarīqat al-fuqahāʾ) est plutôt pratique. Celle des théologiens (ṭarīqat al-mutakallimīn) est plutôt théorique. L'une prédomine sans exclure l'autre.\nṬarīqat al-jamʿ réunit les deux.",
+     "ref": "Résumé IA du 22 septembre 2026, points 2 et 3"
+    },
+    {
+     "titre": "Juriste et théologien",
+     "texte": "Le juriste s'intéresse surtout au fiqh, le théologien à la croyance (ʿaqīda).",
+     "ref": "Résumé IA du 22 septembre 2026, point 4"
+    },
+    {
+     "titre": "L'imam al-Juwaynī",
+     "texte": "ʿAbd al-Malik ibn ʿAbd Allāh al-Juwaynī, surnommé Imām al-Ḥaramayn, « l'imam des deux lieux saints ».\nNé le 18 Muḥarram 419 (1028), dans la région de Nīsābūr. Mort en 478 (1085).\nUne école, la madrasa Niẓāmiyya, est construite pour lui à Nīsābūr.",
+     "ref": "Résumé IA du 22 septembre 2026, point 5"
+    },
+    {
+     "titre": "Maîtres et élèves",
+     "texte": "Maîtres : son père, juriste shāfiʿite et exégète, et Abū Isḥāq al-Isfarāyīnī, entre autres. Le document du cours cite Abū al-Qāsim al-Isfarāyīnī (Biographie, p. 2).\nÉlèves : al-Ghazālī, al-Kiyā al-Harrāsī, entre autres.",
+     "ref": "Résumé IA du 22 septembre 2026, point 6"
+    },
+    {
+     "titre": "Ses ouvrages",
+     "texte": "Environ une trentaine : Nihāyat al-maṭlab (droit shāfiʿite), al-Burhān, al-Talkhīṣ, al-Irshād, al-Waraqāt.",
+     "ref": "Résumé IA du 22 septembre 2026, point 7"
+    },
+    {
+     "titre": "Les Waraqāt",
+     "texte": "« Les feuillets » : un ouvrage court, sélectif, pour débuter, souvent commenté. Son attribution à al-Juwaynī est discutée, mais cet avis est minoritaire.",
+     "ref": "Résumé IA du 22 septembre 2026, point 8"
+    },
+    {
+     "titre": "Aṣl et farʿ",
+     "texte": "Aṣl : le fondement, ce sur quoi une autre chose est construite. Farʿ : la ramification, ce qui est construit dessus.",
+     "ref": "Résumé IA du 22 septembre 2026, point 8"
+    },
+    {
+     "titre": "Fiqh et ijtihād",
+     "texte": "Fiqh : la connaissance des normes juridiques dont la voie d'accès est l'ijtihād.\nIjtihād : l'effort du juriste pour examiner les preuves et en déduire une norme.",
+     "ref": "Résumé IA du 22 septembre 2026, point 8"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-04",
+   "origine": "ia",
+   "titre": "Uṣūl, fiqh et types de normes",
+   "date": "cours du 29 septembre 2026",
+   "sections": [
+    {
+     "titre": "Les sens du mot uṣūl",
+     "texte": "Les fondements d'une science, ceux de la religion (ʿaqīda), la base d'une analogie, ou l'état originel d'une chose avant tout texte.\nFurūʿ : les ramifications.",
+     "ref": "Résumé IA du 29 septembre 2026, point 2"
+    },
+    {
+     "titre": "Le fiqh",
+     "texte": "Dans la langue : la compréhension profonde. Sens technique : la connaissance des normes légales dont la voie d'accès est l'ijtihād.\nLe Coran, la Sunnah, l'ijmāʿ et le qiyās sont des sources, pas des normes.",
+     "ref": "Résumé IA du 29 septembre 2026, point 3"
+    },
+    {
+     "titre": "Trois types de normes",
+     "texte": "Légales : leur source est la révélation.\nHabituelles : établies par l'expérience, avec des exceptions possibles. Le feu brûle, mais il n'a pas brûlé Ibrāhīm.\nRationnelles : établies par la logique, sans exception. On ne peut pas être debout et assis en même temps.",
+     "ref": "Résumé IA du 29 septembre 2026, point 4"
+    },
+    {
+     "titre": "Chacune son domaine",
+     "texte": "Une norme légale ne se déduit pas seulement de la raison ou de l'habitude.",
+     "ref": "Résumé IA du 29 septembre 2026, point 5"
+    },
+    {
+     "titre": "L'ijtihād",
+     "texte": "« Effort de déduction » est jugé plus précis que « interprétation ». La déduction part toujours d'une preuve.",
+     "ref": "Résumé IA du 29 septembre 2026, point 6"
+    },
+    {
+     "titre": "Les sept catégories",
+     "texte": "L'obligatoire, le recommandé, le loisible, l'interdit, le désapprouvé, le valide et le nul.\nLe résumé compte quatre normes prescriptives et deux normes de statut, soit six sur sept. Celui du 13 octobre compte cinq normes prescriptives. Le document du cours en liste bien sept (Définition de la norme légale, p. 2).",
+     "ref": "Résumé IA du 29 septembre 2026, point 7"
+    },
+    {
+     "titre": "La norme légale",
+     "texte": "« L'énoncé divin relatif aux actions des personnes responsables, qu'il s'agisse de prescription, de choix ou de statut. »",
+     "ref": "Résumé IA du 29 septembre 2026, point 8"
+    },
+    {
+     "titre": "La personne responsable (mukallaf)",
+     "texte": "Pubère, douée de raison, et ayant reçu le message.",
+     "ref": "Résumé IA du 29 septembre 2026, point 8"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-05",
+   "origine": "ia",
+   "titre": "La norme légale et ses catégories",
+   "date": "cours du 6 octobre 2026",
+   "sections": [
+    {
+     "titre": "Les cinq catégories",
+     "texte": "L'obligatoire (wājib) : demande impérative d'accomplir.\nLe recommandé (mandūb) : demande non impérative d'accomplir.\nL'interdit (ḥarām, maḥẓūr) : demande impérative de s'abstenir.\nLe désapprouvé (makrūh) : demande non impérative de s'abstenir.\nLe permis (mubāḥ) : un choix complet, sans récompense ni sanction.",
+     "ref": "Résumé IA du 6 octobre 2026, point 1"
+    },
+    {
+     "titre": "Entre deux maux",
+     "texte": "On regarde les conséquences et on choisit le moindre mal.",
+     "ref": "Résumé IA du 6 octobre 2026, point 2"
+    },
+    {
+     "titre": "La norme légale",
+     "texte": "Elle provient de la révélation et s'adresse à la personne responsable : puberté, raison, réception du message.",
+     "ref": "Résumé IA du 6 octobre 2026, points 3 et 4"
+    },
+    {
+     "titre": "Prescriptives ou statutaires",
+     "texte": "Prescriptives : demander d'accomplir ou de s'abstenir. Le permis en est rapproché.\nStatutaires (al-ḥukm al-waḍʿī) : la condition, la cause, l'empêchement, le valide, le nul. Elles encadrent les actes.",
+     "ref": "Résumé IA du 6 octobre 2026, points 5 et 6"
+    },
+    {
+     "titre": "Le valide et le nul",
+     "texte": "L'acte valide existe juridiquement et produit ses effets. L'acte nul n'en produit pas. Exemple : la vente et le transfert de propriété.",
+     "ref": "Résumé IA du 6 octobre 2026, point 7"
+    },
+    {
+     "titre": "La cause (sabab)",
+     "texte": "Son existence entraîne l'effet, son absence entraîne l'absence de l'effet. Exemple : l'heure de la prière et l'obligation de prier.",
+     "ref": "Résumé IA du 6 octobre 2026, point 8"
+    },
+    {
+     "titre": "L'empêchement (māniʿ)",
+     "texte": "Son existence entraîne l'absence de l'effet. Son absence n'entraîne rien. Exemple : l'état de janāba.",
+     "ref": "Résumé IA du 6 octobre 2026, point 8"
+    },
+    {
+     "titre": "La condition (sharṭ)",
+     "texte": "Son absence entraîne l'absence de la chose conditionnée. Son existence n'entraîne rien. Exemples : les ablutions, la qibla.",
+     "ref": "Résumé IA du 6 octobre 2026, point 8"
+    },
+    {
+     "titre": "Deux fonctions à la fois",
+     "texte": "L'entrée de l'heure est une cause de l'obligation et une condition de validité.",
+     "ref": "Résumé IA du 6 octobre 2026, point 9"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-06",
+   "origine": "ia",
+   "titre": "Réviser les catégories de normes",
+   "date": "cours du 6 octobre 2026 (2e résumé)",
+   "sections": [
+    {
+     "titre": "L'objectif",
+     "texte": "Identifier les normes avant de chercher leurs preuves.",
+     "ref": "Résumé IA du 6 octobre 2026 (2e résumé), point 5"
+    },
+    {
+     "titre": "Ce qu'il faut savoir faire",
+     "texte": "Distinguer les normes prescriptives des normes statutaires.\nExpliquer clairement la condition, la cause et l'empêchement.\nDistinguer le valide de l'invalide, et l'obligatoire, le recommandé et l'interdit.",
+     "ref": "Résumé IA du 6 octobre 2026 (2e résumé), point 6"
+    },
+    {
+     "titre": "Comprendre avant de mémoriser",
+     "texte": "La formulation technique exacte n'est pas exigée à ce stade. La priorité est de bien expliquer les notions.",
+     "ref": "Résumé IA du 6 octobre 2026 (2e résumé), points 1 et 3"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-07",
+   "origine": "ia",
+   "titre": "Les normes légales : causes, conditions et nuances des écoles",
+   "date": "cours du 13 octobre 2026",
+   "sections": [
+    {
+     "titre": "Récompenses et sanctions",
+     "texte": "Récompense : accomplir l'obligatoire ou le recommandé, s'abstenir de l'interdit ou du désapprouvé.\nSanction : délaisser l'obligatoire, accomplir l'interdit.",
+     "ref": "Résumé IA du 13 octobre 2026, point 6"
+    },
+    {
+     "titre": "Le mot halal",
+     "texte": "Il englobe l'obligatoire, le recommandé, le loisible et le désapprouvé.",
+     "ref": "Résumé IA du 13 octobre 2026, point 6"
+    },
+    {
+     "titre": "Condition, cause, empêchement",
+     "texte": "Sans condition, pas d'acte valide. La cause fait exister l'effet. L'empêchement le bloque.",
+     "ref": "Résumé IA du 13 octobre 2026, points 3 à 5"
+    },
+    {
+     "titre": "Farḍ et wājib chez les hanafites",
+     "texte": "Farḍ : preuve catégorique (qaṭʿī), comme les cinq prières. Wājib : preuve probable (ẓannī), comme le witr. Les deux sont obligatoires.\nDans les autres écoles citées, ce sont des synonymes.",
+     "ref": "Résumé IA du 13 octobre 2026, point 7"
+    },
+    {
+     "titre": "La force d'une preuve",
+     "texte": "Deux éléments : la transmission et l'indication. Une preuve catégorique est certaine dans les deux.",
+     "ref": "Résumé IA du 13 octobre 2026, point 8"
+    },
+    {
+     "titre": "La sunnah mu'akkadah chez les malikites",
+     "texte": "Au-dessus du mandūb, en dessous de l'obligatoire : ce que le Prophète ﷺ a fait régulièrement et publiquement, sans le rendre obligatoire. Exemple cité : le witr.",
+     "ref": "Résumé IA du 13 octobre 2026, point 9"
+    },
+    {
+     "titre": "Khilāf al-awlā et makrūh",
+     "texte": "Makrūh : l'acte est directement désapprouvé. Khilāf al-awlā : il est seulement contraire à ce qui est préférable, comme ne pas porter de beaux vêtements le vendredi.",
+     "ref": "Résumé IA du 13 octobre 2026, point 10"
+    },
+    {
+     "titre": "Bāṭil et fāsid chez les hanafites",
+     "texte": "Bāṭil : invalide par essence, non corrigeable (la vente de sang). Fāsid : un défaut de forme, corrigeable (un mariage sans mention de la dot).",
+     "ref": "Résumé IA du 13 octobre 2026, point 11"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-08",
+   "origine": "ia",
+   "titre": "Normes légales, science et ignorance",
+   "date": "cours du 20 octobre 2026",
+   "sections": [
+    {
+     "titre": "La sunnah et le mandūb",
+     "texte": "Chez les malikites, la sunnah est accomplie publiquement et régulièrement par le Prophète ﷺ. Le mandūb est un degré inférieur.",
+     "ref": "Résumé IA du 20 octobre 2026, point 2"
+    },
+    {
+     "titre": "Les autres noms",
+     "texte": "Obligatoire : maktūb. Recommandé : faḍīla, mustaḥabb, sunnah. Interdit : muḥarram, ḥarām.",
+     "ref": "Résumé IA du 20 octobre 2026, point 5"
+    },
+    {
+     "titre": "Al-Masjid al-Ḥarām",
+     "texte": "Ici, ḥarām renvoie à la sacralité du lieu et aux interdictions qui en découlent.",
+     "ref": "Résumé IA du 20 octobre 2026, point 6"
+    },
+    {
+     "titre": "La science (ʿilm)",
+     "texte": "« La connaissance d'une chose connaissable telle qu'elle est réellement. » Elle est plus large que le fiqh.",
+     "ref": "Résumé IA du 20 octobre 2026, point 7"
+    },
+    {
+     "titre": "Deux ignorances",
+     "texte": "Simple (jahl basīṭ) : ne pas savoir, et le savoir. Composée (jahl murakkab) : croire savoir quelque chose de faux.",
+     "ref": "Résumé IA du 20 octobre 2026, point 8"
+    },
+    {
+     "titre": "Quatre rapports au savoir",
+     "texte": "Parole attribuée à al-Khalīl ibn Aḥmad.\nSait sans le savoir : l'éveiller. Sait et le sait : l'accompagner. Ne sait pas et le sait : lui enseigner. Ne sait pas et l'ignore : s'en méfier.",
+     "ref": "Résumé IA du 20 octobre 2026, point 9"
+    },
+    {
+     "titre": "Science nécessaire et science acquise",
+     "texte": "Nécessaire : sans raisonnement, par les cinq sens, le tawātur ou l'évidence logique.\nAcquise : par un examen rationnel, une inférence, une recherche de preuves.",
+     "ref": "Résumé IA du 20 octobre 2026, point 10"
+    },
+    {
+     "titre": "Avant de débattre",
+     "texte": "Définir les termes. Beaucoup de désaccords viennent des définitions.",
+     "ref": "Résumé IA du 20 octobre 2026, point 11"
+    },
+    {
+     "titre": "Travail demandé",
+     "texte": "Pendant les vacances : reprendre les premiers chapitres et noter ses questions.",
+     "ref": "Résumé IA du 20 octobre 2026, devoirs"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-09",
+   "origine": "ia",
+   "titre": "Science, ignorance et examen rationnel",
+   "date": "cours du 3 novembre 2026",
+   "sections": [
+    {
+     "titre": "La science est certaine",
+     "texte": "La science nécessaire n'est pas plus forte que la science acquise. Les deux sont certaines.\nCette distinction ne s'applique pas à la science d'Allah, qui connaît toute chose telle qu'elle est.",
+     "ref": "Résumé IA du 3 novembre 2026, points 1 et 3"
+    },
+    {
+     "titre": "Le tawātur",
+     "texte": "Une information transmise par tant de personnes qu'un accord pour mentir n'est pas raisonnable. Exemple : l'existence d'un continent jamais vu.",
+     "ref": "Résumé IA du 3 novembre 2026, point 4"
+    },
+    {
+     "titre": "Le naẓar",
+     "texte": "La réflexion sur la chose examinée, avec ou sans recherche de preuve.",
+     "ref": "Résumé IA du 3 novembre 2026, point 6"
+    },
+    {
+     "titre": "L'istidlāl",
+     "texte": "La recherche de preuves pour atteindre une nouvelle connaissance. Tout istidlāl est un naẓar, mais l'inverse n'est pas vrai.",
+     "ref": "Résumé IA du 3 novembre 2026, point 7"
+    },
+    {
+     "titre": "Le dalīl",
+     "texte": "La preuve : ce qui conduit à l'objet recherché. Elle peut être une connaissance nécessaire ou acquise.",
+     "ref": "Résumé IA du 3 novembre 2026, point 8"
+    },
+    {
+     "titre": "Et le fiqh ?",
+     "texte": "La connaissance des normes juridiques est acquise : elle demande d'examiner les preuves révélées.",
+     "ref": "Résumé IA du 3 novembre 2026, exemples"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-10",
+   "origine": "ia",
+   "titre": "Les niveaux de connaissance et la force des preuves",
+   "date": "cours du 10 novembre 2026",
+   "sections": [
+    {
+     "titre": "Un naẓar valide",
+     "texte": "Être doué de raison, comprendre la preuve, et ne pas connaître déjà le résultat.",
+     "ref": "Résumé IA du 10 novembre 2026, point 3"
+    },
+    {
+     "titre": "Les degrés de connaissance",
+     "texte": "Ignorance : 0 %.\nWahm (illusion) : 1 à 49 %, l'éventualité la moins apparente.\nShakk (doute) : 50 %, deux éventualités équivalentes.\nẒann (probabilité) : 51 à 99 %, une éventualité plus apparente.\nYaqīn (certitude) : 100 %.",
+     "ref": "Résumé IA du 10 novembre 2026, point 4"
+    },
+    {
+     "titre": "L'exemple du chocolat",
+     "texte": "Un enfant a des traces de chocolat autour de la bouche. Penser que c'est lui : ẓann. Penser que c'est son frère : wahm.",
+     "ref": "Résumé IA du 10 novembre 2026, point 5"
+    },
+    {
+     "titre": "Norme certaine ou probable",
+     "texte": "Cela dépend de la force de la preuve, pas de la catégorie. Une obligation peut être certaine ou probable.",
+     "ref": "Résumé IA du 10 novembre 2026, point 6"
+    },
+    {
+     "titre": "La transmission",
+     "texte": "Mutawātir : certaine. Āḥād : probable, il faut étudier la chaîne de transmission.",
+     "ref": "Résumé IA du 10 novembre 2026, point 7"
+    },
+    {
+     "titre": "L'indication",
+     "texte": "Univoque : une seule compréhension. Probable : plusieurs compréhensions, comme pour le terme wuḍūʾ.",
+     "ref": "Résumé IA du 10 novembre 2026, point 7"
+    },
+    {
+     "titre": "La règle",
+     "texte": "Une preuve est certaine seulement si sa transmission et son indication sont certaines toutes les deux. Dans tous les autres cas, elle est probable.\nAux normes certaines est associé l'ijmāʿ. Les normes probables peuvent donner lieu au khilāf (divergence).",
+     "ref": "Résumé IA du 10 novembre 2026, point 8"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-11",
+   "origine": "ia",
+   "titre": "Preuves, certitude et ijtihād",
+   "date": "cours du 17 novembre 2026",
+   "sections": [
+    {
+     "titre": "Le Coran et la Sunna",
+     "texte": "Le Coran : transmission certaine, indication tantôt certaine, tantôt probable.\nLa Sunna : transmission certaine (mutawātira) ou probable (āḥād), indication certaine ou probable.",
+     "ref": "Résumé IA du 17 novembre 2026, point 6"
+    },
+    {
+     "titre": "Les quatre preuves",
+     "texte": "Le Coran, la Sunna, l'ijmāʿ, le qiyās.\nL'ijmāʿ implique la certitude. Il peut rendre certaine une norme fondée au départ sur une preuve probable.\nLe qiyās implique généralement une probabilité.",
+     "ref": "Résumé IA du 17 novembre 2026, point 7"
+    },
+    {
+     "titre": "La preuve de la preuve",
+     "texte": "Le Coran : parole d'Allah. La Sunna : le Coran demande de suivre le Prophète ﷺ. L'ijmāʿ : établi par le Coran et la Sunna. Le qiyās : établi par l'ijmāʿ.",
+     "ref": "Résumé IA du 17 novembre 2026, point 8"
+    },
+    {
+     "titre": "Pourquoi du probable dans le fiqh ?",
+     "texte": "La norme peut être probable, mais l'obligation de suivre la preuve la plus probable est certaine.",
+     "ref": "Résumé IA du 17 novembre 2026, point 9"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-12",
+   "origine": "ia",
+   "titre": "Définition, preuves et programme de la discipline",
+   "date": "cours du 24 novembre 2026",
+   "sections": [
+    {
+     "titre": "Certaines et probables",
+     "texte": "Certaines : le texte univoque, la Sunnah mutawātira, l'ijmāʿ établi.\nProbables : les informations āḥād, les textes à plusieurs sens. On ne les écarte pas pour autant.",
+     "ref": "Résumé IA du 24 novembre 2026, point 2"
+    },
+    {
+     "titre": "La preuve de la norme et la preuve de la preuve",
+     "texte": "La première demande pourquoi un acte est obligatoire. La seconde demande pourquoi une source peut servir de preuve.",
+     "ref": "Résumé IA du 24 novembre 2026, point 3"
+    },
+    {
+     "titre": "Définition des fondements du droit",
+     "texte": "Les voies qui mènent au droit. Trois axes : les preuves de manière globale, la manière d'inférer, les règles relatives au mujtahid.",
+     "ref": "Résumé IA du 24 novembre 2026, points 4 et 5"
+    },
+    {
+     "titre": "La hiérarchie des preuves",
+     "texte": "Une preuve certaine disponible dispense de chercher une preuve probable. La hiérarchie aide aussi quand des preuves semblent s'opposer.",
+     "ref": "Résumé IA du 24 novembre 2026, point 6"
+    },
+    {
+     "titre": "Mujtahid, mufti, mustaftī",
+     "texte": "Le mujtahid infère à partir des preuves. Le mufti répond à une demande. Le mustaftī pose la question.\nOn ne se hâte pas de déclarer un avis juste ou faux sans les outils nécessaires.",
+     "ref": "Résumé IA du 24 novembre 2026, point 8"
+    },
+    {
+     "titre": "Les chapitres à venir",
+     "texte": "Divisions du discours, injonction et prohibition, général et particulier, sens explicite et interprétation, actes du Prophète ﷺ, abrogation, opposition entre textes, unanimité, informations transmises, analogie, présomption de continuité, hiérarchie des preuves.",
+     "ref": "Résumé IA du 24 novembre 2026, résumé du cours"
+    },
+    {
+     "titre": "Exemple : le tayammum",
+     "texte": "« Pas de prière sans ablutions » est général. D'autres preuves autorisent le tayammum : c'est la particularisation d'un texte général.",
+     "ref": "Résumé IA du 24 novembre 2026, exemples"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-13",
+   "origine": "ia",
+   "titre": "Les divisions du discours",
+   "date": "cours du 1er décembre 2026",
+   "sections": [
+    {
+     "titre": "De la preuve à la norme",
+     "texte": "La preuve, puis l'indication, puis la norme. « Accomplissez la prière » : il faut savoir pourquoi cet ordre indique une obligation.",
+     "ref": "Résumé IA du 1er décembre 2026, point 2"
+    },
+    {
+     "titre": "Pourquoi étudier le discours ?",
+     "texte": "Le Coran est un discours, une partie de la Sunnah aussi. Les actes du Prophète ﷺ ont leur propre chapitre.",
+     "ref": "Résumé IA du 1er décembre 2026, point 3"
+    },
+    {
+     "titre": "Le minimum du discours (al-kalām)",
+     "texte": "Deux éléments : deux noms, un nom et un verbe, un verbe et une particule, ou un nom et une particule.",
+     "ref": "Résumé IA du 1er décembre 2026, point 4"
+    },
+    {
+     "titre": "Nom, verbe, particule",
+     "texte": "Ism : un sens par lui-même, sans temps. Fiʿl : un sens par lui-même, avec un temps. Ḥarf : un sens en relation avec un autre mot.",
+     "ref": "Résumé IA du 1er décembre 2026, point 5"
+    },
+    {
+     "titre": "Informatif ou performatif",
+     "texte": "Al-khabar : on peut le dire vrai ou faux. Al-inshāʾ : ni vrai ni faux, comme un ordre ou une question.",
+     "ref": "Résumé IA du 1er décembre 2026, point 7"
+    },
+    {
+     "titre": "Les catégories",
+     "texte": "L'injonction, la prohibition, l'information, l'interrogation, le souhait, la proposition, le serment.\nLe souhait (tamannī) porte sur le difficile ou l'impossible, l'espérance (tarajjī) sur le possible.\nLa proposition se fait avec douceur, l'exhortation avec insistance.",
+     "ref": "Résumé IA du 1er décembre 2026, point 8"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-14",
+   "origine": "ia",
+   "titre": "Divisions du discours, sens propre et sens figuré",
+   "date": "cours du 8 décembre 2026",
+   "sections": [
+    {
+     "titre": "Les compositions minimales",
+     "texte": "Ce résumé en cite trois visibles : deux noms, un nom et un verbe, un verbe et une particule. Le document du cours en ajoute une quatrième : un nom et une particule (Les divisions du discours, p. 2).",
+     "ref": "Résumé IA du 8 décembre 2026, point 2"
+    },
+    {
+     "titre": "Le sens propre (ḥaqīqa) : deux définitions",
+     "texte": "1. Ce qui reste conforme au sens institué, le premier sens dans la langue.\n2. Ce qui suit l'usage conventionnel des locuteurs.",
+     "ref": "Résumé IA du 8 décembre 2026, point 4"
+    },
+    {
+     "titre": "Le sens figuré (majāz)",
+     "texte": "Ce qui dépasse le sens institué, ou ce qui sort de l'usage conventionnel.",
+     "ref": "Résumé IA du 8 décembre 2026, point 4"
+    },
+    {
+     "titre": "Linguistique, légal, usuel",
+     "texte": "Linguistique : le lion, l'animal. Légal : ṣalāt, zakāt. Usuel : le sens courant, comme dabba pour un animal à quatre pattes.",
+     "ref": "Résumé IA du 8 décembre 2026, point 5"
+    },
+    {
+     "titre": "La règle",
+     "texte": "On retient d'abord le sens propre. On passe au sens figuré quand le sens propre est impossible ou semble invalide.",
+     "ref": "Résumé IA du 8 décembre 2026, point 7"
+    },
+    {
+     "titre": "Une divergence de vocabulaire",
+     "texte": "Des savants rejettent le sens figuré selon une définition, d'autres l'acceptent selon une autre.",
+     "ref": "Résumé IA du 8 décembre 2026, point 8"
+    },
+    {
+     "titre": "Exemple : le jeûne",
+     "texte": "Abstention (linguistique), jeûne religieux (légal), diète (usuel).",
+     "ref": "Résumé IA du 8 décembre 2026, exemples"
+    }
+   ]
+  },
+  {
+   "id": "fondements-ia-15",
+   "origine": "ia",
+   "titre": "Sens propre et sens figuré : les quatre procédés",
+   "date": "cours du 15 décembre 2026",
+   "sections": [
+    {
+     "titre": "Trois sens propres",
+     "texte": "Al-ḥaqīqa al-lughawiyya (linguistique), al-sharʿiyya (légale), al-ʿurfiyya (usuelle).\nSelon la deuxième définition, le sens propre est le plus employé.",
+     "ref": "Résumé IA du 15 décembre 2026, point 2"
+    },
+    {
+     "titre": "Ṣalāt",
+     "texte": "Au sens linguistique : l'invocation. Au sens légal : la prière. Le sens légal est devenu le plus courant.",
+     "ref": "Résumé IA du 15 décembre 2026, point 4"
+    },
+    {
+     "titre": "L'ajout (ziyāda)",
+     "texte": "Un élément qu'on pourrait retirer, mais qui renforce ou précise. Exemple : « ليس كمثله شيء ».",
+     "ref": "Résumé IA du 15 décembre 2026, point 5"
+    },
+    {
+     "titre": "L'ellipse (nuqṣān)",
+     "texte": "Un élément supprimé que le contexte fait comprendre. Exemple : « واسأل القرية », interroge les habitants de la ville (Yūsuf, 82).",
+     "ref": "Résumé IA du 15 décembre 2026, point 6"
+    },
+    {
+     "titre": "La translation (naql)",
+     "texte": "Le mot passe à un nouveau sens lié au premier. Exemple : الغائط, d'abord un endroit creux, puis les excréments.",
+     "ref": "Résumé IA du 15 décembre 2026, point 7"
+    },
+    {
+     "titre": "La métaphore (istiʿāra)",
+     "texte": "Une comparaison implicite. Exemple : un mur qui « veut » s'écrouler (al-Kahf, 77).",
+     "ref": "Résumé IA du 15 décembre 2026, point 8"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "fondements-1-introduction",
+   "titre": "Quiz 1 : introduction et al-Juwaynī",
+   "questions": [
+    {
+     "question": "À quelle méthode appartient al-Burhān ?",
+     "choix": [
+      "Celle des juristes",
+      "Celle de synthèse",
+      "Celle des théologiens",
+      "Aucune des trois"
+     ],
+     "bonne": 2,
+     "explication": "Elle traite les thèmes de façon purement théorique.",
+     "source": "Document « Présentation des fondements du droit », p. 2"
+    },
+    {
+     "question": "Quel ouvrage fait de l'imam Šāfi'ī le précurseur de cette science ?",
+     "choix": [
+      "Al-Risālah",
+      "Al-Burhān",
+      "Al-Waraqāt",
+      "Al-Mustasfā"
+     ],
+     "bonne": 0,
+     "explication": "Les juristes précédents utilisaient déjà les fondements de manière instinctive.",
+     "source": "Document « Présentation des fondements du droit », p. 1"
+    },
+    {
+     "question": "D'où vient le surnom « l'imam des deux lieux saints » ?",
+     "choix": [
+      "De sa naissance à la Mecque",
+      "De ses deux écoles à Naysābūr",
+      "De ses deux livres principaux",
+      "De ses déplacements entre la Mecque et Médine"
+     ],
+     "bonne": 3,
+     "explication": "Il est resté quatre années dans le Hijāz.",
+     "source": "Document « Biographie de l'imam al-Juwaynī », p. 1"
+    },
+    {
+     "question": "Pourquoi parle-t-on de science-outil ?",
+     "choix": [
+      "Elle remplace le droit",
+      "Elle est réservée aux hanafites",
+      "Elle sert à accéder au droit (fiqh)",
+      "Elle ne s'appuie sur aucune source"
+     ],
+     "bonne": 2,
+     "explication": "Le fiqh est la « science finalité ».",
+     "source": "Document « Présentation des fondements du droit », p. 1"
+    },
+    {
+     "question": "Quel imam a explicité lui-même les fondements de son maḏhab ?",
+     "choix": [
+      "Malik Ibn Anas",
+      "Šāfi'ī",
+      "Abu Ḥanifah",
+      "Ahmed Ibn Ḥanbal"
+     ],
+     "bonne": 1,
+     "explication": "Pour les trois autres, ce sont leurs disciples qui les ont déduits.",
+     "source": "Document « Présentation des fondements du droit », p. 1"
+    },
+    {
+     "question": "Quelle école fut construite pour al-Juwaynī ?",
+     "choix": [
+      "Al-Madrasa al-Niẓāmiya",
+      "Al-Mustasfā",
+      "Buštaniqāl",
+      "Juwayn"
+     ],
+     "bonne": 0,
+     "explication": "À son retour à Naysābūr.",
+     "source": "Document « Biographie de l'imam al-Juwaynī », p. 1"
+    },
+    {
+     "question": "À quoi al-Ḫatīb al-Baġdādī compare-t-il l'action ?",
+     "choix": [
+      "Aux racines d'un arbre",
+      "À la lune",
+      "Au fruit d'un arbre",
+      "À un chemin"
+     ],
+     "bonne": 2,
+     "explication": "Le savoir est comme un arbre, et l'action est son fruit.",
+     "source": "Document « Importance de la quête du savoir », p. 3"
+    },
+    {
+     "question": "Quel élève d'al-Juwaynī a écrit al-Mustasfā ?",
+     "choix": [
+      "Al-Ġazālī",
+      "Al-Harrasī",
+      "Al-Aṣfahānī",
+      "Al-Marwaḏî"
+     ],
+     "bonne": 0,
+     "explication": "Al-Aṣfahānī et al-Marwaḏî sont ses professeurs.",
+     "source": "Document « Biographie de l'imam al-Juwaynī », p. 2"
+    },
+    {
+     "question": "Quel est le rôle des fondements du droit ?",
+     "choix": [
+      "Donner la liste de toutes les règles pratiques",
+      "Étudier la vie des quatre imams",
+      "Classer les hadiths par thème",
+      "Déterminer les sources des normes, leur compréhension et les conditions du muǧtahid"
+     ],
+     "bonne": 3,
+     "explication": "C'est la science sur laquelle se fonde le droit.",
+     "source": "Document « Présentation des fondements du droit », p. 1"
+    },
+    {
+     "question": "Quelle méthode part des résultats du travail des juristes ?",
+     "choix": [
+      "La méthode des théologiens",
+      "La méthode des hanafites",
+      "La méthode des šāfi'ites",
+      "La méthode de Bāqilānī"
+     ],
+     "bonne": 1,
+     "explication": "On l'appelle ṭarīqat al-fuqahā'.",
+     "source": "Document « Présentation des fondements du droit », p. 2"
+    }
+   ]
+  },
+  {
+   "id": "fondements-2-normes-et-science",
+   "titre": "Quiz 2 : les normes légales et la science",
+   "questions": [
+    {
+     "question": "Quelle norme désigne ce qui est pris en considération et rend l'acte effectif ?",
+     "choix": [
+      "Le loisible (mubāḥ)",
+      "Le nul (bāṭil)",
+      "L'obligatoire (wājib)",
+      "Le valide (ṣaḥīḥ)"
+     ],
+     "bonne": 3,
+     "explication": "Le nul est l'inverse.",
+     "source": "Document « 2. Définition de la norme légale », p. 2"
+    },
+    {
+     "question": "Combien de normes légales al-Juwaynī compte-t-il ?",
+     "choix": [
+      "Trois",
+      "Sept",
+      "Cinq",
+      "Dix"
+     ],
+     "bonne": 1,
+     "explication": "De l'obligatoire au nul.",
+     "source": "Document « 2. Définition de la norme légale », p. 2"
+    },
+    {
+     "question": "Accompli : récompensé. Délaissé : non sanctionné. De quelle norme s'agit-il ?",
+     "choix": [
+      "L'obligatoire (wājib)",
+      "Le loisible (mubāḥ)",
+      "Le désapprouvé (makrūh)",
+      "Le recommandé (mandūb)"
+     ],
+     "bonne": 3,
+     "explication": "Délaisser l'obligatoire, au contraire, est sanctionné.",
+     "source": "Document « 2. Définition de la norme légale », p. 2"
+    },
+    {
+     "question": "Qu'est-ce que l'istidlāl ?",
+     "choix": [
+      "La recherche de preuves",
+      "La réflexion sur la chose examinée",
+      "Ce qui conduit à l'objet recherché",
+      "La connaissance certaine"
+     ],
+     "bonne": 0,
+     "explication": "La réflexion est le naẓar, et ce qui conduit à l'objet est le dalīl.",
+     "source": "Document « 3. Définition de la science », p. 2"
+    },
+    {
+     "question": "Quelle est la voie d'accès aux normes légales dans la définition du fiqh ?",
+     "choix": [
+      "Le tawātur",
+      "Le doute",
+      "L'iǧtihād",
+      "Les cinq sens"
+     ],
+     "bonne": 2,
+     "explication": "« La connaissance des normes légales dont la voie d'accès est l'iǧtihād. »",
+     "source": "Document « 1. Introduction de Al-Waraqāt », p. 3"
+    },
+    {
+     "question": "Que signifie aṣl ?",
+     "choix": [
+      "Ce sur quoi autre chose est bâti",
+      "Ce qui est bâti sur autre chose",
+      "La connaissance des normes légales",
+      "La recherche de preuves"
+     ],
+     "bonne": 0,
+     "explication": "Ce qui est bâti sur autre chose, c'est le far'.",
+     "source": "Document « 1. Introduction de Al-Waraqāt », p. 3"
+    },
+    {
+     "question": "D'où vient la science nécessaire ?",
+     "choix": [
+      "D'un examen rationnel",
+      "D'une inférence",
+      "Des cinq sens ou du tawātur",
+      "De l'iǧtihād"
+     ],
+     "bonne": 2,
+     "explication": "La science acquise résulte d'un examen rationnel et d'une inférence.",
+     "source": "Document « 3. Définition de la science », p. 2"
+    },
+    {
+     "question": "Délaissé : récompensé. Accompli : non sanctionné. De quelle norme s'agit-il ?",
+     "choix": [
+      "L'interdit (maḥẓūr)",
+      "Le désapprouvé (makrūh)",
+      "Le recommandé (mandūb)",
+      "Le nul (bāṭil)"
+     ],
+     "bonne": 1,
+     "explication": "Accomplir l'interdit, au contraire, est sanctionné.",
+     "source": "Document « 2. Définition de la norme légale », p. 2"
+    },
+    {
+     "question": "Comment al-Juwaynī définit-il l'ignorance ?",
+     "choix": [
+      "Concevoir la chose autrement qu'elle n'est en réalité",
+      "Envisager deux éventualités égales",
+      "Réfléchir sans preuve",
+      "Refuser d'apprendre"
+     ],
+     "bonne": 0,
+     "explication": "La science, elle, connaît la chose telle qu'elle est réellement.",
+     "source": "Document « 3. Définition de la science », p. 2"
+    },
+    {
+     "question": "Deux éventualités, dont l'une est plus apparente. Comment appelle-t-on cela ?",
+     "choix": [
+      "Le doute (šakk)",
+      "L'ignorance (ǧahl)",
+      "La probabilité (ẓann)",
+      "La preuve (dalīl)"
+     ],
+     "bonne": 2,
+     "explication": "Dans le doute, aucune n'a l'avantage sur l'autre.",
+     "source": "Document « 3. Définition de la science », p. 2"
+    }
+   ]
+  },
+  {
+   "id": "fondements-3-discours",
+   "titre": "Quiz 3 : les chapitres et les divisions du discours",
+   "questions": [
+    {
+     "question": "Que désignent nāsiḫ et mansūḫ ?",
+     "choix": [
+      "Le général et le particulier",
+      "L'équivoque et le clarifié",
+      "L'apparent et l'interprété",
+      "L'abrogeant et l'abrogé"
+     ],
+     "bonne": 3,
+     "explication": "C'est le septième chapitre.",
+     "source": "Document « 4. Les chapitres des fondements du droit », p. 2"
+    },
+    {
+     "question": "« Un mur qui voulait s'écrouler » : quel procédé ?",
+     "choix": [
+      "La translation (naql)",
+      "La métaphore (isti'āra)",
+      "L'ellipse (nuqṣān)",
+      "L'explétion (ziyāda)"
+     ],
+     "bonne": 1,
+     "explication": "Coran, 18 : 77.",
+     "source": "Document « 5. Les divisions du discours », p. 3"
+    },
+    {
+     "question": "Quel est le premier des quatorze chapitres ?",
+     "choix": [
+      "Les divisions du discours",
+      "L'analogie",
+      "L'unanimité",
+      "Les actes du Prophète ﷺ"
+     ],
+     "bonne": 0,
+     "explication": "Viennent ensuite l'injonction et la prohibition.",
+     "source": "Document « 4. Les chapitres des fondements du droit », p. 2"
+    },
+    {
+     "question": "Le mot ġāʾiṭ : quel procédé ?",
+     "choix": [
+      "La translation (naql)",
+      "L'ellipse (nuqṣān)",
+      "L'explétion (ziyāda)",
+      "La métaphore (isti'āra)"
+     ],
+     "bonne": 0,
+     "explication": "D'un terrain creux à l'excrément humain.",
+     "source": "Document « 5. Les divisions du discours », p. 3"
+    },
+    {
+     "question": "Qu'est-ce que le sens propre (ḥaqīqa) ?",
+     "choix": [
+      "Ce qui dépasse le sens institué",
+      "Ce qui reste conforme à son sens institué",
+      "Ce qui comporte une ellipse",
+      "Ce qui n'est ni vrai ni faux"
+     ],
+     "bonne": 1,
+     "explication": "Certains disent : ce que les locuteurs emploient de manière conventionnelle.",
+     "source": "Document « 5. Les divisions du discours », p. 2"
+    },
+    {
+     "question": "Laquelle est une composition minimale du discours ?",
+     "choix": [
+      "Une particule seule",
+      "Un nom et un verbe",
+      "Deux particules",
+      "Un verbe seul"
+     ],
+     "bonne": 1,
+     "explication": "Les autres : deux noms, un verbe et une particule, un nom et une particule.",
+     "source": "Document « 5. Les divisions du discours », p. 2"
+    },
+    {
+     "question": "Comment al-Juwaynī définit-il les fondements du droit ?",
+     "choix": [
+      "La connaissance des sept normes",
+      "L'étude détaillée de chaque règle pratique",
+      "Les voies du droit envisagées globalement et la manière d'inférer à partir d'elles",
+      "La réflexion sur la chose examinée"
+     ],
+     "bonne": 2,
+     "explication": "La manière d'inférer comprend la hiérarchie des preuves.",
+     "source": "Document « 4. Les chapitres des fondements du droit », p. 1"
+    },
+    {
+     "question": "« Et interroge la ville » : quel procédé ?",
+     "choix": [
+      "L'explétion (ziyāda)",
+      "La translation (naql)",
+      "La métaphore (isti'āra)",
+      "L'ellipse (nuqṣān)"
+     ],
+     "bonne": 3,
+     "explication": "On sous-entend : les habitants de la ville.",
+     "source": "Document « 5. Les divisions du discours », p. 3"
+    },
+    {
+     "question": "Que signifie nahy ?",
+     "choix": [
+      "La prohibition",
+      "L'injonction",
+      "Le souhait",
+      "Le serment"
+     ],
+     "bonne": 0,
+     "explication": "L'injonction est amr, le souhait tamannī, le serment qasam.",
+     "source": "Document « 5. Les divisions du discours », p. 2"
+    },
+    {
+     "question": "Quels sont les trois types de sens propre ?",
+     "choix": [
+      "Certain, probable, douteux",
+      "Nom, verbe, particule",
+      "Linguistique, légal, usuel",
+      "Explétion, ellipse, translation"
+     ],
+     "bonne": 2,
+     "explication": "Luġawiyya, šarʿiyya, ʿurfiyya.",
+     "source": "Document « 5. Les divisions du discours », p. 2"
+    }
+   ]
+  }
+ ],
+ "themes": {
+  "2026-09-08-1900": {
+   "theme": "Introduction aux fondements du droit",
+   "fiche": "fondements-ia-01"
+  },
+  "2026-09-15-1900": {
+   "theme": "Fonctions, genèse et méthodes d'étude",
+   "fiche": "fondements-ia-02"
+  },
+  "2026-09-22-1900": {
+   "theme": "Al-Juwaynī et l'introduction aux Waraqāt",
+   "fiche": "fondements-ia-03"
+  },
+  "2026-09-29-1900": {
+   "theme": "Uṣūl, fiqh et types de normes",
+   "fiche": "fondements-ia-04"
+  },
+  "2026-10-06-1900": {
+   "theme": "La norme légale et ses catégories",
+   "fiche": "fondements-ia-05"
+  },
+  "2026-10-13-1900": {
+   "theme": "Les normes légales : causes, conditions et nuances des écoles",
+   "fiche": "fondements-ia-07"
+  },
+  "2026-10-20-1900": {
+   "theme": "Normes légales, science et ignorance",
+   "fiche": "fondements-ia-08"
+  },
+  "2026-11-03-1900": {
+   "theme": "Science, ignorance et examen rationnel",
+   "fiche": "fondements-ia-09"
+  },
+  "2026-11-10-1900": {
+   "theme": "Les niveaux de connaissance et la force des preuves",
+   "fiche": "fondements-ia-10"
+  },
+  "2026-11-17-1900": {
+   "theme": "Preuves, certitude et ijtihād",
+   "fiche": "fondements-ia-11"
+  },
+  "2026-11-24-1900": {
+   "theme": "Définition, preuves et programme de la discipline",
+   "fiche": "fondements-ia-12"
+  },
+  "2026-12-01-1900": {
+   "theme": "Les divisions du discours",
+   "fiche": "fondements-ia-13"
+  },
+  "2026-12-08-1900": {
+   "theme": "Divisions du discours, sens propre et sens figuré",
+   "fiche": "fondements-ia-14"
+  },
+  "2026-12-15-1900": {
+   "theme": "Sens propre et sens figuré : les quatre procédés",
+   "fiche": "fondements-ia-15"
+  }
+ },
+ "devoirs": []
+}

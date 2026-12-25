@@ -1,0 +1,28 @@
+{
+  "fiches": [
+    {
+      "id": "hadith-01",
+      "titre": "Titre de la fiche",
+      "sections": [
+        { "titre": "Une notion", "texte": "Le texte de la fiche.", "ref": "Cours, p. 1" }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "hadith-quiz-1",
+      "titre": "Titre du quiz",
+      "questions": [
+        {
+          "question": "Une question à choix ?",
+          "choix": ["Réponse A", "Réponse B"],
+          "bonne": 0,
+          "explication": "Pourquoi c'est la réponse A.",
+          "source": "Cours, p. 1"
+        }
+      ]
+    }
+  ],
+  "themes": { "2026-09-07-1900": { "theme": "Thème de la séance", "fiche": "hadith-01" } },
+  "devoirs": []
+}

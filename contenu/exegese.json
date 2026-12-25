@@ -1,0 +1,2854 @@
+{
+ "fiches": [
+  {
+   "id": "exegese-01",
+   "titre": "Le tafsîr : définition et mérite",
+   "sections": [
+    {
+     "titre": "Le mot tafsîr",
+     "texte": "Explication, clarification et mise en évidence du sens. Généralement traduit par « exégèse coranique ».",
+     "ref": "Cours n° 1, Introduction, p. 1"
+    },
+    {
+     "titre": "La science",
+     "texte": "Elle explique le Coran et aide à le comprendre : le sens des versets, leur vocabulaire, leur contexte, les enseignements et les prescriptions.",
+     "ref": "Cours n° 1, Introduction, p. 1"
+    },
+    {
+     "titre": "La définition d'al-Zarkashî (m. 794 H.)",
+     "texte": "« Une science qui permet de comprendre le Livre d'Allah révélé à Son Prophète (que la paix et le salut d'Allah soient sur lui), qui met en évidence les divers sens de ce texte et qui en déduit ses enseignements ainsi que ses lois. »",
+     "ref": "Cours n° 1, Introduction, p. 1"
+    },
+    {
+     "titre": "Son mérite",
+     "texte": "La noblesse d'une science est liée à ce qu'elle étudie, et le tafsîr a pour objet la Parole d'Allah.\nVerset cité : « Voici un Livre béni que Nous avons fait descendre vers toi afin qu'ils méditent ses versets et que les doués d'intelligence se rappellent. » (Sâd, 38 : 29)",
+     "ref": "Cours n° 1, Introduction, p. 1"
+    },
+    {
+     "titre": "Un chemin en quatre étapes",
+     "texte": "La récitation, la compréhension, la méditation, puis la mise en pratique.",
+     "ref": "Cours n° 1, Introduction, p. 1"
+    },
+    {
+     "titre": "L'exemple du mot « injustice »",
+     "texte": "Al-An'âm, 6 : 82. Les Compagnons comprennent le péché en général et s'inquiètent.\nLe Prophète ﷺ explique qu'il s'agit ici du polythéisme (shirk), à la lumière de Luqmân, 31 : 13.\nPrincipe : le Coran peut expliquer le Coran.",
+     "ref": "Cours n° 1, Introduction, p. 2"
+    }
+   ]
+  },
+  {
+   "id": "exegese-02",
+   "titre": "Le tafsîr : histoire et divergences",
+   "sections": [
+    {
+     "titre": "Au temps du Prophète ﷺ",
+     "texte": "L'exégèse commence dès l'époque prophétique. Il est le premier à expliquer le Coran à ses Compagnons.\nVerset cité : an-Nahl, 16 : 44.",
+     "ref": "Cours n° 1, Introduction, p. 2"
+    },
+    {
+     "titre": "Les Compagnons",
+     "texte": "Après sa mort, ils deviennent les principales références : Ibn 'Abbâs, Ibn Mas'ûd, Ubayy ibn Ka'b et 'Alî ibn Abî Tâlib.\nLeurs atouts : la langue arabe, la proximité avec la Révélation, la connaissance des circonstances, l'enseignement reçu du Prophète ﷺ.\nLa transmission est surtout orale.",
+     "ref": "Cours n° 1, Introduction, p. 3"
+    },
+    {
+     "titre": "Les Tâbi'ûn",
+     "texte": "Ils reçoivent cet héritage directement des Compagnons. Des cercles importants apparaissent à La Mecque, à Médine et en Irak.",
+     "ref": "Cours n° 1, Introduction, p. 3"
+    },
+    {
+     "titre": "La mise par écrit",
+     "texte": "Le tafsîr devient peu à peu une discipline avec ses propres ouvrages.\nŒuvre fondamentale : Jâmi' al-bayân 'an ta'wîl ây al-Qur'ân, de l'imam al-Tabarî (m. 310 H.).",
+     "ref": "Cours n° 1, Introduction, p. 3"
+    },
+    {
+     "titre": "D'autres grandes figures",
+     "texte": "Al-Baghawî, al-Qurtubî, Ibn Kathîr, puis, à une époque beaucoup plus récente, Ibn 'Âshûr.",
+     "ref": "Cours n° 1, Introduction, p. 4"
+    },
+    {
+     "titre": "La divergence des exégètes",
+     "texte": "Une richesse : plusieurs explications peuvent éclairer des aspects différents d'un même verset, sans se contredire.\nMais « toute interprétation n'est pas équivalente à une autre » : des sources, des règles et une méthodologie permettent de hiérarchiser les avis.",
+     "ref": "Cours n° 1, Introduction, p. 4"
+    }
+   ]
+  },
+  {
+   "id": "exegese-03",
+   "titre": "Le programme et la méthode du cours",
+   "sections": [
+    {
+     "titre": "Le programme de l'année",
+     "texte": "Sourate al-Fâtiha, puis le hizb 60, de sourate al-Nâs (114) jusqu'à sourate al-A'lâ (87).",
+     "ref": "Cours n° 1, Programme et méthodologie, p. 5"
+    },
+    {
+     "titre": "Le commentaire fondé sur la transmission",
+     "texte": "At-tafsîr bi-l-ma'thûr, ou bi-r-riwâya.\nLe Coran par le Coran, le Coran par la Sunna, et les explications des premières générations.",
+     "ref": "Cours n° 1, Programme et méthodologie, p. 5"
+    },
+    {
+     "titre": "Le commentaire fondé sur l'effort intellectuel",
+     "texte": "At-tafsîr bi-r-ra'y, ou bi-d-dirâya.\nLa langue arabe, la grammaire, le contexte, les principes juridiques et les autres sciences utiles.\nCes deux approches ne sont pas nécessairement opposées.",
+     "ref": "Cours n° 1, Programme et méthodologie, p. 5"
+    },
+    {
+     "titre": "Approche analytique ou thématique",
+     "texte": "Analytique : suivre la sourate dans l'ordre de ses versets.\nThématique : organiser l'explication autour des grands thèmes.\nLe cours privilégie l'approche analytique, enrichie par l'approche thématique quand c'est pertinent.",
+     "ref": "Cours n° 1, Programme et méthodologie, p. 6"
+    },
+    {
+     "titre": "Références en arabe",
+     "texte": "Safwat at-Tafâsîr, de Muhammad 'Alî al-Sâbûnî.\nTafsîr al-Qur'ân al-'Azîm, d'Ibn Kathîr.\nAt-Tahrîr wa at-Tanwîr, de Muhammad al-Tâhir Ibn 'Âshûr.",
+     "ref": "Cours n° 1, Programme et méthodologie, p. 7"
+    },
+    {
+     "titre": "Références en français",
+     "texte": "Hani Ramadan, Traduction et commentaires, Juz 'Amma.\nTafsir Ibn Kathir, traduction française.\nHani Ramadan, Commentaire de la sourate al-Fâtiha.\nElles ne remplacent pas les documents du cours.",
+     "ref": "Cours n° 1, Programme et méthodologie, p. 7"
+    }
+   ]
+  },
+  {
+   "id": "exegese-04",
+   "titre": "L'examen d'exégèse et l'organisation",
+   "sections": [
+    {
+     "titre": "La forme de l'examen",
+     "texte": "Un examen écrit, en devoir surveillé sur table, à la fin de l'année. Le document ne donne pas de date.",
+     "ref": "Méthodologie et examen, p. 9"
+    },
+    {
+     "titre": "Ce qu'en dit le résumé IA, à vérifier",
+     "texte": "Le résumé du 12 septembre parle d'un devoir surveillé sur la plateforme, caméra ouverte, d'environ 55 minutes, sur une liste de cinq ou six sourates donnée en fin d'année. Le document dit « sur table ».",
+     "ref": "Résumé IA du 12 septembre 2026, point 9"
+    },
+    {
+     "titre": "Ce qui peut tomber",
+     "texte": "Toutes les sourates étudiées sont au programme, mais une sélection sera retenue pour l'examen.",
+     "ref": "Méthodologie et examen, p. 9"
+    },
+    {
+     "titre": "Ce qui peut être évalué",
+     "texte": "1. Le vocabulaire coranique étudié.\n2. Le sens des versets.\n3. Les principales thématiques d'une sourate.\n4. Restituer simplement et clairement le sens d'un passage.\n5. Les principaux enseignements du cours.",
+     "ref": "Méthodologie et examen, p. 9"
+    },
+    {
+     "titre": "Ce qui est attendu",
+     "texte": "Une compréhension « juste, structurée et clairement exprimée », pas une reproduction mot à mot du cours.",
+     "ref": "Méthodologie et examen, p. 10"
+    },
+    {
+     "titre": "Avant et pendant le cours",
+     "texte": "Avant : lire le PDF et repérer les passages à expliquer.\nPendant : comprendre, avec une prise de notes personnelle et sélective.",
+     "ref": "Méthodologie et examen, p. 8"
+    },
+    {
+     "titre": "Après chaque sourate",
+     "texte": "Faire une fiche de synthèse : présentation de la sourate, vocabulaire, sens des versets, grandes thématiques, enseignements.",
+     "ref": "Méthodologie et examen, p. 9"
+    },
+    {
+     "titre": "À retenir de chaque séance",
+     "texte": "Un sens mieux compris, un enseignement à retenir et une question à se poser sur soi-même.",
+     "ref": "Méthodologie et examen, p. 10"
+    }
+   ]
+  },
+  {
+   "id": "exegese-05",
+   "titre": "Al-Fâtiha : ses noms",
+   "sections": [
+    {
+     "titre": "Al-Fâtiha, Fâtihatou-l-kitâb",
+     "texte": "L'ouverture, l'ouverture du Livre : le prologue du Coran. « Nous introduisons nos prières par elle. »",
+     "ref": "Les noms d'al-Fatiha, p. 1"
+    },
+    {
+     "titre": "Al-Hamd",
+     "texte": "La louange : elle est introduite par la louange.",
+     "ref": "Les noms d'al-Fatiha, p. 1"
+    },
+    {
+     "titre": "Um al-Qur'ân",
+     "texte": "La mère du Coran : le fondement, la synthèse du Coran.",
+     "ref": "Les noms d'al-Fatiha, p. 1"
+    },
+    {
+     "titre": "Al-mathâniy et as-sab'u-l-mathâniy",
+     "texte": "Celle qui est réitérée : « révélée deux fois (selon) ».\nLes sept versets répétés : répétée dans chaque rak'at. Nom tiré de sourate al-Hijr (15 : 87).",
+     "ref": "Les noms d'al-Fatiha, p. 1"
+    },
+    {
+     "titre": "Ash-Shifâ, ash-Shâfiya",
+     "texte": "La guérison : des vertus thérapeutiques, psychiques et physiques.",
+     "ref": "Les noms d'al-Fatiha, p. 1"
+    },
+    {
+     "titre": "Al-Wâfiya, al-Kâfiya",
+     "texte": "Celle qui suffit : les sens qu'elle contient sont entiers.",
+     "ref": "Les noms d'al-Fatiha, p. 1"
+    },
+    {
+     "titre": "Les autres noms du tableau",
+     "texte": "Al-Kanz : trésor.\nAs-Salât : elle supporte la prière.\nAl-Wâqiya : la protectrice.\nAr-Ruqya : l'incantation (protéger du mal).\nAl-Asâs : le fondement.",
+     "ref": "Les noms d'al-Fatiha, p. 1"
+    },
+    {
+     "titre": "Combien de noms ?",
+     "texte": "Plus de vingt, rapporte az-Zarkachiy dans al-Burhân.",
+     "ref": "Les noms d'al-Fatiha, p. 1"
+    }
+   ]
+  },
+  {
+   "id": "exegese-06",
+   "titre": "Al-Fâtiha : la basmala est-elle un verset ?",
+   "sections": [
+    {
+     "titre": "Les Chafiites",
+     "texte": "La basmala est un verset du Coran. Elle se récite à voix audible, et sans elle la prière n'est pas valide.",
+     "ref": "Question sur la basmala, p. 1"
+    },
+    {
+     "titre": "Les Malikites",
+     "texte": "Elle ne fait pas partie du Coran et elle est lue seulement pour sa bénédiction.",
+     "ref": "Question sur la basmala, p. 1"
+    },
+    {
+     "titre": "Les Hanafites",
+     "texte": "Elle est un verset du Livre de Dieu qui sépare les sourates. Elle n'est pas le premier verset de chaque sourate.",
+     "ref": "Question sur la basmala, p. 1"
+    },
+    {
+     "titre": "Arguments des Malikites",
+     "texte": "1. 'Â'isha (Muslim) : le Prophète ﷺ ouvrait par « Allâhu Akbar », puis « Louange à Dieu, Le Seigneur des mondes ».\n2. Anas (Al-Bukhârî et Muslim) : le Prophète ﷺ, Abû Bakr, 'Umar et 'Uthmân commençaient par « Louange à Dieu ».\n3. Il y aurait répétition avec « Al-Rahmân, Al-Rahîm », qui vient après.",
+     "ref": "Question sur la basmala, p. 1"
+    },
+    {
+     "titre": "Arguments des Chafiites",
+     "texte": "1. Abû Hurayra (Al-Dâr Qutnî) : « la basmala est l'un de ses versets ».\n2. Ibn 'Abbâs (Al-Tirmidhî) : le Prophète ﷺ commençait par la basmala lorsqu'il priait.",
+     "ref": "Question sur la basmala, p. 2"
+    },
+    {
+     "titre": "Arguments des Hanafites",
+     "texte": "1. Abû Dâwûd : les Compagnons savaient qu'une sourate était totalement révélée quand la basmala leur était révélée.\n2. Ibn 'Abbâs (Al-Hakim et Abû Dâwûd) : le Prophète ﷺ ne distinguait pas une sourate d'une autre avant la révélation de la basmala.",
+     "ref": "Question sur la basmala, p. 2"
+    },
+    {
+     "titre": "Dans le commentaire du cours",
+     "texte": "Le document C2 numérote la basmala comme le verset 1. Les numéros des fiches suivantes sont les siens.",
+     "ref": "C2, Commentaire de la sourate du Prologue, p. 1"
+    }
+   ]
+  },
+  {
+   "id": "exegese-07",
+   "titre": "Al-Fâtiha : versets 1 et 2",
+   "sections": [
+    {
+     "titre": "Verset 1 : « bi »",
+     "texte": "Une demande d'aide (isti'âna), ou la volonté de tirer profit de la bénédiction (tabarruk).\nPhrase sous-entendue : « je lis ».",
+     "ref": "C2, Commentaire de la sourate du Prologue, p. 1"
+    },
+    {
+     "titre": "« Allâh »",
+     "texte": "Contraction de l'article « al » et de « ilâh », celui qui est adoré par amour et respect.\nCe nom ne peut être attribué à autre que Lui. Il est la synthèse de Ses plus beaux noms.",
+     "ref": "C2, Commentaire de la sourate du Prologue, p. 1"
+    },
+    {
+     "titre": "« Al-Rahmân » et « Al-Rahîm »",
+     "texte": "Al-Rahmân : Celui dont la miséricorde est large. La miséricorde dans Son attribut.\nAl-Rahîm : Celui qui fait parvenir Sa miséricorde à qui Il veut. La miséricorde dans Son acte.",
+     "ref": "C2, Commentaire de la sourate du Prologue, p. 1"
+    },
+    {
+     "titre": "Les schèmes : un point à vérifier",
+     "texte": "Le document donne « fa'lân » pour Al-Rahmân (l'extension) et « fâ'il » pour Al-Rahîm (la réalisation de l'acte).\nLe schème écrit pour Al-Rahîm est à vérifier avec l'enseignant : ce mot a un î long, à la deuxième syllabe.",
+     "ref": "C2, Commentaire de la sourate du Prologue, p. 1"
+    },
+    {
+     "titre": "Verset 2 : « al-hamdu lillahi »",
+     "texte": "Louanger : exalter les mérites. Ici, rendre grâce à Dieu par amour et vénération.\nÀ distinguer : louanger (hamida), vanter (madaha), remercier (chakara).",
+     "ref": "C2, Commentaire de la sourate du Prologue, p. 2"
+    },
+    {
+     "titre": "Un style affirmatif, un sens de commandement",
+     "texte": "« Dites al-hamdu lillahi ». Verset cité : 27 : 59.\nCette louange est absolue : ni espace, ni temps, ni acte précis.",
+     "ref": "C2, Commentaire de la sourate du Prologue, p. 2"
+    },
+    {
+     "titre": "« rabbi »",
+     "texte": "Du verbe rabba, posséder : le Possesseur, le Créateur, le Seigneur, le Maître.\nOu en lien avec tarbiyya : celui qui amène quelque chose à son état le plus parfait, de manière progressive.",
+     "ref": "C2, Commentaire de la sourate du Prologue, p. 2"
+    },
+    {
+     "titre": "« al-'âlamîn »",
+     "texte": "Pluriel de 'âlam : le plus souvent, tout ce qu'Allah a créé (plantes, animaux, anges, djinns).\nExplication dans le Coran : la réponse de Moïse à Pharaon (26 : 23, 24).",
+     "ref": "C2, Commentaire de la sourate du Prologue, p. 2"
+    }
+   ]
+  },
+  {
+   "id": "exegese-08",
+   "titre": "Al-Fâtiha : versets 3, 4 et 5",
+   "sections": [
+    {
+     "titre": "Verset 3 : la place des deux attributs",
+     "texte": "Ils font la balance entre la miséricorde de Dieu et Son pouvoir en tant que Maître des mondes.\nHadith d'Abû Hurayra (Muslim) : le croyant et le négateur face au châtiment et à la miséricorde.",
+     "ref": "C3, Commentaire de la sourate du Prologue (v. 3, 4 et 5), p. 1"
+    },
+    {
+     "titre": "Verset 4 : deux lectures",
+     "texte": "« mâliki », avec prolongement du alif : le possesseur, le maître, le propriétaire.\n« maliki », sans prolongement : le roi, le souverain.",
+     "ref": "C3, Commentaire de la sourate du Prologue (v. 3, 4 et 5), p. 1"
+    },
+    {
+     "titre": "« yawmi ad-dîn »",
+     "texte": "Le jour de la rétribution, où chaque être sera récompensé en fonction de ses actes (Ibn 'Abbâs, Ibn Mas'ûd).",
+     "ref": "C3, Commentaire de la sourate du Prologue (v. 3, 4 et 5), p. 1"
+    },
+    {
+     "titre": "Verset 5 : le changement de personne",
+     "texte": "'Iltifât : on passe du propos informatif (ghâ'ib) à l'allocution (khitâb). Dieu dit « iyyâka » et non « iyyâhu ».",
+     "ref": "C3, Commentaire de la sourate du Prologue (v. 3, 4 et 5), p. 1"
+    },
+    {
+     "titre": "« na'budu »",
+     "texte": "L'adoration : l'ensemble des propos et des actes, intérieurs et extérieurs, que Dieu aime et agrée, effectués par soumission et amour.",
+     "ref": "C3, Commentaire de la sourate du Prologue (v. 3, 4 et 5), p. 1"
+    },
+    {
+     "titre": "« nasta'în »",
+     "texte": "Demander l'aide de Dieu pour accomplir une entreprise.",
+     "ref": "C3, Commentaire de la sourate du Prologue (v. 3, 4 et 5), p. 1"
+    },
+    {
+     "titre": "L'ordre des idées",
+     "texte": "Les noms et attributs, puis l'adoration, puis la demande d'aide.",
+     "ref": "C3, Commentaire de la sourate du Prologue (v. 3, 4 et 5), p. 1"
+    },
+    {
+     "titre": "Le schéma des deux flèches",
+     "texte": "Flèche vers le haut : « C'est Toi que nous adorons ! »\nFlèche vers le bas : « C'est Toi dont nous implorons le secours ! »\nL'image ne donne pas d'autre explication.",
+     "ref": "Image du cours (deux flèches), sans page"
+    }
+   ]
+  },
+  {
+   "id": "exegese-09",
+   "titre": "Al-Fâtiha : versets 6 et 7",
+   "sections": [
+    {
+     "titre": "« 'ihdinâ »",
+     "texte": "Du verbe « hadâ », qui signifie : montrer, indiquer.",
+     "ref": "Commentaire de la sourate du Prologue (v. 5 à 7), p. 1"
+    },
+    {
+     "titre": "« as-sirât »",
+     "texte": "Trois lectures : avec un sîn, avec un sâd, ou « az-zirât » avec un zâ'.\nLe sens est identique : la voie, la route.",
+     "ref": "Commentaire de la sourate du Prologue (v. 5 à 7), p. 1"
+    },
+    {
+     "titre": "« al-mustaqîm »",
+     "texte": "Droit, non courbé.",
+     "ref": "Commentaire de la sourate du Prologue (v. 5 à 7), p. 1"
+    },
+    {
+     "titre": "Ce que le croyant demande",
+     "texte": "Que Dieu lui indique le chemin le plus rapide qui mène à Lui, « car la ligne droite est le moyen le plus rapide d'aller d'un endroit à un autre ».\nC'est demander l'aide de Dieu pour comprendre et suivre à la lettre la révélation.",
+     "ref": "Commentaire de la sourate du Prologue (v. 5 à 7), p. 1"
+    },
+    {
+     "titre": "Remarque",
+     "texte": "« l'indication ne décrit pas le chemin lui-même mais les gens qui l'empruntent »",
+     "ref": "Commentaire de la sourate du Prologue (v. 5 à 7), p. 1"
+    },
+    {
+     "titre": "« An'amta » : les personnes comblées de bienfaits",
+     "texte": "Décrites dans un autre verset : « les prophètes, les justes, les martyrs et les saints » (4 : 69).",
+     "ref": "Commentaire de la sourate du Prologue (v. 5 à 7), p. 2"
+    },
+    {
+     "titre": "« al-maghdûbi 'alayhim »",
+     "texte": "Ce groupe semble davantage faire référence aux personnes qui dévient de la voie droite de manière délibérée, « en pleine connaissance de leurs erreurs ».",
+     "ref": "Commentaire de la sourate du Prologue (v. 5 à 7), p. 2"
+    },
+    {
+     "titre": "« wa lâ d-dâllîn »",
+     "texte": "Les personnes qui dévient involontairement, par ignorance, de la voie menant à Dieu.",
+     "ref": "Commentaire de la sourate du Prologue (v. 5 à 7), p. 2"
+    },
+    {
+     "titre": "La particule « ghayri »",
+     "texte": "Le document annonce deux compréhensions possibles de l'opposition qu'elle introduit, sans les nommer. À compléter avec le cours.",
+     "ref": "Commentaire de la sourate du Prologue (v. 5 à 7), p. 2"
+    },
+    {
+     "titre": "Enseignements tirés de la sourate",
+     "texte": "La manière de s'adresser à Dieu lorsqu'on L'invoque.\nTout croyant a un besoin perpétuel de la guidée divine.\nLe croyant n'est à l'abri ni de la colère divine, ni de l'égarement.\nL'importance du groupe en Islam.\nUne règle de bienséance quand on parle de Dieu.",
+     "ref": "Commentaire de la sourate du Prologue (v. 5 à 7), p. 2"
+    }
+   ]
+  },
+  {
+   "id": "exegese-10",
+   "titre": "Al-Fâtiha : la prière partagée et l'invocation",
+   "sections": [
+    {
+     "titre": "Le partage",
+     "texte": "Allah dit : « J'ai partagé la prière en deux parts, l'une pour Moi, l'autre pour Mon Serviteur, et à Mon Serviteur ce qu'il demande. »\nHadith rapporté par Mouslim.",
+     "ref": "Image du cours (hadith), sans page"
+    },
+    {
+     "titre": "« Louanges à Allah, Seigneur des Mondes. »",
+     "texte": "Réponse : « Mon Serviteur M'a loué. »",
+     "ref": "Image du cours (hadith), sans page"
+    },
+    {
+     "titre": "« Le Clément, le Miséricordieux. »",
+     "texte": "Réponse : « Mon Serviteur M'a rendu les hommages. »",
+     "ref": "Image du cours (hadith), sans page"
+    },
+    {
+     "titre": "« Le Maître du Jour de la Rétribution. »",
+     "texte": "Réponse : « Mon Serviteur M'a glorifié. »",
+     "ref": "Image du cours (hadith), sans page"
+    },
+    {
+     "titre": "« C'est Toi que nous adorons et c'est Toi que nous implorons. »",
+     "texte": "Réponse : « Cela Nous concerne Moi et Mon Serviteur, et à Mon Serviteur ce qu'il demande. »",
+     "ref": "Image du cours (hadith), sans page"
+    },
+    {
+     "titre": "« Guide-nous vers le droit chemin… »",
+     "texte": "Jusqu'à la fin de la sourate. Réponse : « Cela est pour Mon Serviteur, et à Mon Serviteur ce qu'il demande. »",
+     "ref": "Image du cours (hadith), sans page"
+    },
+    {
+     "titre": "La bienséance de l'invocation",
+     "texte": "Le schéma se lit de droite à gauche :\n1. Louange : du verset 1 au verset 4.\n2. Exaltation : verset 5.\n3. Demande : du verset 6 au verset 7.",
+     "ref": "Image du cours (bienséance relatives à l'invocation), sans page"
+    }
+   ]
+  },
+  {
+   "id": "exegese-11",
+   "titre": "Al-A'lâ (87) : présentation et versets 1 à 5",
+   "sections": [
+    {
+     "titre": "La sourate",
+     "texte": "Mecquoise. Son titre vient du premier verset, qui appelle à glorifier Dieu le Très Haut.",
+     "ref": "Al-A'lâ, commentaire, v. 1 et 2, p. 1"
+    },
+    {
+     "titre": "Quand le Prophète ﷺ la récitait",
+     "texte": "Régulièrement, dans les prières des deux fêtes, la prière du vendredi et la prière du midi (Muslim).",
+     "ref": "Al-A'lâ, commentaire, v. 1 et 2, p. 1"
+    },
+    {
+     "titre": "Ses thèmes",
+     "texte": "Dieu, son essence, ses attributs et ses bienfaits.\nLe Coran et la prédication.\nL'attitude des croyants et des impies.\nLes anciennes écritures.",
+     "ref": "Al-A'lâ, commentaire, v. 1 et 2, p. 1"
+    },
+    {
+     "titre": "Verset 1 : « sabbih »",
+     "texte": "Ordre de glorifier Dieu en exaltant Sa perfection et en Lui ôtant tout défaut. Il implique un acte verbal : prononcer « subhâna Allah » en ayant le sens présent à l'esprit.\nAprès ce verset, le Prophète ﷺ et les compagnons disaient : « subhâna rabbî Al-A'lâ ».",
+     "ref": "Al-A'lâ, commentaire, v. 1 et 2, p. 1"
+    },
+    {
+     "titre": "Verset 1 : « al-a'lâ » (1re caractéristique)",
+     "texte": "Le Très-Haut : Il est au-dessus de Ses créatures.",
+     "ref": "Al-A'lâ, commentaire, v. 1 et 2, p. 1"
+    },
+    {
+     "titre": "Verset 2 : « créé » (2e)",
+     "texte": "Le verbe n'a pas de complément, pour montrer que Dieu a tout créé.",
+     "ref": "Al-A'lâ, commentaire, v. 1 et 2, p. 2"
+    },
+    {
+     "titre": "Verset 2 : « agencé, équilibré » (3e)",
+     "texte": "Dieu crée avec harmonie et équilibre. Exemples : le ciel qui tient sans pilier, les étoiles pour se guider.\nL'être humain a le meilleur agencement (95 : 4).",
+     "ref": "Al-A'lâ, commentaire, v. 1 et 2, p. 2"
+    },
+    {
+     "titre": "Verset 3 : « prédéterminé » (4e)",
+     "texte": "Deux sens possibles : la prédestination (qadar) des créatures, ou les spécificités différentes données à chacune.",
+     "ref": "Al-A'lâ, commentaire, v. 3 à 5, p. 1"
+    },
+    {
+     "titre": "Verset 3 : « guidé » (5e)",
+     "texte": "Dieu a guidé chaque être vers ce dont il a besoin (l'instinct). Exemple : l'humain boit lorsqu'il a soif.\nLe terme vaut aussi pour les fonctionnements mécaniques : le soleil guidé vers le couchant.",
+     "ref": "Al-A'lâ, commentaire, v. 3 à 5, p. 1"
+    },
+    {
+     "titre": "Versets 4 et 5 (6e et 7e)",
+     "texte": "Dieu fait sortir les plantes, d'abord vertes et fraîches, puis les fait devenir sombres et noires.\nDeux verbes, deux actes : « faire sortir » puis « faire devenir sombre ». De même pour l'être humain : Dieu « fait naître » puis « fait mourir ».",
+     "ref": "Al-A'lâ, commentaire, v. 3 à 5, p. 1"
+    }
+   ]
+  },
+  {
+   "id": "exegese-12",
+   "titre": "Al-A'lâ : le tasbîh sous 4 angles",
+   "sections": [
+    {
+     "titre": "Au centre du schéma",
+     "texte": "رَبِّكَ, entouré des quatre angles de méditation.",
+     "ref": "Image du cours (Faire le Tasbîh à partir de 4 angles de méditation), sans page"
+    },
+    {
+     "titre": "Le Très-Haut",
+     "texte": "الأعلى",
+     "ref": "Image du cours (Faire le Tasbîh à partir de 4 angles de méditation), sans page"
+    },
+    {
+     "titre": "Il « crée et agence avec harmonie »",
+     "texte": "خلق فسوى",
+     "ref": "Image du cours (Faire le Tasbîh à partir de 4 angles de méditation), sans page"
+    },
+    {
+     "titre": "Il « prédétermine et guide »",
+     "texte": "قدر فهدى",
+     "ref": "Image du cours (Faire le Tasbîh à partir de 4 angles de méditation), sans page"
+    },
+    {
+     "titre": "Il « fait germer de terre les pâturages, pour les réduire ensuite en sombre fourrage »",
+     "texte": "أخرج المرعى فجعله غثاء",
+     "ref": "Image du cours (Faire le Tasbîh à partir de 4 angles de méditation), sans page"
+    },
+    {
+     "titre": "Une coquille probable",
+     "texte": "L'image écrit عثاء. Le verset 5 d'al-A'lâ porte غثاء, avec un ghayn : c'est cette forme qui est reprise ici.",
+     "ref": "Image du cours (Faire le Tasbîh à partir de 4 angles de méditation), sans page"
+    }
+   ]
+  },
+  {
+   "id": "exegese-13",
+   "titre": "Al-A'lâ : versets 6 à 12",
+   "sections": [
+    {
+     "titre": "Verset 6 : « Nous t'enseignerons Le Coran »",
+     "texte": "Propos adressé au Prophète ﷺ : c'est Dieu qui lui fera retenir les versets, lui en enseignera le sens et les variantes de lecture. Voir aussi 75 : 16-19.",
+     "ref": "Al-A'lâ, commentaire, v. 6 et 7, p. 1"
+    },
+    {
+     "titre": "Verset 6 : « lâ tansâ », deux avis",
+     "texte": "Avis de la majorité : une information, une promesse divine. Le verset mentionne un miracle : le Prophète ﷺ n'oubliait rien de la révélation, alors qu'il était analphabète.\nAutre avis : une interdiction d'oublier, donc une exhortation à réviser le Coran en permanence. Ibn Juzayy le dit très minoritaire.",
+     "ref": "Al-A'lâ, commentaire, v. 6 et 7, p. 1"
+    },
+    {
+     "titre": "Verset 7 : « sauf ce qu'il plaira à Dieu que tu oublies »",
+     "texte": "Rappel que ne pas oublier est un don divin. Certains y voient une preuve de l'existence de l'abrogeant et de l'abrogé dans le Coran.",
+     "ref": "Al-A'lâ, commentaire, v. 6 et 7, p. 1"
+    },
+    {
+     "titre": "Verset 7 : l'apparent et le caché",
+     "texte": "Dieu voit l'effort extérieur du Prophète ﷺ (la lecture quotidienne) et le souci que renferme son cœur. Il observe nos actes et aussi nos cœurs.",
+     "ref": "Al-A'lâ, commentaire, v. 6 et 7, p. 1"
+    },
+    {
+     "titre": "Verset 8 : « la voie la plus aisée (al-yusrâ) »",
+     "texte": "L'Islam, voie de la facilité.\nAutres avis : le Coran, dont l'apprentissage sera facilité ; les bonnes actions ; l'accès au Paradis.",
+     "ref": "Al-A'lâ, commentaire, v. 8 à 12, p. 1"
+    },
+    {
+     "titre": "Verset 9",
+     "texte": "Dieu demande au Prophète ﷺ d'interpeller la nature originelle de l'homme par la voix du Coran.\nIbn Kathîr y voit une règle d'enseignement : s'assurer d'abord que les apprenants sont aptes à comprendre.",
+     "ref": "Al-A'lâ, commentaire, v. 8 à 12, p. 1"
+    },
+    {
+     "titre": "Verset 10",
+     "texte": "« s'en rappellera » : le « sîn » du futur implique une « promesse certaine » ou une « conséquence certaine ».\n« craint » : celui qui craint Dieu.",
+     "ref": "Al-A'lâ, commentaire, v. 8 à 12, p. 1"
+    },
+    {
+     "titre": "Verset 11 : « Le plus malheureux (al-ashqâ) »",
+     "texte": "Celui qui persiste dans la négation (kufr), d'où son malheur lors du jugement dernier.",
+     "ref": "Al-A'lâ, commentaire, v. 8 à 12, p. 1"
+    },
+    {
+     "titre": "Verset 12",
+     "texte": "Selon certains exégètes, révélé au sujet d'Al-Walîd b. Al-Mughîra et de 'Utba b. Rabî'a, très hostiles à l'Islam.\n« le plus grand feu » : celui de l'enfer, dont l'intensité dépasse tous les feux du bas monde.",
+     "ref": "Al-A'lâ, commentaire, v. 8 à 12, p. 1"
+    }
+   ]
+  },
+  {
+   "id": "exegese-14",
+   "titre": "Vocabulaire : yassara et sahhala (al-A'lâ, à confirmer)",
+   "sections": [
+    {
+     "titre": "سَهَّلَ = يَسَّرَ",
+     "texte": "Les deux racines ي س ر (yusr) et س هـ ل (sahl) partagent un champ de sens : la facilité, la douceur et la souplesse. Elles expriment l'absence de difficulté, de rudesse et de contrainte.",
+     "ref": "Image envoyée avec le cours (racines yusr et sahl), sans page"
+    },
+    {
+     "titre": "La racine y-s-r",
+     "texte": "La douceur et la souplesse (اللين والانقياد) : une attitude docile, conciliante et dépourvue de rigidité.\nLa facilité (السهولة) : l'absence de difficulté, de contrainte excessive ou de complication.",
+     "ref": "Image envoyée avec le cours (racines yusr et sahl), sans page"
+    },
+    {
+     "titre": "Sur le plan lexical",
+     "texte": "Les deux verbes peuvent signifier « rendre une chose facile ».\nConfirmé par Lisân al-'Arab, et par l'emploi de نُسَهِّلُ chez Ibn Kathîr pour expliquer نُيَسِّرُ.",
+     "ref": "Image envoyée avec le cours (racines yusr et sahl), sans page"
+    },
+    {
+     "titre": "Dans certaines constructions coraniques",
+     "texte": "Yassara peut dire davantage que l'allègement d'une difficulté : « Il l'a préparé et disposé à quelque chose. »\nAttesté notamment chez Al-Tabarî et Ibn 'Âshûr.",
+     "ref": "Image envoyée avec le cours (racines yusr et sahl), sans page"
+    },
+    {
+     "titre": "La sourate, à confirmer",
+     "texte": "L'image ne nomme pas la sourate. Les notes de cours citent le même verbe au verset 8 d'al-A'lâ : « Wa nuyassiruka lil-yusrâ » (87 : 8).",
+     "ref": "Al-A'lâ, Notes de cours, p. 2"
+    }
+   ]
+  },
+  {
+   "id": "exegese-15",
+   "titre": "Al-A'lâ : versets 13 à 17",
+   "sections": [
+    {
+     "titre": "Verset 13 : « suspendu entre la mort et la vie »",
+     "texte": "Caractéristique des gens de l'enfer : ni apaisés par la mort, ni en mesure de vivre une vie convenable (voir 35 : 36).",
+     "ref": "Al-A'lâ, commentaire, v. 13 à 17, p. 1"
+    },
+    {
+     "titre": "Verset 14 : « purifie (tazakkâ) »",
+     "texte": "Plusieurs sens d'après Ibn Juzayy : la purification de la mécréance et des péchés, la purification rituelle de la salat, ou la zakat.\nCertains y voient la zakat al-fitr, donnée à la fin du mois de Ramadan.",
+     "ref": "Al-A'lâ, commentaire, v. 13 à 17, p. 1"
+    },
+    {
+     "titre": "Verset 15 : le « dhikr »",
+     "texte": "Les « takbîrât » récités avant la prière de l'aïd, ou l'appel à la prière de manière plus générale.",
+     "ref": "Al-A'lâ, commentaire, v. 13 à 17, p. 1"
+    },
+    {
+     "titre": "Verset 15 : « fasallâ »",
+     "texte": "La salat de l'Aïd, pour ceux qui lisent zakat al-fitr au verset précédent. Pour les autres, les cinq salat quotidiennes.",
+     "ref": "Al-A'lâ, commentaire, v. 13 à 17, p. 1"
+    },
+    {
+     "titre": "Verset 16 : « tu'thirûn »",
+     "texte": "Le « tâ' » implique une allocution généralisée : l'être humain donne en général préférence à la vie de ce bas monde. Ce caractère est déjà mentionné dans les feuillets d'Abraham et de Moïse.",
+     "ref": "Al-A'lâ, commentaire, v. 13 à 17, p. 1"
+    },
+    {
+     "titre": "Verset 17 : « meilleur (khayr) »",
+     "texte": "La meilleure des vies est celle de l'au-delà. Le document compare 3 : 14 (la vie d'ici-bas) et 3 : 15 (l'au-delà).",
+     "ref": "Al-A'lâ, commentaire, v. 13 à 17, p. 1"
+    }
+   ]
+  },
+  {
+   "id": "exegese-16",
+   "titre": "Al-A'lâ, verset 14 : les avis sur « tazakkâ »",
+   "sections": [
+    {
+     "titre": "Le mot falâh",
+     "texte": "« Aflaha » vient de la racine F-L-H, associée au succès et à la prospérité. On la retrouve dans l'adhân : « Hayya 'ala al-falâh ».",
+     "ref": "Al-A'lâ, Notes de cours, p. 3"
+    },
+    {
+     "titre": "La croyance, les actes, les intentions",
+     "texte": "Ibn 'Abbâs, 'Atâ' et 'Ikrima : se purifier du polythéisme par la foi.\nAl-Hasan et Ar-Rabî' : avoir des œuvres pures, vertueuses et qui croissent dans le bien.\nQatâda : se purifier par une bonne action.\nAvis sans nom : purifier ses œuvres de l'ostentation (riyâ') et des manquements.\nIbn Juzzay : le polythéisme et les désobéissances.",
+     "ref": "Al-A'lâ, Notes de cours, p. 3"
+    },
+    {
+     "titre": "La purification rituelle",
+     "texte": "Ibn Juzzay : la purification préalable à la prière, un autre sens possible.",
+     "ref": "Al-A'lâ, Notes de cours, p. 3"
+    },
+    {
+     "titre": "Les aumônes",
+     "texte": "Abû Sa'îd Al-Khudrî, Ibn 'Umar, Abû Al-'Âliya : zakât al-fitr, suivie de la prière de l'Aïd.\nIbn Sîrîn : donner l'aumône puis sortir pour prier.\nAbû Al-Ahwas et 'Atâ' : l'ensemble des aumônes.",
+     "ref": "Al-A'lâ, Notes de cours, p. 3"
+    },
+    {
+     "titre": "L'objection rapportée par Al-Baghawî",
+     "texte": "La sourate est mecquoise, or zakât al-fitr et la prière de l'Aïd n'existaient pas encore à La Mecque.",
+     "ref": "Al-A'lâ, Notes de cours, p. 4"
+    },
+    {
+     "titre": "Verset 15 : mentionner le nom de son Seigneur",
+     "texte": "Sens général : évoquer et se rappeler Allah.\nIbn 'Abbâs, d'après 'Atâ' : se souvenir du retour vers Allah.\nAd-Dahhâk : les takbîrât en chemin vers la prière de l'Aïd.\nAutres avis : le takbîr d'ouverture ; évoquer Allah intérieurement ; réciter la basmala au début d'une sourate.",
+     "ref": "Al-A'lâ, Notes de cours, p. 4"
+    }
+   ]
+  },
+  {
+   "id": "exegese-17",
+   "titre": "Al-A'lâ : la tazkiya",
+   "sections": [
+    {
+     "titre": "Le sens du mot",
+     "texte": "Deux significations : la purification, et le développement ou la croissance.\nNafs : le soi, la personne ou l'âme humaine.",
+     "ref": "Al-A'lâ, Notes de cours, p. 5"
+    },
+    {
+     "titre": "Ce qu'elle implique",
+     "texte": "Se purifier du polythéisme, des péchés, de l'ostentation, de l'orgueil, de la jalousie.\nDévelopper la foi, la sincérité, la patience, la gratitude, l'humilité.",
+     "ref": "Al-A'lâ, Notes de cours, p. 5"
+    },
+    {
+     "titre": "L'ouvrage cité",
+     "texte": "Ihyâ' 'Ulûm ad-Dîn, de l'imam Abû Hâmid Al-Ghazâlî, sur les maladies du cœur et leurs traitements.",
+     "ref": "Al-A'lâ, Notes de cours, p. 5"
+    },
+    {
+     "titre": "L'invocation (Sahîh Muslim)",
+     "texte": "« Ô Allah ! Accorde à mon âme sa piété (taqwâ) et purifie-la, car Tu es Celui qui la purifie le mieux. Tu es son Protecteur et son Maître. »",
+     "ref": "Al-A'lâ, Notes de cours, p. 5"
+    },
+    {
+     "titre": "Les trois questions des notes",
+     "texte": "Quel est l'état réel de mon cœur ?\nAi-je identifié mes maladies ?\nQuel traitement concret vais-je entreprendre ?",
+     "ref": "Al-A'lâ, Notes de cours, p. 6"
+    },
+    {
+     "titre": "Les deux certitudes",
+     "texte": "La réussite est liée à la purification.\nLe dhikr et la salât sont des voies majeures de cette purification.",
+     "ref": "Al-A'lâ, Notes de cours, p. 9"
+    }
+   ]
+  },
+  {
+   "id": "exegese-18",
+   "titre": "Al-A'lâ, versets 16 et 17 : dunyâ et âkhira",
+   "sections": [
+    {
+     "titre": "« Tu'thirûna »",
+     "texte": "La préférence accordée à une chose plutôt qu'à une autre. La dunyâ est visible, immédiate, mesurable et familière.",
+     "ref": "Al-A'lâ, Notes de cours, p. 6"
+    },
+    {
+     "titre": "Un moyen, non une fin",
+     "texte": "Le travail, la famille, les projets et les biens licites ne sont pas condamnés : ils peuvent préparer l'au-delà, par une intention sincère et si les actes sont licites.",
+     "ref": "Al-A'lâ, Notes de cours, p. 7"
+    },
+    {
+     "titre": "Deux qualités de l'au-delà",
+     "texte": "« khayrun » : meilleur. « abqâ » : plus durable.",
+     "ref": "Al-A'lâ, Notes de cours, p. 7"
+    },
+    {
+     "titre": "Le hadith de la vallée d'or",
+     "texte": "Le fils d'Adam qui posséderait une vallée d'or en désirerait une seconde.",
+     "ref": "Al-A'lâ, Notes de cours, p. 7"
+    },
+    {
+     "titre": "« Al-hayawân » (29 : 64)",
+     "texte": "La vie véritable : celle de la demeure de l'au-delà.",
+     "ref": "Al-A'lâ, Notes de cours, p. 8"
+    }
+   ]
+  },
+  {
+   "id": "exegese-19",
+   "titre": "Al-A'lâ : versets 18 et 19, les feuillets",
+   "sections": [
+    {
+     "titre": "« ceci (hadhâ) »",
+     "texte": "Ce qui est dit aux versets 14 à 17, ou tous les enseignements de la sourate.\nC'est un sens identique qui revient dans les feuillets précédents, et non des termes identiques.",
+     "ref": "Al-A'lâ, commentaire, v. 18 et 19, p. 1"
+    },
+    {
+     "titre": "À vérifier avec l'enseignant : une phrase du commentaire",
+     "texte": "Parmi ces enseignements, il écrit « préférer la vie d'ici-bas à l'au-delà ». Les notes de cours parlent au contraire de « la supériorité de l'au-delà » (p. 8). Les mots semblent inversés dans le commentaire.",
+     "ref": "Al-A'lâ, commentaire, v. 18 et 19, p. 1"
+    },
+    {
+     "titre": "« al-ûlâ »",
+     "texte": "Les feuillets des premiers Prophètes, dont ceux de Moïse et d'Abraham.",
+     "ref": "Al-A'lâ, commentaire, v. 18 et 19, p. 1"
+    },
+    {
+     "titre": "Pourquoi Abraham et Moïse ?",
+     "texte": "Parce que les Arabes de la péninsule connaissaient ces feuillets.",
+     "ref": "Al-A'lâ, commentaire, v. 18 et 19, p. 1"
+    },
+    {
+     "titre": "Ibrâhîm",
+     "texte": "Connu des Mecquois par son lien avec la Ka'ba et son fils Ismâ'îl. L'appel au Tawhîd prolonge sa religion monothéiste.",
+     "ref": "Al-A'lâ, Notes de cours, p. 8"
+    },
+    {
+     "titre": "Mûsâ",
+     "texte": "Destinataire de la Torah, figure majeure de l'histoire prophétique et des Gens du Livre.",
+     "ref": "Al-A'lâ, Notes de cours, p. 8"
+    },
+    {
+     "titre": "Le contenu des feuillets",
+     "texte": "Le commentaire dit qu'ils ne contiennent que des enseignements, dix feuillets pour Moïse. Il s'appuie sur Abû Dharr, et cite un exemple : l'homme qui dispose de quatre heures.",
+     "ref": "Al-A'lâ, commentaire, v. 18 et 19, p. 1"
+    },
+    {
+     "titre": "À vérifier avec l'enseignant : le récit d'Abû Dharr",
+     "texte": "Les notes de cours disent qu'un long récit attribué à Abû Dharr sur les feuillets d'Ibrâhîm « a été jugé faible » et retiré du support : « Il ne faut pas le réintroduire comme hadith authentique. » Le commentaire le cite sans cette réserve.",
+     "ref": "Al-A'lâ, Notes de cours, p. 9"
+    },
+    {
+     "titre": "La continuité du message",
+     "texte": "Les prophètes ont appelé à l'adoration d'Allah, à la responsabilité morale, à la justice et à la préparation à l'au-delà. Les législations ont pu varier.",
+     "ref": "Al-A'lâ, Notes de cours, p. 8"
+    }
+   ]
+  },
+  {
+   "id": "exegese-20",
+   "titre": "Al-Ghâshiya (88) : présentation",
+   "sections": [
+    {
+     "titre": "Le nom",
+     "texte": "L'enveloppante. Il vient du mot Al-Ghâshiya, au premier verset.",
+     "ref": "Al-Ghâshiya, introduction, p. 1"
+    },
+    {
+     "titre": "La période",
+     "texte": "Une des premières sourates révélées, quand le Prophète ﷺ avait commencé à prêcher publiquement et que les habitants de la Mecque l'ignoraient avec insouciance.",
+     "ref": "Al-Ghâshiya, introduction, p. 1"
+    },
+    {
+     "titre": "Les deux points du prêche",
+     "texte": "Le Monothéisme (tawhîd) et l'Au-delà (âkhira). Les gens de La Mecque reniaient les deux.",
+     "ref": "Al-Ghâshiya, introduction, p. 1"
+    },
+    {
+     "titre": "1. Le Jour et les deux groupes",
+     "texte": "Un groupe ira en Enfer, l'autre atteindra le Paradis.",
+     "ref": "Al-Ghâshiya, introduction, p. 1"
+    },
+    {
+     "titre": "2. L'invitation à observer",
+     "texte": "Le chameau, le ciel, les montagnes, la terre : est-ce arrivé sans la sagesse d'un Concepteur ?\nCelui qui a créé tout ceci peut aussi créer l'homme une seconde fois.",
+     "ref": "Al-Ghâshiya, introduction, p. 2"
+    },
+    {
+     "titre": "3. Le rôle du Prophète ﷺ",
+     "texte": "« ton seul devoir est d'exhorter, alors exhorte-les »",
+     "ref": "Al-Ghâshiya, introduction, p. 2"
+    },
+    {
+     "titre": "Son mérite",
+     "texte": "Le Prophète ﷺ la lisait régulièrement dans la prière du vendredi et des deux fêtes, ainsi que la sourate al-A'lâ.",
+     "ref": "Al-Ghâshiya, introduction, p. 2"
+    }
+   ]
+  },
+  {
+   "id": "exegese-21",
+   "titre": "Al-Ghâshiya : versets 1 à 7",
+   "sections": [
+    {
+     "titre": "Verset 1 : « hal atâka »",
+     "texte": "Jamais ne t'est parvenu d'informations sur cette attente du verdict final, alors écoute.",
+     "ref": "Al-Ghâshiya, v. 1 à 7, p. 1"
+    },
+    {
+     "titre": "Verset 1 : l'enveloppante (ghâshiya)",
+     "texte": "Un des noms du Jour de la résurrection : l'attente du verdict divin couvrira et assaillira les gens, surtout les négateurs (voir 36 : 52).",
+     "ref": "Al-Ghâshiya, v. 1 à 7, p. 1"
+    },
+    {
+     "titre": "Le récit rapporté",
+     "texte": "Le Prophète ﷺ s'arrête près d'une femme qui récite ce verset, puis dit : « Oui, elle m'est parvenue. »",
+     "ref": "Al-Ghâshiya, v. 1 à 7, p. 1"
+    },
+    {
+     "titre": "Verset 2 : les visages humiliés",
+     "texte": "Ces faces se soumettront, mais leur action ne servira plus à rien.",
+     "ref": "Al-Ghâshiya, v. 1 à 7, p. 1"
+    },
+    {
+     "titre": "Verset 3 : « abîmés, harassés (usé par la fatigue) »",
+     "texte": "Abîmés par leurs mauvais agissements dans le bas monde, harassés à cause des lourdes chaînes (voir 40 : 71, 72).",
+     "ref": "Al-Ghâshiya, v. 1 à 7, p. 1"
+    },
+    {
+     "titre": "Verset 4 : « ardent »",
+     "texte": "Le feu de l'Enfer est plus intense que la chaleur que l'on connaît.",
+     "ref": "Al-Ghâshiya, v. 1 à 7, p. 1"
+    },
+    {
+     "titre": "Verset 5 : « source bouillante »",
+     "texte": "Les négateurs chercheront à boire et ne trouveront qu'une source dont le bouillonnement est à son maximum.",
+     "ref": "Al-Ghâshiya, v. 1 à 7, p. 2"
+    },
+    {
+     "titre": "Verset 6 : « le darî' »",
+     "texte": "Un arbre de Feu (Ibn 'Abbâs). Pour Sa'îd b. Jubayr, les arbres Zaqqûm.\nLe Coran mentionne aussi le « Ghislîn » (69 : 36) : d'après les exégètes, le pus des damnés.",
+     "ref": "Al-Ghâshiya, v. 1 à 7, p. 2"
+    },
+    {
+     "titre": "Verset 7",
+     "texte": "Cette nourriture n'a aucune utilité pour le corps et ne coupe pas la faim. « Elle n'est que châtiment supplémentaire. »",
+     "ref": "Al-Ghâshiya, v. 1 à 7, p. 2"
+    }
+   ]
+  },
+  {
+   "id": "exegese-22",
+   "titre": "Al-Ghâshiya, verset 6 : le ḍarīʿ selon Ibn Kathîr",
+   "sections": [
+    {
+     "titre": "Un arbre de Feu",
+     "texte": "Ibn 'Abbâs, selon la transmission de 'Alî ibn Abî Talhah.",
+     "ref": "Image du cours (Le ḍarīʿ), sans page (Ibn Kathîr, n° 1)"
+    },
+    {
+     "titre": "Le zaqqûm (زقوم)",
+     "texte": "Sa'îd ibn Jubayr. Selon une autre explication rapportée de lui, il s'agirait de pierres.",
+     "ref": "Image du cours (Le ḍarīʿ), sans page (Ibn Kathîr, n° 2)"
+    },
+    {
+     "titre": "Le shibriq (شبرق), une plante épineuse",
+     "texte": "Ibn 'Abbâs, Mujâhid, 'Ikrimah, Abû al-Jawzâ' et Qatâdah.\n'Ikrimah : elle pousse au ras du sol.",
+     "ref": "Image du cours (Le ḍarīʿ), sans page (Ibn Kathîr, n° 3 et 5)"
+    },
+    {
+     "titre": "Un nom qui change",
+     "texte": "Qatâdah : les Quraysh l'appelaient shibriq au printemps et ḍarīʿ en été, lorsqu'elle se desséchait.\nMujâhid, cité par al-Bukhârî : les habitants du Hijâz la nomment ḍarīʿ lorsqu'elle se dessèche. Elle est alors toxique.",
+     "ref": "Image du cours (Le ḍarīʿ), sans page (Ibn Kathîr, n° 4 et 6)"
+    },
+    {
+     "titre": "Une nourriture",
+     "texte": "Qatâdah : « l'une des nourritures les plus mauvaises, les plus répugnantes et les plus abjectes ».",
+     "ref": "Image du cours (Le ḍarīʿ), sans page (Ibn Kathîr, n° 7)"
+    }
+   ]
+  },
+  {
+   "id": "exegese-23",
+   "titre": "Al-Ghâshiya : passages cités dans le cours",
+   "sections": [
+    {
+     "titre": "Le hadith de Mu'adh ibn Jabal",
+     "texte": "Il demande : « Ô Messager d'Allah ! Serons-nous donc tenus responsables de ce que nous prononçons ? »\nLe Prophète ﷺ répond : « Que ta mère te perde, ô Mu'adh ! Qu'est-ce qui précipite les gens dans le Feu sur leurs visages, ou sur leurs nez, si ce n'est la récolte de leurs langues ? »",
+     "ref": "Image du cours (Quelques passages cités dans le cours), sans page"
+    },
+    {
+     "titre": "Le verset cité",
+     "texte": "« Ce jour-là, il y aura des visages resplendissants. » « qui regarderont leur Seigneur » (75 : 22-23)\nوُجُوهٌ يَوْمَئِذٍ نَّاضِرَةٌ إِلَىٰ رَبِّهَا نَاظِرَةٌ",
+     "ref": "Image du cours (Quelques passages cités dans le cours), sans page"
+    },
+    {
+     "titre": "Le mot نصب",
+     "texte": "Hadith d'Abou Houreira : Jibril vient au Prophète ﷺ et lui dit que Khadidja arrive avec un récipient contenant un condiment, de la nourriture ou de l'eau.\n« Quand elle arrivera, transmets lui le salam de son Seigneur ainsi que le mien et annonce lui la bonne nouvelle d'un palais de perles au paradis exempt de tout bruit et de toute fatigue ».",
+     "ref": "Image du cours (Quelques passages cités dans le cours), sans page"
+    },
+    {
+     "titre": "Le lien avec la sourate",
+     "texte": "Le résumé de la séance sur al-Ghâshiya cite un « hadith de Mouad » et la demeure sans fatigue annoncée à Khadīja.",
+     "ref": "Résumé IA du 7 novembre 2026, exemples et références"
+    }
+   ]
+  },
+  {
+   "id": "exegese-24",
+   "titre": "Al-Ghâshiya : versets 8 à 16, le Paradis",
+   "sections": [
+    {
+     "titre": "Verset 8",
+     "texte": "Après les malheureux, Dieu fait l'éloge des bienheureux : des visages radieux, parce qu'ils ont bien agi dans l'ici-bas.",
+     "ref": "Al-Ghâshiya, v. 8 à 16, p. 1"
+    },
+    {
+     "titre": "Verset 9 : deux caractéristiques",
+     "texte": "Extérieure : leurs visages seront épanouis.\nIntérieure : ils seront satisfaits de ce qu'ils avaient accompli.",
+     "ref": "Al-Ghâshiya, v. 8 à 16, p. 1"
+    },
+    {
+     "titre": "Les traits du Paradis",
+     "texte": "Le document annonce sept traits, dans les versets 10 à 16.",
+     "ref": "Al-Ghâshiya, v. 8 à 16, p. 1"
+    },
+    {
+     "titre": "Verset 10",
+     "texte": "Un Jardin élevé, splendide, où ils sont en toute sûreté.",
+     "ref": "Al-Ghâshiya, v. 8 à 16, p. 1"
+    },
+    {
+     "titre": "Verset 11",
+     "texte": "On n'y entend pas de futilités (moquerie, mensonge). Il n'y a que paix et salut.",
+     "ref": "Al-Ghâshiya, v. 8 à 16, p. 1"
+    },
+    {
+     "titre": "Verset 12",
+     "texte": "Une source qui coule continuellement. Le terme est générique (jins) : il désigne une multitude de sources.",
+     "ref": "Al-Ghâshiya, v. 8 à 16, p. 1"
+    },
+    {
+     "titre": "Verset 13 : « surur »",
+     "texte": "Des lits élevés, doux, épais.",
+     "ref": "Al-Ghâshiya, v. 8 à 16, p. 1"
+    },
+    {
+     "titre": "Verset 14",
+     "texte": "Des jattes bien remplies et prêtes.",
+     "ref": "Al-Ghâshiya, v. 8 à 16, p. 1"
+    },
+    {
+     "titre": "Versets 15 et 16",
+     "texte": "Des coussins disposés et des tapis déployés.",
+     "ref": "Al-Ghâshiya, v. 8 à 16, p. 1"
+    }
+   ]
+  },
+  {
+   "id": "exegese-25",
+   "titre": "Al-Ghâshiya : versets 17 à 26",
+   "sections": [
+    {
+     "titre": "Verset 17 : le chameau",
+     "texte": "Dieu recommande de méditer sur Ses créatures. Le chameau, parce que c'est la bête la plus utilisée chez les Arabes : très fort, il se soumet pourtant à un maître faible.\nQuelques exemples du document : pieds ronds et mous, longs cils contre le sable, bosse qui sert de réserve énergétique.",
+     "ref": "Al-Ghâshiya, v. 17 à 26, p. 1"
+    },
+    {
+     "titre": "Verset 18 : le ciel",
+     "texte": "Suspendu sans piliers. Il protège des rayonnements nuisibles et des corps venus de l'espace, et assure l'équilibre thermique.",
+     "ref": "Al-Ghâshiya, v. 17 à 26, p. 1"
+    },
+    {
+     "titre": "Verset 19 : les montagnes",
+     "texte": "Bien dressées, bien ancrées, pour la stabilité de la terre.",
+     "ref": "Al-Ghâshiya, v. 17 à 26, p. 1"
+    },
+    {
+     "titre": "Verset 20 : ce que cela prouve",
+     "texte": "Dieu est l'Omnipotent, qui a seul le droit d'être adoré.\nCelui qui a créé tout cela peut aussi créer ce que l'on trouve au paradis.",
+     "ref": "Al-Ghâshiya, v. 17 à 26, p. 2"
+    },
+    {
+     "titre": "Verset 21",
+     "texte": "Le rôle du Prophète ﷺ est de communiquer ce qui lui est révélé, sans se soucier de la réaction des hommes (voir 10 : 99).",
+     "ref": "Al-Ghâshiya, v. 17 à 26, p. 2"
+    },
+    {
+     "titre": "Verset 22 : « musaytir »",
+     "texte": "« celui qui contraint et impose [la foi] »\nLe Prophète ﷺ a combattu des négateurs parce qu'ils combattaient et opprimaient les croyants, non parce qu'ils refusaient l'Islam.",
+     "ref": "Al-Ghâshiya, v. 17 à 26, p. 2"
+    },
+    {
+     "titre": "Versets 23 et 24 : « illâ », deux lectures",
+     "texte": "Mais celui qui tourne le dos au rappel, Dieu le châtiera du plus grand châtiment.\nPour certains exégètes, une exception : communiquer le message à tous, sauf à ceux dont il est persuadé qu'ils ne croiront pas.",
+     "ref": "Al-Ghâshiya, v. 17 à 26, p. 2"
+    },
+    {
+     "titre": "Versets 25 et 26",
+     "texte": "Les négateurs comparaîtront devant Dieu et seront jugés sur leurs actions. Le Prophète ﷺ communique, Dieu se charge de juger.",
+     "ref": "Al-Ghâshiya, v. 17 à 26, p. 2"
+    }
+   ]
+  },
+  {
+   "id": "exegese-26",
+   "titre": "Al-Fajr (89) : présentation et thématiques",
+   "sections": [
+    {
+     "titre": "Versets 1 à 5",
+     "texte": "Les serments divins et l'appel à la réflexion.",
+     "ref": "Image du cours (Les thématiques de la sourate Al Fajr), sans page"
+    },
+    {
+     "titre": "Versets 6 à 14",
+     "texte": "Les peuples rebelles et leur destruction.",
+     "ref": "Image du cours (Les thématiques de la sourate Al Fajr), sans page"
+    },
+    {
+     "titre": "Versets 15 à 20",
+     "texte": "La corruption morale : l'erreur du matérialisme et l'injustice sociale.",
+     "ref": "Image du cours (Les thématiques de la sourate Al Fajr), sans page"
+    },
+    {
+     "titre": "Versets 21 à 26",
+     "texte": "Le Jour du Jugement et le regret des négateurs.",
+     "ref": "Image du cours (Les thématiques de la sourate Al Fajr), sans page"
+    },
+    {
+     "titre": "Versets 27 à 30",
+     "texte": "L'annonce de la félicité pour l'âme apaisée.",
+     "ref": "Image du cours (Les thématiques de la sourate Al Fajr), sans page"
+    },
+    {
+     "titre": "Le nom",
+     "texte": "L'Aube. Le titre vient de l'expression « wal-fajr », par laquelle elle débute.",
+     "ref": "Al-Fajr, introduction, p. 1"
+    },
+    {
+     "titre": "La période",
+     "texte": "La persécution des nouveaux convertis avait commencé à la Mecque. D'où l'avertissement par la fin de 'Âd, de Thamûd et de Pharaon.",
+     "ref": "Al-Fajr, introduction, p. 1"
+    },
+    {
+     "titre": "Le sujet",
+     "texte": "Les récompenses et les châtiments dans l'Au-delà, ce que les Mecquois n'étaient pas prêts à admettre.",
+     "ref": "Al-Fajr, introduction, p. 1"
+    },
+    {
+     "titre": "La première critique",
+     "texte": "L'attitude matérialiste : la richesse n'est pas une récompense, ni la pauvreté une punition. Dieu teste l'homme dans les deux situations.",
+     "ref": "Al-Fajr, introduction, p. 2"
+    },
+    {
+     "titre": "La seconde critique",
+     "texte": "L'orphelin laissé dans le dénuement, les pauvres oubliés, l'héritage des faibles détourné.",
+     "ref": "Al-Fajr, introduction, p. 2"
+    },
+    {
+     "titre": "La fin de la sourate",
+     "texte": "On demandera compte de tout acte. Les regrets de celui qui avait renié ne le sauveront pas. Les vertueux seront appelés à entrer au Paradis.",
+     "ref": "Al-Fajr, introduction, p. 2"
+    }
+   ]
+  },
+  {
+   "id": "exegese-27",
+   "titre": "Al-Fajr : versets 1 à 5, les serments",
+   "sections": [
+    {
+     "titre": "Verset 1 : « fajr », quelle aube ?",
+     "texte": "Qatâda : l'heure de la prière de chaque matin.\nIbn 'Abbâs : la journée, car elle commence par l'aube.\nAussi rapporté : l'aube du premier jour de Muharram, ou celle du jour du sacrifice.",
+     "ref": "Al-Fajr, v. 1 à 7, p. 1"
+    },
+    {
+     "titre": "Verset 2 : les dix nuits, avis de l'immense majorité",
+     "texte": "Les dix premières nuits de Dhû al-Hijja.\nHadith (Al-Bukhârî) : « Il n'y a pas de jours pendant lesquels les bonnes actions sont méritoires autant que ces jours-ci ».",
+     "ref": "Al-Fajr, v. 1 à 7, p. 1"
+    },
+    {
+     "titre": "Verset 2 : les autres avis",
+     "texte": "Les dix premières nuits de Muharram, dont le dixième jour est 'Âchûrâ'.\nLes dernières nuits de Ramadan.\nLes dix premières nuits de Ramadan (Ibn Jurayg).",
+     "ref": "Al-Fajr, v. 1 à 7, p. 1"
+    },
+    {
+     "titre": "Verset 3 : le pair et l'impair, début",
+     "texte": "Ibn 'Abbâs : l'impair est le jour de 'Arafa (9e jour), le pair le jour de l'égorgement (10e).",
+     "ref": "Al-Fajr, v. 1 à 7, p. 1"
+    },
+    {
+     "titre": "Verset 3 : autres avis",
+     "texte": "Hasan Al-Basrî : toutes les créatures.\nL'impair est Dieu, le pair Sa création (hadith d'Al-Bukhârî et Muslim ; 51 : 49).\nAbî Al-'Aliyya et Al-Rabî' b. Anas : les prières de 4 et 2 cycles, et celles de 3 et d'un cycle.",
+     "ref": "Al-Fajr, v. 1 à 7, p. 2"
+    },
+    {
+     "titre": "Verset 4 : la nuit",
+     "texte": "Ibn 'Abbâs et Mujâhid : la nuit au moment où elle se retire.\n'Ikrima : celle passée à Muzdalifa.",
+     "ref": "Al-Fajr, v. 1 à 7, p. 2"
+    },
+    {
+     "titre": "Verset 5",
+     "texte": "Un serment pour qui est doté de raison, dans les moments de l'adoration (pèlerinage, prière).",
+     "ref": "Al-Fajr, v. 1 à 7, p. 2"
+    }
+   ]
+  },
+  {
+   "id": "exegese-28",
+   "titre": "Al-Fajr : versets 6 à 14, les peuples rebelles",
+   "sections": [
+    {
+     "titre": "Verset 6 : 'Âd",
+     "texte": "Au sud de l'Arabie. Rebelles arrogants, à la force physique exceptionnelle (41 : 15).\nIls démentirent le Prophète Hûd. Dieu le sauva avec ceux qui crurent, et abolit les autres par une tornade de sept nuits et huit jours (69 : 6-8).",
+     "ref": "Al-Fajr, v. 1 à 7, p. 2"
+    },
+    {
+     "titre": "Verset 7 : « iram »",
+     "texte": "La plupart des exégètes : une ville du peuple de 'Âd (Alexandrie, une ville au Yémen ou Damas).\nAutres avis : une tribu de 'Âd, ou celle dont il descend. D'autres sens sont avancés : « communauté », « ancien », « anéantit ».",
+     "ref": "Al-Fajr, v. 1 à 7, p. 2"
+    },
+    {
+     "titre": "Verset 7 : « dhâti al-'imâd »",
+     "texte": "La force exceptionnelle de 'Âd. Pour Mujâhid et Ibn 'Abbâs, la longueur exceptionnelle de ces hommes et de ces femmes.",
+     "ref": "Al-Fajr, v. 8 à 14, p. 1"
+    },
+    {
+     "titre": "Verset 8",
+     "texte": "Aucune tribu semblable en puissance. Dieu les anéantit pourtant tous, en raison de leur déni.",
+     "ref": "Al-Fajr, v. 8 à 14, p. 1"
+    },
+    {
+     "titre": "Verset 9 : Thamûd",
+     "texte": "Au Nord de la péninsule. Ils adoraient des idoles et taillaient les rochers pour leurs demeures.\nExterminés par une foudre (41 : 17), un cri (11 : 67) et un cataclysme (7 : 78 ; 91 : 14).\n« wâd » : pour Tâhir b. 'Âchûr, « Wâdî Al-Qurâ », entre Khaybar et Taymâ'.",
+     "ref": "Al-Fajr, v. 8 à 14, p. 1"
+    },
+    {
+     "titre": "Verset 10 : « awtâd (épieux) »",
+     "texte": "Les soldats de Pharaon, qui veillaient au maintien de son ordre (28 : 8).\nMujâhid : il attachait à des pieux les gens qu'il voulait châtier.",
+     "ref": "Al-Fajr, v. 8 à 14, p. 1"
+    },
+    {
+     "titre": "Versets 11 et 12 : « fasâd »",
+     "texte": "On parle de fasâd pour une chose mauvaise et nocive. Ces peuples généralisèrent le dégât sur la terre en nuisant aux gens.",
+     "ref": "Al-Fajr, v. 8 à 14, p. 1"
+    },
+    {
+     "titre": "Verset 13 : « sawt »",
+     "texte": "Le terme suggère la volonté de punir et de faire sentir la douleur. Il souligne la multiplicité des châtiments terrestres (noyade, foudre).",
+     "ref": "Al-Fajr, v. 8 à 14, p. 1"
+    },
+    {
+     "titre": "Verset 14",
+     "texte": "Dieu entend, voit, surveille les hommes, pour rétribuer ensuite chacun selon son œuvre.",
+     "ref": "Al-Fajr, v. 8 à 14, p. 1"
+    }
+   ]
+  },
+  {
+   "id": "exegese-29",
+   "titre": "Al-Fajr : versets 15 à 20",
+   "sections": [
+    {
+     "titre": "Versets 15 et 16 : l'erreur",
+     "texte": "Juger selon la richesse, le statut social, le pouvoir et la bonne santé.\nLe riche se croit touché par la grâce de Dieu, le pauvre pense que Dieu l'humilie. Tous deux se trompent : c'est une épreuve.",
+     "ref": "Al-Fajr, v. 15 à 20, p. 1"
+    },
+    {
+     "titre": "L'attitude juste",
+     "texte": "Le riche devrait remercier Dieu, le pauvre s'armer de patience.",
+     "ref": "Al-Fajr, v. 15 à 20, p. 1"
+    },
+    {
+     "titre": "Verset 17 : l'orphelin",
+     "texte": "Ordre de bien agir envers lui. Hadith : « Moi et celui qui s'occupe de l'orphelin sommes comme les deux doigts de la main au Paradis. »\n« kallâ » : les propos précédents sont nuls et n'ont aucun sens.",
+     "ref": "Al-Fajr, v. 15 à 20, p. 1"
+    },
+    {
+     "titre": "Verset 18 : les pauvres",
+     "texte": "Vous ne vous encouragez pas mutuellement à être bons envers eux.",
+     "ref": "Al-Fajr, v. 15 à 20, p. 1"
+    },
+    {
+     "titre": "Verset 19 : l'héritage",
+     "texte": "Vous mangez votre part et celle qui ne vous revient pas.\nLes Quraychites ne donnaient aucune part d'héritage aux femmes ni aux enfants.",
+     "ref": "Al-Fajr, v. 15 à 20, p. 1"
+    },
+    {
+     "titre": "Verset 20 : « jammâ »",
+     "texte": "Démesuré.",
+     "ref": "Al-Fajr, v. 15 à 20, p. 1"
+    }
+   ]
+  },
+  {
+   "id": "exegese-30",
+   "titre": "Al-Fajr : versets 21 à 26",
+   "sections": [
+    {
+     "titre": "Verset 21 : « dakkan dakkân »",
+     "texte": "La destruction de toute chose sur la terre après un tremblement de terre. Le mot est répété pour souligner la continuation et la répétition.\nLa terre sera nivelée, les créatures sortiront de leurs tombes.",
+     "ref": "Al-Fajr, v. 21 à la fin, p. 1"
+    },
+    {
+     "titre": "Verset 22 : la venue du Seigneur",
+     "texte": "Le comment échappe à l'interprétation humaine.\nCertains exégètes (Al-Râzî, Al-Qurtubî) : « Lorsque la promesse [ou l'autorité] et le jugement de Dieu se manifestera ».",
+     "ref": "Al-Fajr, v. 21 à la fin, p. 1"
+    },
+    {
+     "titre": "Verset 22 : les anges",
+     "texte": "« malak » : la nature angélique (jins).\n« saffan » : ils descendent par rangs et s'alignent selon leurs fonctions.",
+     "ref": "Al-Fajr, v. 21 à la fin, p. 1"
+    },
+    {
+     "titre": "Verset 23",
+     "texte": "Hadith (Muslim) : la Géhenne aura 70.000 rênes, chacune tenue par 70.000 anges.\nL'être humain regrettera, mais il sera trop tard.",
+     "ref": "Al-Fajr, v. 21 à la fin, p. 1"
+    },
+    {
+     "titre": "Verset 24 : « hayâtî »",
+     "texte": "La vraie vie est celle qui débute avec notre mort.\nCe bas monde est le lieu des bonnes actions, l'au-delà celui de la récompense.",
+     "ref": "Al-Fajr, v. 21 à la fin, p. 2"
+    },
+    {
+     "titre": "Versets 25 et 26",
+     "texte": "Le châtiment sera terrible. Seul Dieu aura le pouvoir de châtier et de rétribuer.\nCes versets invitent à se presser de faire des bonnes actions.",
+     "ref": "Al-Fajr, v. 21 à la fin, p. 2"
+    }
+   ]
+  },
+  {
+   "id": "exegese-31",
+   "titre": "Al-Fajr : versets 27 à 30, l'âme apaisée",
+   "sections": [
+    {
+     "titre": "Verset 27 : quand l'âme est-elle apaisée ?",
+     "texte": "« lorsqu'elle n'éprouve pas de difficulté à se conformer aux commandements divins »\nLe croyant vertueux ne sera pas attristé par les évènements apocalyptiques (21 : 103).",
+     "ref": "Al-Fajr, v. 21 à la fin, p. 2"
+    },
+    {
+     "titre": "À vérifier : une référence",
+     "texte": "Le document donne (21 : 103) pour deux versets différents. Celui qui commence par « Ceux qui disent : 'Notre Seigneur est Dieu' » se trouve en 41 : 30.",
+     "ref": "Al-Fajr, v. 21 à la fin, p. 2"
+    },
+    {
+     "titre": "Pour qui ces versets ont-ils été révélés ?",
+     "texte": "Selon Burayda : pour Hamza.\nSelon Ibn 'Abbâs : pour 'Uthmân, qui avait acheté le puits de Rûma et l'avait mis au service des gens.\nLes deux récits sont rapportés par Abû Hâtim.",
+     "ref": "Al-Fajr, v. 21 à la fin, p. 2"
+    },
+    {
+     "titre": "Verset 28",
+     "texte": "« agréante, agrée » : satisfaite de Dieu et de Sa récompense, et Lui satisfait d'elle.",
+     "ref": "Al-Fajr, v. 21 à la fin, p. 3"
+    },
+    {
+     "titre": "Verset 29",
+     "texte": "« Joins-toi à mes serviteurs. »",
+     "ref": "Al-Fajr, v. 21 à la fin, p. 3"
+    },
+    {
+     "titre": "Verset 30",
+     "texte": "Les anges disent cela au croyant au moment où il rend l'âme et au moment où il sort de sa tombe.",
+     "ref": "Al-Fajr, v. 21 à la fin, p. 3"
+    }
+   ]
+  },
+  {
+   "id": "exegese-32",
+   "titre": "Invocation : le bon comportement",
+   "sections": [
+    {
+     "titre": "Le texte",
+     "texte": "اللَّهُمَّ كَمَا حَسَّنْتَ خَلْقِي فَحَسِّنْ خُلُقِي\nAllāhumma kamā ḥassan-ta khalqī fa ḥassin khuluqī.",
+     "ref": "duʿāʾ, p. 1"
+    },
+    {
+     "titre": "La traduction",
+     "texte": "« Ô Allāh, tout comme Tu as embelli ma création (mon apparence), embellis mon comportement (mon caractère). »",
+     "ref": "duʿāʾ, p. 1"
+    },
+    {
+     "titre": "La source citée",
+     "texte": "Hisn al-Muslim (La citadelle du musulman).",
+     "ref": "duʿāʾ, p. 1"
+    }
+   ]
+  },
+  {
+   "id": "exegese-ia-01",
+   "origine": "ia",
+   "titre": "Introduction à l'exégèse coranique",
+   "date": "cours du 12 septembre 2026",
+   "sections": [
+    {
+     "titre": "Travail demandé",
+     "texte": "Lire le document consacré à l'exégèse.\nPréparer la définition du tafsīr.\nRéfléchir à la formule Aʿūdhu billāhi mina sh-shayṭāni r-rajīm, et préparer une réflexion sur Bismillāh ar-Raḥmān ar-Raḥīm.",
+     "ref": "Résumé IA du 12 septembre 2026, devoirs"
+    },
+    {
+     "titre": "L'objectif",
+     "texte": "Comprendre la Parole d'Allah et agir : un changement personnel, une meilleure connaissance d'Allah, la mise en pratique.",
+     "ref": "Résumé IA du 12 septembre 2026, point 1"
+    },
+    {
+     "titre": "Une science",
+     "texte": "Le tafsīr n'est pas une interprétation improvisée. Il prend en compte le texte, la Sunnah, les explications des savants, la langue arabe, les circonstances de révélation et le contexte.",
+     "ref": "Résumé IA du 12 septembre 2026, point 2"
+    },
+    {
+     "titre": "Une adoration",
+     "texte": "Apprendre sa religion est un acte d'adoration (ʿibāda), une lumière et une forme de dhikr.",
+     "ref": "Résumé IA du 12 septembre 2026, point 3"
+    },
+    {
+     "titre": "L'intention : deux questions",
+     "texte": "Pourquoi suis-je inscrit·e à l'IMED ?\nPourquoi ai-je choisi l'exégèse ?\nY revenir quand la fatigue ou les difficultés apparaissent.",
+     "ref": "Résumé IA du 12 septembre 2026, point 4"
+    },
+    {
+     "titre": "Les assemblées d'étude",
+     "texte": "Hadith attribué à Muslim : la sérénité (sakīna), la miséricorde, les anges, et la mention auprès de ceux qui sont auprès d'Allah.",
+     "ref": "Résumé IA du 12 septembre 2026, point 6"
+    },
+    {
+     "titre": "Le choix du ḥizb 60",
+     "texte": "Des sourates souvent récitées dans la prière, pour la plupart mecquoises, qui abordent la croyance en Allah et au Jour dernier. Environ 28 séances hors révisions.",
+     "ref": "Résumé IA du 12 septembre 2026, résumé et point 8"
+    },
+    {
+     "titre": "L'évaluation",
+     "texte": "Une liste de cinq ou six sourates sera communiquée en fin d'année.\nDevoir surveillé sur la plateforme, caméra ouverte, environ 55 minutes, pas d'oral.\nSens des mots, compréhension des versets, circonstances de révélation, enseignements généraux.",
+     "ref": "Résumé IA du 12 septembre 2026, point 9"
+    },
+    {
+     "titre": "Écart avec le document du cours",
+     "texte": "Le document parle d'un devoir surveillé sur table. À demander à l'enseignant.",
+     "ref": "Méthodologie et examen, p. 9"
+    }
+   ]
+  },
+  {
+   "id": "exegese-ia-02",
+   "origine": "ia",
+   "titre": "Introduction à l'exégèse et à la sourate Al-Fātiḥa",
+   "date": "cours du 19 septembre 2026",
+   "sections": [
+    {
+     "titre": "La finalité du tafsīr",
+     "texte": "Comprendre le Livre d'Allah, en montrer les sens, en déduire des enseignements et des règles, puis les mettre en pratique.",
+     "ref": "Résumé IA du 19 septembre 2026, point 1"
+    },
+    {
+     "titre": "Les sources",
+     "texte": "Le Coran explique le Coran.\nLa Sunnah explique le Coran.\nLes paroles des Compagnons, la langue arabe, les travaux des savants.\nLes causes de révélation (asbāb an-nuzūl) éclairent le contexte.",
+     "ref": "Résumé IA du 19 septembre 2026, point 2"
+    },
+    {
+     "titre": "La transmission",
+     "texte": "Le Prophète ﷺ, puis les Compagnons (Ibn ʿAbbās, Ibn Masʿūd, ʿAlī), à l'oral.\nEnsuite, l'étude de la langue devient nécessaire. Centres : Médine, La Mecque, Bassora, Koufa.",
+     "ref": "Résumé IA du 19 septembre 2026, point 3"
+    },
+    {
+     "titre": "La divergence",
+     "texte": "Une richesse si elle repose sur une méthodologie et sur les sources. Toutes les interprétations ne sont pas acceptables pour autant.",
+     "ref": "Résumé IA du 19 septembre 2026, point 4"
+    },
+    {
+     "titre": "L'authenticité des hadiths",
+     "texte": "On examine la chaîne, les transmetteurs, la continuité et les différentes versions. En croyance, il faut des hadiths pleinement vérifiés.",
+     "ref": "Résumé IA du 19 septembre 2026, point 5"
+    },
+    {
+     "titre": "Al-Fātiḥa",
+     "texte": "« L'ouverture ». Récitée dans la prière, elle contient une demande de guidée et regroupe les grands enseignements du Coran.",
+     "ref": "Résumé IA du 19 septembre 2026, point 6"
+    },
+    {
+     "titre": "La basmala",
+     "texte": "Présentée ici comme un verset à part entière d'Al-Fātiḥa. Dans les autres sourates, elle sert de séparation. At-Tawba n'en a pas.",
+     "ref": "Résumé IA du 19 septembre 2026, point 7"
+    },
+    {
+     "titre": "Dans le document du cours",
+     "texte": "Les avis des écoles sur la basmala sont dans la fiche « la basmala est-elle un verset ? ».",
+     "ref": "Question sur la basmala, p. 1 et 2"
+    },
+    {
+     "titre": "Mecquoise ou médinoise ?",
+     "texte": "Mecquoise selon la majorité. Mecquoise veut dire révélée avant l'Hégire, médinoise après l'Hégire.",
+     "ref": "Résumé IA du 19 septembre 2026, point 9"
+    },
+    {
+     "titre": "L'istiʿādha",
+     "texte": "Demander la protection d'Allah contre Satan avant la récitation. Ar-rajīm : celui qui est rejeté, banni ou maudit. Satan n'est pas un ange.",
+     "ref": "Résumé IA du 19 septembre 2026, point 10"
+    }
+   ]
+  },
+  {
+   "id": "exegese-ia-03",
+   "origine": "ia",
+   "titre": "Al-Fātiḥa : la basmala et les premiers versets",
+   "date": "cours du 26 septembre 2026",
+   "sections": [
+    {
+     "titre": "La particule bi",
+     "texte": "La demande d'aide, l'appui sur Allah, la recherche de la bénédiction (tabarruk).",
+     "ref": "Résumé IA du 26 septembre 2026, point 1"
+    },
+    {
+     "titre": "Le verbe sous-entendu",
+     "texte": "« Je lis au nom d'Allah ».",
+     "ref": "Résumé IA du 26 septembre 2026, point 2"
+    },
+    {
+     "titre": "Le nom Allah",
+     "texte": "Celui qui est adoré avec amour et respect. Il synthétise les autres noms.\nTawḥīd ar-rubūbiyya : Allah est Seigneur et Créateur.\nTawḥīd al-ulūhiyya : Lui seul est digne d'être adoré.",
+     "ref": "Résumé IA du 26 septembre 2026, point 3"
+    },
+    {
+     "titre": "Ar-Raḥmān et Ar-Raḥīm",
+     "texte": "Ar-Raḥmān : une miséricorde large et étendue.\nAr-Raḥīm : la manifestation de l'acte.\nCertains savants : générale dans ce monde, particulière aux croyants dans l'au-delà.",
+     "ref": "Résumé IA du 26 septembre 2026, point 4"
+    },
+    {
+     "titre": "L'exemple de la mère",
+     "texte": "Une mère retrouve son enfant : la miséricorde du Seigneur est plus grande encore envers Ses serviteurs.",
+     "ref": "Résumé IA du 26 septembre 2026, point 5"
+    },
+    {
+     "titre": "Ḥamd et shukr",
+     "texte": "Shukr : le remerciement pour un bienfait reçu.\nḤamd : la louange, parfaite, absolue, inconditionnelle, destinée à Allah seul.",
+     "ref": "Résumé IA du 26 septembre 2026, point 6"
+    },
+    {
+     "titre": "Rabb al-ʿālamīn",
+     "texte": "Le maître, le possesseur, le créateur, celui qui administre tous les mondes, visibles et invisibles.",
+     "ref": "Résumé IA du 26 septembre 2026, point 7"
+    },
+    {
+     "titre": "Un dialogue",
+     "texte": "La prière est partagée entre Allah et Son serviteur (Muslim). On loue avant de demander.",
+     "ref": "Résumé IA du 26 septembre 2026, point 8"
+    },
+    {
+     "titre": "Māliki et Maliki",
+     "texte": "Deux lectures correctes et complémentaires : le Possesseur, et le Roi du Jour de la rétribution.",
+     "ref": "Résumé IA du 26 septembre 2026, point 10"
+    }
+   ]
+  },
+  {
+   "id": "exegese-ia-04",
+   "origine": "ia",
+   "titre": "Al-Fātiḥa : adoration, demande d'aide et guidée",
+   "date": "cours du 3 octobre 2026",
+   "sections": [
+    {
+     "titre": "Travail demandé",
+     "texte": "Revoir la récitation de la Fātiḥa en ayant conscience de la demande.\nRelever dans la Fātiḥa les attributs par lesquels Allah se présente.\nRevoir raḥma et ṣirāṭ.\nÉtudier le schéma d'al-Aʿlā et chercher le sens de quatre termes. Le résumé les écrit Halaka, Sawa, Khaddara et Hada, « orthographe à vérifier ».",
+     "ref": "Résumé IA du 3 octobre 2026, devoirs"
+    },
+    {
+     "titre": "Les quatre termes dans le cours",
+     "texte": "L'image sur le tasbîh les porte : خلق فسوى (« crée et agence avec harmonie ») et قدر فهدى (« prédétermine et guide »).",
+     "ref": "Image du cours (Faire le Tasbîh à partir de 4 angles de méditation), sans page"
+    },
+    {
+     "titre": "Le changement de personne",
+     "texte": "De la troisième personne à l'allocution directe. Le pluriel inscrit le croyant dans la communauté.",
+     "ref": "Résumé IA du 3 octobre 2026, points 1 et 3"
+    },
+    {
+     "titre": "نعبد et نستعين",
+     "texte": "L'adoration : actes du cœur et des membres, soumission et amour.\nLa demande d'aide : reconnaître sa faiblesse, se protéger de l'orgueil.",
+     "ref": "Résumé IA du 3 octobre 2026, points 2 et 4"
+    },
+    {
+     "titre": "La guidée",
+     "texte": "Elle vient d'Allah et n'est jamais acquise définitivement. La demander pour soi, ses proches et les autres croyants.",
+     "ref": "Résumé IA du 3 octobre 2026, point 6"
+    },
+    {
+     "titre": "Le droit chemin",
+     "texte": "Avec l'article défini : un seul chemin, droit, non courbé, tracé par la révélation.",
+     "ref": "Résumé IA du 3 octobre 2026, point 7"
+    },
+    {
+     "titre": "Les deux voies à éviter",
+     "texte": "Ceux qui ont dévié délibérément, et ceux qui se sont égarés involontairement ou par ignorance.\nLes identifier aux Juifs et aux chrétiens est attribué à certains exégètes seulement.",
+     "ref": "Résumé IA du 3 octobre 2026, point 8"
+    },
+    {
+     "titre": "Al-Aʿlā : premiers repères",
+     "texte": "19 versets, 87e sourate, mecquoise. Huitième révélée, selon la recherche présentée par un étudiant.\nLe découpage en thèmes est un effort humain, qui varie d'un savant à l'autre.",
+     "ref": "Résumé IA du 3 octobre 2026, point 9"
+    },
+    {
+     "titre": "Le tasbīḥ",
+     "texte": "Proclamer la perfection d'Allah et Le déclarer exempt de tout défaut.",
+     "ref": "Résumé IA du 3 octobre 2026, point 10"
+    }
+   ]
+  },
+  {
+   "id": "exegese-ia-05",
+   "origine": "ia",
+   "titre": "Al-Aʿlā : création, guidée, révélation et facilité",
+   "date": "cours du 10 octobre 2026 (date déduite, à confirmer)",
+   "sections": [
+    {
+     "titre": "Travail demandé",
+     "texte": "Réaliser le schéma autour des quatre attributs : création, agencement, prédétermination et guidée.\nRéviser les premiers versets d'al-Aʿlā.\nRéfléchir à leur mise en pratique.",
+     "ref": "Résumé IA du 10 octobre 2026, devoirs"
+    },
+    {
+     "titre": "Les quatre attributs",
+     "texte": "La création, l'agencement et l'harmonie, la prédétermination, la guidée.",
+     "ref": "Résumé IA du 10 octobre 2026, point 1"
+    },
+    {
+     "titre": "Contempler la création",
+     "texte": "Le corps humain, les cieux, la nuit et le jour, les animaux : cela doit conduire à dire Subḥān Allāh.",
+     "ref": "Résumé IA du 10 octobre 2026, point 2"
+    },
+    {
+     "titre": "La prédétermination",
+     "texte": "La durée d'existence, les événements de la vie et les caractéristiques propres de chaque créature.",
+     "ref": "Résumé IA du 10 octobre 2026, point 3"
+    },
+    {
+     "titre": "La guidée",
+     "texte": "Chaque créature est guidée vers ce dont elle a besoin : la faim, la soif, l'instinct, la protection face au danger.",
+     "ref": "Résumé IA du 10 octobre 2026, point 4"
+    },
+    {
+     "titre": "La végétation",
+     "texte": "Verte, puis desséchée : la subsistance vient d'Allah.",
+     "ref": "Résumé IA du 10 octobre 2026, point 5"
+    },
+    {
+     "titre": "La préservation du Coran",
+     "texte": "Allah rassure le Prophète ﷺ : Il lui fera réciter la révélation et lui en expliquera le sens (al-Qiyāmah, 16 à 19).",
+     "ref": "Résumé IA du 10 octobre 2026, point 6"
+    },
+    {
+     "titre": "« Tu n'oublieras pas »",
+     "texte": "Une promesse, pour la majorité.\nUne injonction à réviser, selon un avis minoritaire.",
+     "ref": "Résumé IA du 10 octobre 2026, point 7"
+    },
+    {
+     "titre": "L'abrogation",
+     "texte": "Une disposition peut être remplacée ou modifiée par une révélation ultérieure. Le passage n'est pas forcément supprimé du Coran.",
+     "ref": "Résumé IA du 10 octobre 2026, point 8"
+    },
+    {
+     "titre": "Al-Yusrā",
+     "texte": "La facilité de l'islam, celle de l'apprentissage du Coran, celle des bonnes actions ou, selon certains, la voie du Paradis.",
+     "ref": "Résumé IA du 10 octobre 2026, point 9"
+    },
+    {
+     "titre": "Invoquer pour les autres",
+     "texte": "L'ange invoque aussi en faveur de celui qui prie pour son frère ou sa sœur.",
+     "ref": "Résumé IA du 10 octobre 2026, point 10"
+    }
+   ]
+  },
+  {
+   "id": "exegese-ia-06",
+   "origine": "ia",
+   "titre": "Al-Aʿlā : la facilité, le rappel et les conséquences du refus",
+   "date": "cours du 17 octobre 2026",
+   "sections": [
+    {
+     "titre": "Deux promesses au Prophète ﷺ",
+     "texte": "Faciliter la mémorisation et la transmission de la Révélation.\nFaciliter la voie de la daʿwa, l'appel à l'islam.",
+     "ref": "Résumé IA du 17 octobre 2026, point 1"
+    },
+    {
+     "titre": "Al-yusrā",
+     "texte": "L'islam, avis présenté comme majoritaire.\nAutres avis : l'apprentissage du Coran ; les bonnes actions ; la facilité ressentie quand la personne adhère réellement à l'islam.",
+     "ref": "Résumé IA du 17 octobre 2026, point 2"
+    },
+    {
+     "titre": "Le rappel",
+     "texte": "Il produit un effet lorsque le cœur est disposé à recevoir la vérité et éprouve de la crainte envers Allah.\nRègle : tenir compte de la disposition de l'auditoire.",
+     "ref": "Résumé IA du 17 octobre 2026, points 3 et 4"
+    },
+    {
+     "titre": "Ne pas contraindre",
+     "texte": "Conseiller, éduquer, transmettre, rappeler : oui. Imposer la foi : non. La guidée appartient à Allah.",
+     "ref": "Résumé IA du 17 octobre 2026, points 5 et 6"
+    },
+    {
+     "titre": "Al-ashqā",
+     "texte": "Il entend le rappel, reconnaît la vérité, mais la rejette volontairement. Le contraire est saʿīd, l'heureux.",
+     "ref": "Résumé IA du 17 octobre 2026, point 7"
+    },
+    {
+     "titre": "An-nār al-kubrā",
+     "texte": "L'expression souligne l'intensité du feu, et non simplement sa dimension. Les damnés n'y meurent pas et n'y vivent pas une vie apaisée.",
+     "ref": "Résumé IA du 17 octobre 2026, point 8"
+    },
+    {
+     "titre": "Quatre questions à se poser",
+     "texte": "Quand mon cœur s'est-il ouvert pour la première fois au rappel ?\nOù en suis-je aujourd'hui ?\nSuis-je conscient que le Coran et la Sunnah sont les meilleurs rappels ?\nLe rappel m'éloigne-t-il de la désobéissance ?",
+     "ref": "Résumé IA du 17 octobre 2026, point 9"
+    },
+    {
+     "titre": "L'exemple de ʿAbdullah ibn Umm Maktūm",
+     "texte": "Il venait apprendre alors que le Prophète ﷺ s'adressait à des notables. La priorité va à celui qui recherche sincèrement la religion.",
+     "ref": "Résumé IA du 17 octobre 2026, exemples"
+    }
+   ]
+  },
+  {
+   "id": "exegese-ia-07",
+   "origine": "ia",
+   "titre": "Al-Aʿlā, versets 14 à 19 : purification, dunyâ et feuillets",
+   "date": "cours du 25 octobre 2026",
+   "sections": [
+    {
+     "titre": "Un résumé abîmé par la transcription",
+     "texte": "Il ne nomme pas la sourate. Le verset 14, tazakkâ et les feuillets d'Abraham et de Moïse correspondent à la fin d'al-A'lâ (87).\nLe cours du dimanche 25 est rattaché à la séance du samedi 24 octobre : déduction, à confirmer.",
+     "ref": "Déduction, d'après Al-A'lâ, Notes de cours, p. 3 à 9"
+    },
+    {
+     "titre": "La révision du début",
+     "texte": "La glorification du Nom d'Allah, Ses attributs, la révélation et la promesse qu'elle ne serait pas oubliée, l'injonction du rappel, la description du feu.",
+     "ref": "Résumé IA du 25 octobre 2026, point 1"
+    },
+    {
+     "titre": "Les questions du verset 14",
+     "texte": "Que signifie aflaha ?\nQue signifie tazakkâ ?\nQuelle place donner à la lecture liée à la zakât al-fitr ?",
+     "ref": "Résumé IA du 25 octobre 2026, point 2"
+    },
+    {
+     "titre": "Le rappel et la prière",
+     "texte": "Deux dimensions de la purification : matérielle (les ablutions, l'installation) et immatérielle (l'état intérieur).",
+     "ref": "Résumé IA du 25 octobre 2026, point 4"
+    },
+    {
+     "titre": "La purification du cœur",
+     "texte": "Les maladies citées : l'ostentation, le shirk, et d'autres évoquées dans l'introspection.",
+     "ref": "Résumé IA du 25 octobre 2026, point 5"
+    },
+    {
+     "titre": "Dunyâ et âkhira",
+     "texte": "La vie d'ici-bas et l'au-delà, avec une attention au verbe du verset 16.",
+     "ref": "Résumé IA du 25 octobre 2026, point 6"
+    },
+    {
+     "titre": "Le hadith sur les feuillets",
+     "texte": "Le cours a signalé des précautions sur son authenticité. Les notes de cours disent la même chose du récit d'Abû Dharr (p. 9).",
+     "ref": "Résumé IA du 25 octobre 2026, point 7"
+    },
+    {
+     "titre": "Les termes retrouvés dans les documents",
+     "texte": "« Zakatulfibre » : zakât al-fitr (p. 3).\n« al Barawi » : sans doute Al-Baghawî (p. 3).\n« Bueno Jose » : sans doute Ibn Juzzay (p. 3).\n« Al Razet » : sans doute Al-Ghazâlî (p. 5).\n« Fadekir » : fa-dhakkir (p. 2).\n« Tusocirun » : tu'thirûna (p. 6).\n« Agira » : âkhira (p. 6).\n« Abu Dav » : sans doute Abû Dharr (p. 9).\nLes noms marqués « sans doute » restent à vérifier.",
+     "ref": "Al-A'lâ, Notes de cours, p. 2 à 9"
+    }
+   ]
+  },
+  {
+   "id": "exegese-ia-08",
+   "origine": "ia",
+   "titre": "Al-Ghāshiyah : présentation et versets 1 à 4",
+   "date": "cours du 7 novembre 2026",
+   "sections": [
+    {
+     "titre": "Travail demandé",
+     "texte": "Relire l'introduction de la sourate.\nReprendre l'exégèse jusqu'au verset 7, surtout les passages étudiés jusqu'au verset 4.",
+     "ref": "Résumé IA du 7 novembre 2026, devoirs"
+    },
+    {
+     "titre": "La sourate",
+     "texte": "Mecquoise, 26 versets. Ordre chronologique mentionné : 68.\nLe nom renvoie à ce qui enveloppe : le Jour de la Résurrection concernera tout le monde.",
+     "ref": "Résumé IA du 7 novembre 2026, point 1"
+    },
+    {
+     "titre": "Les deux axes",
+     "texte": "Le tawḥīd et l'au-delà. Le découpage en thèmes relève d'un effort des savants.",
+     "ref": "Résumé IA du 7 novembre 2026, point 2"
+    },
+    {
+     "titre": "La question du verset 1",
+     "texte": "Hal est une particule interrogative. La question attire l'attention, éveille les consciences et prépare à un avertissement.",
+     "ref": "Résumé IA du 7 novembre 2026, point 3"
+    },
+    {
+     "titre": "Le mot wujūh, « visages »",
+     "texte": "Il désigne l'état global de la personne : l'humiliation, la peur ou la soumission apparaissent sur le visage.",
+     "ref": "Résumé IA du 7 novembre 2026, point 4"
+    },
+    {
+     "titre": "Le raisonnement",
+     "texte": "Celui qui a créé le chameau, le ciel, les montagnes et la terre peut aussi ressusciter les êtres humains.",
+     "ref": "Résumé IA du 7 novembre 2026, point 5"
+    },
+    {
+     "titre": "La mission du Prophète ﷺ",
+     "texte": "Transmettre, avertir, rappeler, exhorter, sans contraindre.",
+     "ref": "Résumé IA du 7 novembre 2026, point 6"
+    },
+    {
+     "titre": "Le ḥisāb",
+     "texte": "Rendre compte des paroles, des actions, des intentions, des choix et de l'influence exercée sur les autres.",
+     "ref": "Résumé IA du 7 novembre 2026, point 7"
+    },
+    {
+     "titre": "L'humilité et la sincérité",
+     "texte": "Dans la prière, le croyant cherche l'humilité volontairement. Les négateurs la vivront malgré eux.\nLes œuvres faites avec ikhlāṣ pèsent en faveur de la personne.",
+     "ref": "Résumé IA du 7 novembre 2026, point 8"
+    },
+    {
+     "titre": "L'exemple de Khadīja",
+     "texte": "Après les épreuves et la fatigue du boycott, une demeure sans fatigue lui est annoncée dans l'au-delà.",
+     "ref": "Résumé IA du 7 novembre 2026, exemples"
+    }
+   ]
+  },
+  {
+   "id": "exegese-ia-09",
+   "origine": "ia",
+   "titre": "Al-Ghāshiyah : les deux destinées",
+   "date": "cours du 14 novembre 2026",
+   "sections": [
+    {
+     "titre": "La structure de la sourate",
+     "texte": "L'état des mécréants, puis celui des croyants.\nUne interpellation de la raison à partir du verset 17.\nUn rappel sur la mission de transmission.",
+     "ref": "Résumé IA du 14 novembre 2026, point 1"
+    },
+    {
+     "titre": "Les visages des mécréants",
+     "texte": "Humiliés, fatigués. Le texte parle des visages mais désigne les personnes. Leurs efforts se révèlent vains.",
+     "ref": "Résumé IA du 14 novembre 2026, point 2"
+    },
+    {
+     "titre": "Le feu et l'eau",
+     "texte": "Le terme désigne ici une source, et non l'œil. L'eau est bouillante et n'apaise pas la soif.",
+     "ref": "Résumé IA du 14 novembre 2026, point 3"
+    },
+    {
+     "titre": "La nourriture de l'Enfer",
+     "texte": "Ibn ʿAbbās : un arbre dans le feu.\nAutres avis : une plante épineuse, appelée Chibrīq quand elle pousse, puis Dāriʿ quand elle sèche.\nPar prudence, on dit : Allah seul sait.",
+     "ref": "Résumé IA du 14 novembre 2026, point 4"
+    },
+    {
+     "titre": "Une objection et sa réponse",
+     "texte": "Les polythéistes disaient que leurs chameaux mangeaient une plante au nom similaire. Réponse : cette nourriture n'engraisse pas et n'apaise pas la faim.",
+     "ref": "Résumé IA du 14 novembre 2026, point 5"
+    },
+    {
+     "titre": "Pourquoi décrire l'Enfer ?",
+     "texte": "Faire prendre conscience, éloigner du péché, inciter au repentir (tawbah).",
+     "ref": "Résumé IA du 14 novembre 2026, point 6"
+    },
+    {
+     "titre": "Les visages des croyants",
+     "texte": "Épanouis, radieux, lumineux : l'extérieur traduit la satisfaction intérieure.",
+     "ref": "Résumé IA du 14 novembre 2026, point 7"
+    },
+    {
+     "titre": "Les efforts",
+     "texte": "Prendre les moyens, persévérer, se tromper puis recommencer. La vraie satisfaction est réservée à l'au-delà.",
+     "ref": "Résumé IA du 14 novembre 2026, point 8"
+    },
+    {
+     "titre": "Le Paradis",
+     "texte": "Un lieu élevé, sans paroles vaines, moqueries ni mensonges. Cela invite à surveiller sa langue dès ici-bas.",
+     "ref": "Résumé IA du 14 novembre 2026, points 9 et 10"
+    }
+   ]
+  },
+  {
+   "id": "exegese-ia-10",
+   "origine": "ia",
+   "titre": "Al-Ghāshiyah : méditer sur la création",
+   "date": "cours du 21 novembre 2026 (date déduite, à confirmer)",
+   "sections": [
+    {
+     "titre": "Travail demandé",
+     "texte": "Prendre un temps de méditation sur son environnement.\nRelire la sourate étudiée et faire un parallèle avec al-Ghāshiyah : passages et termes liés au rappel (dhikr).\nRéfléchir à leur message.",
+     "ref": "Résumé IA du 21 novembre 2026, devoirs"
+    },
+    {
+     "titre": "Les descriptions du Paradis",
+     "texte": "Jardin élevé, salām, source, lits, coupes, coussins, tapis : des images d'hospitalité connues des premiers destinataires. Une part reste mystérieuse et entretient le désir.",
+     "ref": "Résumé IA du 21 novembre 2026, points 1 et 2"
+    },
+    {
+     "titre": "« Afalā yanẓurūna ? »",
+     "texte": "Une interrogation qui peut aussi exprimer l'étonnement, une invitation à observer ou une interpellation. Le présent et le pluriel lui donnent une portée continue.",
+     "ref": "Résumé IA du 21 novembre 2026, point 4"
+    },
+    {
+     "titre": "La progression",
+     "texte": "Les chameaux, le ciel, les montagnes, la terre : de l'environnement immédiat vers un regard plus large.",
+     "ref": "Résumé IA du 21 novembre 2026, point 5"
+    },
+    {
+     "titre": "Le chameau",
+     "texte": "Adapté au désert, il mange des plantes épineuses, boit beaucoup d'eau, transporte, donne du lait et de la laine.",
+     "ref": "Résumé IA du 21 novembre 2026, point 6"
+    },
+    {
+     "titre": "Reconnaître et adorer",
+     "texte": "Reconnaître le Créateur ne suffit pas : il faut Lui vouer un culte exclusif.",
+     "ref": "Résumé IA du 21 novembre 2026, point 7"
+    },
+    {
+     "titre": "La foi en l'invisible",
+     "texte": "Ne pas percevoir une chose ne veut pas dire qu'elle n'existe pas : les anges, les djinns, la vie après la mort.",
+     "ref": "Résumé IA du 21 novembre 2026, point 8"
+    },
+    {
+     "titre": "Le rappel et ses limites",
+     "texte": "Transmettre sans contraindre : par la parole, l'écoute du Coran, le comportement, la patience.",
+     "ref": "Résumé IA du 21 novembre 2026, point 9"
+    },
+    {
+     "titre": "Les exemples",
+     "texte": "Ibrāhīm et l'étoile, la lune, le soleil.\nTā'if : la patience du Prophète ﷺ et son espoir pour les descendants.\nLes enfants d'Israël, qui demandent une autre nourriture.",
+     "ref": "Résumé IA du 21 novembre 2026, exemples"
+    }
+   ]
+  },
+  {
+   "id": "exegese-ia-11",
+   "origine": "ia",
+   "titre": "Fin d'al-Ghāshiyah et introduction à al-Fajr",
+   "date": "cours du 28 novembre 2026",
+   "sections": [
+    {
+     "titre": "Travail demandé",
+     "texte": "Lire al-Fajr en français et son introduction dans le document.\nObserver la sourate dans le muṣḥaf : structure, versets, sonorité, thèmes.\nRechercher sur ʿĀd, Thamūd et le peuple de Pharaon.\nReprendre le document de tafsīr.",
+     "ref": "Résumé IA du 28 novembre 2026, devoirs"
+    },
+    {
+     "titre": "Transmettre, sans contraindre",
+     "texte": "Le Prophète ﷺ est responsable de la transmission, non du résultat. « Nulle contrainte en religion » (al-Baqarah, 256).",
+     "ref": "Résumé IA du 28 novembre 2026, points 1 et 2"
+    },
+    {
+     "titre": "Celui qui se détourne",
+     "texte": "Ne pas s'acharner auprès de celui qui refuse volontairement d'écouter, et s'adresser à d'autres personnes.",
+     "ref": "Résumé IA du 28 novembre 2026, point 3"
+    },
+    {
+     "titre": "Les formes du rejet",
+     "texte": "Insultes, accusations, moqueries, violence physique, obstacles à la transmission.",
+     "ref": "Résumé IA du 28 novembre 2026, point 4"
+    },
+    {
+     "titre": "Le libre arbitre",
+     "texte": "Les hommes sont éprouvés, donc responsables de leurs choix.",
+     "ref": "Résumé IA du 28 novembre 2026, point 5"
+    },
+    {
+     "titre": "Les étapes du Jugement",
+     "texte": "La mort, la résurrection, le rassemblement, l'attente, le ḥisāb, la pesée des actes.",
+     "ref": "Résumé IA du 28 novembre 2026, point 6"
+    },
+    {
+     "titre": "Le ḥisāb",
+     "texte": "Certains entreront au Paradis sans ḥisāb, d'autres auront un ḥisāb facile, d'autres un examen difficile.\nLe croyant désobéissant est concerné et peut être châtié avant d'entrer au Paradis.",
+     "ref": "Résumé IA du 28 novembre 2026, point 7"
+    },
+    {
+     "titre": "Une mission universelle",
+     "texte": "Le message s'adresse à l'humanité jusqu'à la fin des temps.",
+     "ref": "Résumé IA du 28 novembre 2026, point 8"
+    },
+    {
+     "titre": "Les exemples",
+     "texte": "Nūḥ, qui appela son peuple de jour comme de nuit.\nYūnus, qui finit par quitter son peuple après leur refus.",
+     "ref": "Résumé IA du 28 novembre 2026, exemples"
+    },
+    {
+     "titre": "Al-Fajr, première observation",
+     "texte": "Trente versets, plusieurs serments, un rythme marqué, des peuples précédents, les orphelins, les pauvres et l'héritage, puis l'âme apaisée.",
+     "ref": "Résumé IA du 28 novembre 2026, introduction à al-Fajr"
+    }
+   ]
+  },
+  {
+   "id": "exegese-ia-12",
+   "origine": "ia",
+   "titre": "Al-Fajr : les serments et les peuples rebelles",
+   "date": "cours du 5 décembre 2026",
+   "sections": [
+    {
+     "titre": "Travail proposé, à titre volontaire",
+     "texte": "Rechercher ce qui distingue ʿĀd, Thamūd et le peuple de Pharaon, et pourquoi la sourate les cite. Dépôt possible sur la plateforme de l'école, en PDF.",
+     "ref": "Résumé IA du 5 décembre 2026, devoirs"
+    },
+    {
+     "titre": "Pourquoi les exégètes divergent",
+     "texte": "Le Prophète ﷺ n'a pas toujours donné d'explication unique, les mots arabes ont un sens large, et les savants relient ou non le verset à d'autres passages.\nL'objectif n'est pas de mémoriser tous les avis.",
+     "ref": "Résumé IA du 5 décembre 2026, point 2"
+    },
+    {
+     "titre": "La fonction des serments",
+     "texte": "Attirer l'attention et introduire une affirmation. La réponse vient autour des versets 13 et 14 : nul n'échappe au jugement d'Allah.",
+     "ref": "Résumé IA du 5 décembre 2026, point 3"
+    },
+    {
+     "titre": "Deux règles",
+     "texte": "Allah jure par ce qu'Il veut parmi Sa création. L'être humain ne jure que par Allah, et sans multiplier les serments.",
+     "ref": "Résumé IA du 5 décembre 2026, point 4"
+    },
+    {
+     "titre": "La méthode, en cinq étapes",
+     "texte": "1. La langue arabe.\n2. Le mot dans le Coran.\n3. La Sunnah.\n4. Les avis des savants.\n5. Une conclusion attachée à la révélation.",
+     "ref": "Résumé IA du 5 décembre 2026, point 5"
+    },
+    {
+     "titre": "Al-Fajr",
+     "texte": "L'aube en général, la prière de l'aube, le jour qui commence avec elle, l'aube du 1er Muharram ou celle du jour du sacrifice.",
+     "ref": "Résumé IA du 5 décembre 2026, point 6"
+    },
+    {
+     "titre": "Les dix nuits",
+     "texte": "Ramadan, Muharram ou Dhū Al-Ḥijjah. En islam, la nuit précède la journée.",
+     "ref": "Résumé IA du 5 décembre 2026, point 7"
+    },
+    {
+     "titre": "Dans le document du cours",
+     "texte": "Le document attribue Dhû al-Hijja à « l'immense majorité des exégètes ». Le résumé en parle comme d'un avis personnel parmi d'autres.",
+     "ref": "Al-Fajr, v. 1 à 7, p. 1"
+    },
+    {
+     "titre": "Le pair et l'impair",
+     "texte": "Les prières de la nuit ; ʿArafah et le jour du sacrifice ; la création par paires et l'unicité d'Allah.",
+     "ref": "Résumé IA du 5 décembre 2026, point 8"
+    },
+    {
+     "titre": "Deux noms abîmés par la transcription",
+     "texte": "« Sogia » : le prophète Ṣāliḥ, nommé dans le résumé du 12 décembre.\n« Ibn Azure » : sans doute Tâhir b. 'Âchûr, cité dans le document du cours. À vérifier.",
+     "ref": "Al-Fajr, v. 8 à 14, p. 1"
+    }
+   ]
+  },
+  {
+   "id": "exegese-ia-13",
+   "origine": "ia",
+   "titre": "Al-Fajr : peuples châtiés et épreuve de l'être humain",
+   "date": "cours du 12 décembre 2026",
+   "sections": [
+    {
+     "titre": "ʿĀd et Iram",
+     "texte": "Peuple arabe ancien du sud de la péninsule, dans la région de Ḥaḍramawt selon le cours.\nIram : le nom de la tribu, ou celui du lieu associé aux colonnes.\nLeur prophète, Hūd, était l'un des leurs.",
+     "ref": "Résumé IA du 12 décembre 2026, point 2"
+    },
+    {
+     "titre": "Thamūd et Ṣāliḥ",
+     "texte": "Au nord de la péninsule, des demeures creusées dans la montagne.\nLa chamelle était un signe et une épreuve. Tout le peuple s'est regroupé autour de la décision de la tuer.",
+     "ref": "Résumé IA du 12 décembre 2026, point 3"
+    },
+    {
+     "titre": "Al-Ḥijr",
+     "texte": "Se souvenir de ce qui s'y est produit et ne pas s'attarder dans un lieu de châtiment. Ce n'est pas une interdiction générale d'y habiter.",
+     "ref": "Résumé IA du 12 décembre 2026, point 4"
+    },
+    {
+     "titre": "Pharaon et les pieux",
+     "texte": "Ses soldats, qui maintenaient l'ordre. Ou, selon Mujāhid, les pieux où il attachait des personnes.",
+     "ref": "Résumé IA du 12 décembre 2026, point 5"
+    },
+    {
+     "titre": "Fasād",
+     "texte": "La corruption, la nuisance ou le désordre sur terre.",
+     "ref": "Résumé IA du 12 décembre 2026, point 6"
+    },
+    {
+     "titre": "La différence avec les Mecquois",
+     "texte": "Les peuples précédents étaient châtiés dans ce monde. Le peuple de Yūnus, qui a cru, est une exception.\nLe châtiment collectif n'a pas été envoyé de la même manière contre les négateurs de La Mecque (al-Anfāl, 32-33).",
+     "ref": "Résumé IA du 12 décembre 2026, point 7"
+    },
+    {
+     "titre": "« Ton Seigneur est aux aguets »",
+     "texte": "La justice peut être différée, elle n'est pas oubliée. Crainte face à la transgression, confiance pour les opprimés.",
+     "ref": "Résumé IA du 12 décembre 2026, point 8"
+    },
+    {
+     "titre": "Deux formes d'épreuve",
+     "texte": "Par le don : richesse, santé, réussite.\nPar la privation : manque, maladie, difficultés.\nRecevoir n'est pas une preuve d'honneur, être privé n'est pas une preuve de rejet.",
+     "ref": "Résumé IA du 12 décembre 2026, point 9"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "exegese-1-introduction",
+   "titre": "Le tafsîr : introduction et méthode",
+   "questions": [
+    {
+     "question": "Qui est l'auteur de Jâmi' al-bayân ?",
+     "choix": [
+      "Al-Tabarî",
+      "Ibn Kathîr",
+      "Al-Qurtubî"
+     ],
+     "bonne": 0,
+     "explication": "Il est mort en 310 de l'hégire.",
+     "source": "Cours n° 1, Introduction, p. 3"
+    },
+    {
+     "question": "Quel principe cet exemple met-il en évidence ?",
+     "choix": [
+      "Un mot a toujours le même sens",
+      "La traduction suffit",
+      "Le Coran peut expliquer le Coran"
+     ],
+     "bonne": 2,
+     "explication": "Le sens immédiat d'un terme n'est pas toujours son sens dans le contexte.",
+     "source": "Cours n° 1, Introduction, p. 2"
+    },
+    {
+     "question": "Quelle est la forme de l'examen final ?",
+     "choix": [
+      "Un devoir surveillé écrit, sur table",
+      "Un exposé oral",
+      "Un dossier à rendre"
+     ],
+     "bonne": 0,
+     "explication": "Il a lieu à la fin de l'année.",
+     "source": "Méthodologie et examen, p. 9"
+    },
+    {
+     "question": "Qui fut le premier à expliquer le Coran ?",
+     "choix": [
+      "Le Prophète ﷺ",
+      "Ibn 'Abbâs",
+      "L'imam al-Tabarî"
+     ],
+     "bonne": 0,
+     "explication": "L'exégèse commence dès l'époque prophétique.",
+     "source": "Cours n° 1, Introduction, p. 2"
+    },
+    {
+     "question": "À quoi tient avant tout le mérite du tafsîr ?",
+     "choix": [
+      "Au nombre de ses ouvrages",
+      "À l'ancienneté de ses auteurs",
+      "À son objet, la Parole d'Allah"
+     ],
+     "bonne": 2,
+     "explication": "La noblesse d'une science est liée à celle de ce qu'elle étudie.",
+     "source": "Cours n° 1, Introduction, p. 1"
+    },
+    {
+     "question": "Dans al-An'âm, 6 : 82, que désigne « injustice » selon l'explication du Prophète ﷺ ?",
+     "choix": [
+      "Le polythéisme (shirk)",
+      "Le péché en général",
+      "Le vol"
+     ],
+     "bonne": 0,
+     "explication": "Il l'a éclairé par le verset 13 de sourate Luqmân.",
+     "source": "Cours n° 1, Introduction, p. 2"
+    },
+    {
+     "question": "Qui sont les Tâbi'ûn ?",
+     "choix": [
+      "Les premiers Compagnons",
+      "La génération qui suit les Compagnons",
+      "Les commentateurs récents"
+     ],
+     "bonne": 1,
+     "explication": "Ils ont reçu l'héritage directement des Compagnons.",
+     "source": "Cours n° 1, Introduction, p. 3"
+    },
+    {
+     "question": "Que signifie le mot tafsîr ?",
+     "choix": [
+      "Récitation à voix haute",
+      "Explication et mise en évidence du sens",
+      "Mémorisation du texte"
+     ],
+     "bonne": 1,
+     "explication": "Il est généralement traduit par « exégèse coranique ».",
+     "source": "Cours n° 1, Introduction, p. 1"
+    },
+    {
+     "question": "Que dit le cours des divergences entre exégètes ?",
+     "choix": [
+      "Toutes les interprétations se valent",
+      "Elles sont une richesse, encadrée par une méthode",
+      "Elles se contredisent toujours"
+     ],
+     "bonne": 1,
+     "explication": "Les sources et les règles permettent de hiérarchiser les avis.",
+     "source": "Cours n° 1, Introduction, p. 4"
+    },
+    {
+     "question": "Quelle approche le cours privilégie-t-il ?",
+     "choix": [
+      "L'approche thématique",
+      "L'approche historique",
+      "L'approche analytique"
+     ],
+     "bonne": 2,
+     "explication": "On suit la sourate dans l'ordre de ses versets.",
+     "source": "Cours n° 1, Programme et méthodologie, p. 6"
+    },
+    {
+     "question": "Sur quoi s'appuie le tafsîr bi-l-ma'thûr ?",
+     "choix": [
+      "Sur l'effort intellectuel",
+      "Sur la rhétorique seule",
+      "Sur la transmission"
+     ],
+     "bonne": 2,
+     "explication": "Le Coran par le Coran, par la Sunna, et par les premières générations.",
+     "source": "Cours n° 1, Programme et méthodologie, p. 5"
+    },
+    {
+     "question": "Quelles sourates du hizb 60 sont au programme ?",
+     "choix": [
+      "De al-Nâs (114) à al-Qadr (97)",
+      "De al-Nâs (114) à al-A'lâ (87)",
+      "De al-A'lâ (87) à al-Mulk (67)"
+     ],
+     "bonne": 1,
+     "explication": "Avec sourate al-Fâtiha.",
+     "source": "Cours n° 1, Programme et méthodologie, p. 5"
+    }
+   ]
+  },
+  {
+   "id": "exegese-2-al-fatiha",
+   "titre": "Sourate al-Fâtiha",
+   "questions": [
+    {
+     "question": "Que veut dire « rabb » en lien avec tarbiyya ?",
+     "choix": [
+      "Celui qui juge au dernier jour",
+      "Celui qui est adoré par crainte",
+      "Celui qui amène progressivement à l'état le plus parfait"
+     ],
+     "bonne": 2,
+     "explication": "L'autre sens, posséder, vient du verbe rabba.",
+     "source": "C2, Commentaire de la sourate du Prologue, p. 2"
+    },
+    {
+     "question": "Que demande le croyant au verset 6 ?",
+     "choix": [
+      "Une longue vie",
+      "Que Dieu lui indique le chemin droit qui mène à Lui",
+      "Le pardon de ses proches"
+     ],
+     "bonne": 1,
+     "explication": "« 'ihdinâ » vient de « hadâ » : montrer, indiquer.",
+     "source": "Commentaire de la sourate du Prologue (v. 5 à 7), p. 1"
+    },
+    {
+     "question": "Selon 4 : 69, qui a été comblé de bienfaits ?",
+     "choix": [
+      "Les riches et les puissants",
+      "Les poètes et les savants",
+      "Les prophètes, les justes, les martyrs et les saints"
+     ],
+     "bonne": 2,
+     "explication": "Ce verset explique « An'amta ».",
+     "source": "Commentaire de la sourate du Prologue (v. 5 à 7), p. 2"
+    },
+    {
+     "question": "Selon le schéma sur l'invocation, dans quel ordre se suivent les trois parties de la sourate ?",
+     "choix": [
+      "Louange, exaltation, demande",
+      "Demande, louange, exaltation",
+      "Exaltation, demande, louange"
+     ],
+     "bonne": 0,
+     "explication": "Versets 1 à 4, verset 5, puis versets 6 et 7.",
+     "source": "Image du cours (bienséance relatives à l'invocation), sans page"
+    },
+    {
+     "question": "Que désigne le plus souvent « al-'âlamîn » ?",
+     "choix": [
+      "Les êtres humains seulement",
+      "Tout ce qu'Allah a créé",
+      "Les cieux seulement"
+     ],
+     "bonne": 1,
+     "explication": "Le monde des plantes, des animaux, des anges, des djinns, etc.",
+     "source": "C2, Commentaire de la sourate du Prologue, p. 2"
+    },
+    {
+     "question": "Que signifie Um al-Qur'ân ?",
+     "choix": [
+      "La guérison",
+      "La protectrice",
+      "La mère du Coran"
+     ],
+     "bonne": 2,
+     "explication": "Elle constitue le fondement et la synthèse du Coran.",
+     "source": "Les noms d'al-Fatiha, p. 1"
+    },
+    {
+     "question": "Dans le hadith de la prière partagée, quelle est la réponse à « Louanges à Allah, Seigneur des Mondes » ?",
+     "choix": [
+      "« Mon Serviteur M'a glorifié »",
+      "« Mon Serviteur M'a loué »",
+      "« Cela est pour Mon Serviteur »"
+     ],
+     "bonne": 1,
+     "explication": "« Mon Serviteur M'a glorifié » répond à « Le Maître du Jour de la Rétribution ».",
+     "source": "Image du cours (hadith), sans page"
+    },
+    {
+     "question": "Pourquoi est-elle appelée « les sept versets répétés » ?",
+     "choix": [
+      "Elle contient sept fois le même mot",
+      "Elle est répétée dans chaque rak'at",
+      "Elle a été révélée en sept jours"
+     ],
+     "bonne": 1,
+     "explication": "Nom tiré de sourate al-Hijr, verset 87.",
+     "source": "Les noms d'al-Fatiha, p. 1"
+    },
+    {
+     "question": "Quel est le rôle de la basmala pour les Hanafites ?",
+     "choix": [
+      "Remplacer la Fâtiha",
+      "Séparer les sourates",
+      "Terminer la prière"
+     ],
+     "bonne": 1,
+     "explication": "Elle est un verset du Livre de Dieu, sans être le premier verset de chaque sourate.",
+     "source": "Question sur la basmala, p. 1"
+    },
+    {
+     "question": "Quelle différence le cours fait-il entre Al-Rahmân et Al-Rahîm ?",
+     "choix": [
+      "L'attribut pour l'un, l'acte pour l'autre",
+      "Le passé pour l'un, le futur pour l'autre",
+      "Aucune différence"
+     ],
+     "bonne": 0,
+     "explication": "Al-Rahmân : la miséricorde dans Son attribut. Al-Rahîm : dans Son acte.",
+     "source": "C2, Commentaire de la sourate du Prologue, p. 1"
+    },
+    {
+     "question": "Que signifie « maliki », sans prolongement ?",
+     "choix": [
+      "Le possesseur, le propriétaire",
+      "Le juge, le témoin",
+      "Le roi, le souverain"
+     ],
+     "bonne": 2,
+     "explication": "Avec prolongement, « mâliki » : le possesseur, le maître, le propriétaire.",
+     "source": "C3, Commentaire de la sourate du Prologue (v. 3, 4 et 5), p. 1"
+    },
+    {
+     "question": "Quel nom signifie « trésor » ?",
+     "choix": [
+      "Al-Kanz",
+      "Al-Asâs",
+      "Al-Wâqiya"
+     ],
+     "bonne": 0,
+     "explication": "Al-Asâs : le fondement. Al-Wâqiya : la protectrice.",
+     "source": "Les noms d'al-Fatiha, p. 1"
+    },
+    {
+     "question": "Quels sont les deux sens possibles de « bi » dans « Bismi allahi » ?",
+     "choix": [
+      "La demande d'aide et la recherche de bénédiction",
+      "La négation et l'interrogation",
+      "Le lieu et le temps"
+     ],
+     "bonne": 0,
+     "explication": "Isti'âna et tabarruk.",
+     "source": "C2, Commentaire de la sourate du Prologue, p. 1"
+    },
+    {
+     "question": "Quel changement remarque-t-on au verset 5 ?",
+     "choix": [
+      "On passe du présent au passé",
+      "On passe du propos informatif à l'allocution",
+      "On passe de la question à la réponse"
+     ],
+     "bonne": 1,
+     "explication": "C'est l'iltifât : « iyyâka » et non « iyyâhu ».",
+     "source": "C3, Commentaire de la sourate du Prologue (v. 3, 4 et 5), p. 1"
+    },
+    {
+     "question": "Pour quelle école la basmala est-elle lue seulement pour sa bénédiction ?",
+     "choix": [
+      "Les Chafiites",
+      "Les Hanafites",
+      "Les Malikites"
+     ],
+     "bonne": 2,
+     "explication": "Pour eux, elle ne fait pas partie du Coran.",
+     "source": "Question sur la basmala, p. 1"
+    },
+    {
+     "question": "Que désigne l'adoration dans « na'budu » ?",
+     "choix": [
+      "Les propos et les actes que Dieu aime et agrée",
+      "La prière seulement",
+      "Les actes visibles seulement"
+     ],
+     "bonne": 0,
+     "explication": "Intérieurs et extérieurs, effectués par soumission et amour.",
+     "source": "C3, Commentaire de la sourate du Prologue (v. 3, 4 et 5), p. 1"
+    },
+    {
+     "question": "Qui sont « al-maghdûbi 'alayhim » ?",
+     "choix": [
+      "Ceux qui dévient de manière délibérée",
+      "Ceux qui dévient par ignorance",
+      "Ceux qui suivent la voie droite"
+     ],
+     "bonne": 0,
+     "explication": "Ils dévient en pleine connaissance de leurs erreurs. « ad-dâllîn » dévient par ignorance.",
+     "source": "Commentaire de la sourate du Prologue (v. 5 à 7), p. 2"
+    }
+   ]
+  },
+  {
+   "id": "exegese-3-al-ala",
+   "titre": "Sourate al-A'lâ (87)",
+   "questions": [
+    {
+     "question": "Quel mot est au centre du schéma sur le tasbîh ?",
+     "choix": [
+      "رَبِّكَ",
+      "الأعلى",
+      "المرعى"
+     ],
+     "bonne": 0,
+     "explication": "Les quatre angles de méditation l'entourent.",
+     "source": "Image du cours (Faire le Tasbîh à partir de 4 angles de méditation), sans page"
+    },
+    {
+     "question": "Que rappelle l'exception du verset 7 ?",
+     "choix": [
+      "Ne pas oublier est un don divin",
+      "Le Coran a été oublié",
+      "Le Prophète ﷺ devait écrire"
+     ],
+     "bonne": 0,
+     "explication": "Certains y voient aussi une preuve de l'abrogeant et de l'abrogé.",
+     "source": "Al-A'lâ, commentaire, v. 6 et 7, p. 1"
+    },
+    {
+     "question": "Que désigne d'abord « al-yusrâ » ?",
+     "choix": [
+      "Le mois de Ramadan",
+      "L'Islam, voie de la facilité",
+      "La ville de La Mecque"
+     ],
+     "bonne": 1,
+     "explication": "D'autres avis : le Coran, les bonnes actions, l'accès au Paradis.",
+     "source": "Al-A'lâ, commentaire, v. 8 à 12, p. 1"
+    },
+    {
+     "question": "Que signifie « suspendu entre la mort et la vie » ?",
+     "choix": [
+      "Endormi jusqu'au Jugement",
+      "Ni apaisé par la mort, ni en mesure de vivre convenablement",
+      "Ressuscité dans le bas monde"
+     ],
+     "bonne": 1,
+     "explication": "C'est une caractéristique des gens de l'enfer.",
+     "source": "Al-A'lâ, commentaire, v. 13 à 17, p. 1"
+    },
+    {
+     "question": "Pourquoi les feuillets d'Abraham et de Moïse sont-ils cités ?",
+     "choix": [
+      "Ils étaient les plus longs",
+      "Les Arabes de la péninsule les connaissaient",
+      "Ils avaient été écrits à Médine"
+     ],
+     "bonne": 1,
+     "explication": "Réponse donnée par le commentaire du verset 18.",
+     "source": "Al-A'lâ, commentaire, v. 18 et 19, p. 1"
+    },
+    {
+     "question": "Quelles sont les deux significations de « tazkiya » ?",
+     "choix": [
+      "La purification et la croissance",
+      "La prière et le jeûne",
+      "La peur et l'espoir"
+     ],
+     "bonne": 0,
+     "explication": "Elle ne consiste pas seulement à enlever des défauts, mais aussi à grandir dans le bien.",
+     "source": "Al-A'lâ, Notes de cours, p. 5"
+    },
+    {
+     "question": "Que signifie « sabbih » ?",
+     "choix": [
+      "Glorifier Dieu en Lui ôtant tout défaut",
+      "Demander l'aide de Dieu",
+      "Se repentir de ses péchés"
+     ],
+     "bonne": 0,
+     "explication": "L'ordre implique un acte verbal, avec le sens présent à l'esprit.",
+     "source": "Al-A'lâ, commentaire, v. 1 et 2, p. 1"
+    },
+    {
+     "question": "D'où vient le titre de la sourate ?",
+     "choix": [
+      "Du dernier verset, sur les feuillets",
+      "Du premier verset, qui appelle à glorifier le Très Haut",
+      "D'un surnom donné par les Compagnons"
+     ],
+     "bonne": 1,
+     "explication": "La sourate est mecquoise.",
+     "source": "Al-A'lâ, commentaire, v. 1 et 2, p. 1"
+    },
+    {
+     "question": "Que veut dire « guidé » au verset 3 ?",
+     "choix": [
+      "Seuls les prophètes sont guidés",
+      "Chaque être est orienté vers ce dont il a besoin",
+      "Les plantes deviennent sombres"
+     ],
+     "bonne": 1,
+     "explication": "Le document donne l'exemple de l'humain qui boit lorsqu'il a soif.",
+     "source": "Al-A'lâ, commentaire, v. 3 à 5, p. 1"
+    },
+    {
+     "question": "Comment l'image traduit-elle قدر فهدى ?",
+     "choix": [
+      "« crée et agence avec harmonie »",
+      "« le Très-Haut »",
+      "« prédétermine et guide »"
+     ],
+     "bonne": 2,
+     "explication": "« crée et agence avec harmonie » traduit خلق فسوى.",
+     "source": "Image du cours (Faire le Tasbîh à partir de 4 angles de méditation), sans page"
+    },
+    {
+     "question": "Qui est « al-ashqâ » ?",
+     "choix": [
+      "Celui qui manque de biens",
+      "Celui qui tombe malade",
+      "Celui qui persiste dans la négation"
+     ],
+     "bonne": 2,
+     "explication": "D'où le malheur qu'il vivra lors du jugement dernier.",
+     "source": "Al-A'lâ, commentaire, v. 8 à 12, p. 1"
+    },
+    {
+     "question": "Quelle objection Al-Baghawî rapporte-t-il contre la lecture « zakât al-fitr » ?",
+     "choix": [
+      "Le mot zakât n'est pas arabe",
+      "Le verset parle seulement du jeûne",
+      "La sourate est mecquoise, et cette zakât n'existait pas encore à La Mecque"
+     ],
+     "bonne": 2,
+     "explication": "La prière de l'Aïd n'y existait pas encore non plus.",
+     "source": "Al-A'lâ, Notes de cours, p. 4"
+    },
+    {
+     "question": "Pourquoi le verbe « créé » n'a-t-il pas de complément ?",
+     "choix": [
+      "Parce que le verset est inachevé",
+      "Pour parler de l'être humain seul",
+      "Pour montrer que Dieu a tout créé"
+     ],
+     "bonne": 2,
+     "explication": "C'est la deuxième caractéristique de Dieu dans la sourate.",
+     "source": "Al-A'lâ, commentaire, v. 1 et 2, p. 2"
+    },
+    {
+     "question": "Quelle règle d'enseignement Ibn Kathîr tire-t-il du verset 9 ?",
+     "choix": [
+      "S'assurer que les apprenants peuvent comprendre",
+      "Enseigner seulement à l'écrit",
+      "Répéter trois fois chaque verset"
+     ],
+     "bonne": 0,
+     "explication": "Avant de transmettre un savoir.",
+     "source": "Al-A'lâ, commentaire, v. 8 à 12, p. 1"
+    },
+    {
+     "question": "Comment la majorité comprend-elle « lâ tansâ » ?",
+     "choix": [
+      "Comme une interdiction",
+      "Comme une question",
+      "Comme une promesse divine"
+     ],
+     "bonne": 2,
+     "explication": "L'avis de l'interdiction est très minoritaire, selon Ibn Juzayy.",
+     "source": "Al-A'lâ, commentaire, v. 6 et 7, p. 1"
+    }
+   ]
+  },
+  {
+   "id": "exegese-4-al-ghashiya",
+   "titre": "Sourate al-Ghâshiya (88)",
+   "questions": [
+    {
+     "question": "Selon Ibn 'Abbâs, qu'est-ce que le darî' ?",
+     "choix": [
+      "Une source bouillante",
+      "Une chaîne",
+      "Un arbre de Feu"
+     ],
+     "bonne": 2,
+     "explication": "Pour Sa'îd b. Jubayr, ce sont les arbres Zaqqûm.",
+     "source": "Al-Ghâshiya, v. 1 à 7, p. 2"
+    },
+    {
+     "question": "Selon Qatâdah, quand les Quraysh appelaient-ils cette plante ḍarīʿ ?",
+     "choix": [
+      "Au printemps, lorsqu'elle fleurissait",
+      "En été, lorsqu'elle se desséchait",
+      "En hiver, lorsqu'elle poussait"
+     ],
+     "bonne": 1,
+     "explication": "Au printemps, ils l'appelaient shibriq.",
+     "source": "Image du cours (Le ḍarīʿ), sans page (Ibn Kathîr, n° 4)"
+    },
+    {
+     "question": "Quelle est la caractéristique intérieure des bienheureux (verset 9) ?",
+     "choix": [
+      "Leurs visages sont épanouis",
+      "Ils sont satisfaits de ce qu'ils ont accompli",
+      "Ils portent de beaux habits"
+     ],
+     "bonne": 1,
+     "explication": "Le visage épanoui est la caractéristique extérieure.",
+     "source": "Al-Ghâshiya, v. 8 à 16, p. 1"
+    },
+    {
+     "question": "Pourquoi les visages sont-ils « harassés » au verset 3 ?",
+     "choix": [
+      "À cause des lourdes chaînes",
+      "À cause d'un long voyage",
+      "À cause du jeûne"
+     ],
+     "bonne": 0,
+     "explication": "Et abîmés par leurs mauvais agissements dans le bas monde.",
+     "source": "Al-Ghâshiya, v. 1 à 7, p. 1"
+    },
+    {
+     "question": "Quel est l'effet de cette nourriture (verset 7) ?",
+     "choix": [
+      "Aucune utilité, et elle ne coupe pas la faim",
+      "Elle apaise un moment",
+      "Elle fait oublier la douleur"
+     ],
+     "bonne": 0,
+     "explication": "Elle est un châtiment supplémentaire.",
+     "source": "Al-Ghâshiya, v. 1 à 7, p. 2"
+    },
+    {
+     "question": "Que désigne « ghâshiya » ?",
+     "choix": [
+      "Un des noms du Paradis",
+      "Un peuple disparu",
+      "Un des noms du Jour de la résurrection"
+     ],
+     "bonne": 2,
+     "explication": "L'attente du verdict divin couvrira et assaillira les gens.",
+     "source": "Al-Ghâshiya, v. 1 à 7, p. 1"
+    },
+    {
+     "question": "Que n'entend-on pas au Paradis (verset 11) ?",
+     "choix": [
+      "Des salutations",
+      "Le bruit d'une source",
+      "Des futilités"
+     ],
+     "bonne": 2,
+     "explication": "Il n'y a que paix et salut.",
+     "source": "Al-Ghâshiya, v. 8 à 16, p. 1"
+    },
+    {
+     "question": "Sur quels deux points le prêche se concentrait-il au début ?",
+     "choix": [
+      "Le jeûne et le pèlerinage",
+      "Le monothéisme et l'Au-delà",
+      "L'héritage et le mariage"
+     ],
+     "bonne": 1,
+     "explication": "Les gens de La Mecque reniaient les deux.",
+     "source": "Al-Ghâshiya, introduction, p. 1"
+    },
+    {
+     "question": "Que signifie « musaytir » ?",
+     "choix": [
+      "Celui qui voyage",
+      "Celui qui contraint et impose la foi",
+      "Celui qui enseigne"
+     ],
+     "bonne": 1,
+     "explication": "Le rôle du Prophète ﷺ est de communiquer le message.",
+     "source": "Al-Ghâshiya, v. 17 à 26, p. 2"
+    },
+    {
+     "question": "Pourquoi le chameau est-il cité au verset 17 ?",
+     "choix": [
+      "C'est la bête la plus utilisée chez les Arabes",
+      "C'est l'animal le plus rapide",
+      "C'est un animal du Paradis"
+     ],
+     "bonne": 0,
+     "explication": "Dieu invite à méditer sur Ses créatures.",
+     "source": "Al-Ghâshiya, v. 17 à 26, p. 1"
+    }
+   ]
+  },
+  {
+   "id": "exegese-5-al-fajr",
+   "titre": "Sourate al-Fajr (89)",
+   "questions": [
+    {
+     "question": "Quel prophète fut envoyé à 'Âd ?",
+     "choix": [
+      "Hûd",
+      "Moïse",
+      "Noé"
+     ],
+     "bonne": 0,
+     "explication": "Dieu le sauva avec ceux qui crurent en lui.",
+     "source": "Al-Fajr, v. 1 à 7, p. 2"
+    },
+    {
+     "question": "Quel achat de 'Uthmân est rapporté à propos des derniers versets ?",
+     "choix": [
+      "Le puits de Rûma",
+      "Un verger à Khaybar",
+      "Un troupeau de chameaux"
+     ],
+     "bonne": 0,
+     "explication": "Un autre récit rattache ces versets à Hamza.",
+     "source": "Al-Fajr, v. 21 à la fin, p. 2"
+    },
+    {
+     "question": "Où Thamûd habitait-il ?",
+     "choix": [
+      "Au Nord de la péninsule arabique",
+      "Au sud de l'Arabie",
+      "En Égypte"
+     ],
+     "bonne": 0,
+     "explication": "Le sud de l'Arabie était le pays de 'Âd.",
+     "source": "Al-Fajr, v. 8 à 14, p. 1"
+    },
+    {
+     "question": "Pour l'immense majorité des exégètes, que sont les dix nuits ?",
+     "choix": [
+      "Les dix premières nuits de Muharram",
+      "Les dernières nuits de Ramadan",
+      "Les dix premières nuits de Dhû al-Hijja"
+     ],
+     "bonne": 2,
+     "explication": "Les deux autres réponses sont des avis également rapportés.",
+     "source": "Al-Fajr, v. 1 à 7, p. 1"
+    },
+    {
+     "question": "Que sont les « épieux » de Pharaon ?",
+     "choix": [
+      "Ses palais",
+      "Ses navires",
+      "Ses soldats"
+     ],
+     "bonne": 2,
+     "explication": "Ils veillaient au maintien de son ordre. Mujâhid rapporte un autre sens : des pieux pour attacher les gens.",
+     "source": "Al-Fajr, v. 8 à 14, p. 1"
+    },
+    {
+     "question": "De quoi parlent les versets 1 à 5 ?",
+     "choix": [
+      "Les serments divins et l'appel à la réflexion",
+      "L'annonce de la félicité",
+      "Le Jour du Jugement"
+     ],
+     "bonne": 0,
+     "explication": "La sourate s'ouvre sur ce thème.",
+     "source": "Image du cours (Les thématiques de la sourate Al Fajr), sans page"
+    },
+    {
+     "question": "Quels versets évoquent les peuples rebelles et leur destruction ?",
+     "choix": [
+      "Les versets 15 à 20",
+      "Les versets 21 à 26",
+      "Les versets 6 à 14"
+     ],
+     "bonne": 2,
+     "explication": "Les versets 15 à 20 parlent de la corruption morale, les versets 21 à 26 du Jour du Jugement.",
+     "source": "Image du cours (Les thématiques de la sourate Al Fajr), sans page"
+    },
+    {
+     "question": "Quelle erreur est citée avec l'injustice sociale, aux versets 15 à 20 ?",
+     "choix": [
+      "L'oubli de la prière",
+      "Le matérialisme",
+      "Le mensonge"
+     ],
+     "bonne": 1,
+     "explication": "Le thème est la corruption morale.",
+     "source": "Image du cours (Les thématiques de la sourate Al Fajr), sans page"
+    },
+    {
+     "question": "Que signifient la richesse et la pauvreté dans les versets 15 et 16 ?",
+     "choix": [
+      "Un honneur et une humiliation",
+      "Une épreuve dans les deux cas",
+      "Une récompense et une punition"
+     ],
+     "bonne": 1,
+     "explication": "Le riche devrait remercier, le pauvre s'armer de patience.",
+     "source": "Al-Fajr, v. 15 à 20, p. 1"
+    },
+    {
+     "question": "Pourquoi « dakk » est-il répété au verset 21 ?",
+     "choix": [
+      "Pour nommer deux villes",
+      "Pour souligner la répétition de la destruction",
+      "Pour parler de deux peuples"
+     ],
+     "bonne": 1,
+     "explication": "Tout ce qui se trouve sur la terre est détruit.",
+     "source": "Al-Fajr, v. 21 à la fin, p. 1"
+    },
+    {
+     "question": "Que veut dire « jammâ » ?",
+     "choix": [
+      "Orphelin",
+      "Apaisé",
+      "Démesuré"
+     ],
+     "bonne": 2,
+     "explication": "Verset 20.",
+     "source": "Al-Fajr, v. 15 à 20, p. 1"
+    },
+    {
+     "question": "Quand l'âme est-elle apaisée ?",
+     "choix": [
+      "Quand elle se conforme sans difficulté aux commandements divins",
+      "Quand elle possède beaucoup de biens",
+      "Quand elle oublie ses péchés"
+     ],
+     "bonne": 0,
+     "explication": "Verset 27.",
+     "source": "Al-Fajr, v. 21 à la fin, p. 2"
+    },
+    {
+     "question": "Selon Ibn 'Abbâs, que désigne l'impair au verset 3 ?",
+     "choix": [
+      "Le jour de 'Âchûrâ'",
+      "Le jour de 'Arafa",
+      "Le vendredi"
+     ],
+     "bonne": 1,
+     "explication": "C'est le neuvième jour. Le pair est le jour de l'égorgement, le dixième.",
+     "source": "Al-Fajr, v. 1 à 7, p. 1"
+    }
+   ]
+  }
+ ],
+ "themes": {
+  "2026-09-12-1100": {
+   "theme": "Introduction à l'exégèse coranique",
+   "fiche": "exegese-ia-01"
+  },
+  "2026-09-19-1100": {
+   "theme": "Introduction à l'exégèse et à la sourate Al-Fātiḥa",
+   "fiche": "exegese-ia-02"
+  },
+  "2026-09-26-1100": {
+   "theme": "Al-Fātiḥa : la basmala et les premiers versets",
+   "fiche": "exegese-ia-03"
+  },
+  "2026-10-03-1100": {
+   "theme": "Al-Fātiḥa : adoration, demande d'aide et guidée",
+   "fiche": "exegese-ia-04"
+  },
+  "2026-10-10-1100": {
+   "theme": "Al-Aʿlā : création, guidée, révélation et facilité",
+   "fiche": "exegese-ia-05"
+  },
+  "2026-10-17-1100": {
+   "theme": "Al-Aʿlā : la facilité, le rappel et les conséquences du refus",
+   "fiche": "exegese-ia-06"
+  },
+  "2026-10-24-1100": {
+   "theme": "Al-Aʿlā, versets 14 à 19 : purification, dunyâ et feuillets",
+   "fiche": "exegese-ia-07"
+  },
+  "2026-11-07-1100": {
+   "theme": "Al-Ghāshiyah : présentation et versets 1 à 4",
+   "fiche": "exegese-ia-08"
+  },
+  "2026-11-14-1100": {
+   "theme": "Al-Ghāshiyah : les deux destinées",
+   "fiche": "exegese-ia-09"
+  },
+  "2026-11-21-1100": {
+   "theme": "Al-Ghāshiyah : méditer sur la création",
+   "fiche": "exegese-ia-10"
+  },
+  "2026-11-28-1100": {
+   "theme": "Fin d'al-Ghāshiyah et introduction à al-Fajr",
+   "fiche": "exegese-ia-11"
+  },
+  "2026-12-05-1100": {
+   "theme": "Al-Fajr : les serments et les peuples rebelles",
+   "fiche": "exegese-ia-12"
+  },
+  "2026-12-12-1100": {
+   "theme": "Al-Fajr : peuples châtiés et épreuve de l'être humain",
+   "fiche": "exegese-ia-13"
+  }
+ },
+ "devoirs": []
+}

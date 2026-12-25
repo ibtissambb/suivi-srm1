@@ -1,0 +1,3604 @@
+{
+ "fiches": [
+  {
+   "id": "sira-01",
+   "titre": "Le programme de la première année",
+   "sections": [
+    {
+     "titre": "Première partie : introduction à la Sîra",
+     "texte": "La Sîra, une science à part entière : définition, utilité, naissance.\nLe contexte de l'époque prophétique : les puissances voisines, les religions, la vie arabe, la vie à la Mecque, les ascendants du Prophète ﷺ.",
+     "ref": "Fascicule, p. 1 ; document « Sira1 », p. 1"
+    },
+    {
+     "titre": "Deuxième partie : la période mecquoise",
+     "texte": "Muhammad ﷺ avant la prophétie : de sa naissance à la rénovation de la Ka'ba.\nMuhammad ﷺ devient Prophète : de la première révélation au voyage nocturne.\nDe la Mecque à Médine : l'hégire, l'arrivée à Qubâ' et l'entrée à Médine.",
+     "ref": "Fascicule, p. 1 à 4 ; document « Sira1 », p. 1"
+    }
+   ]
+  },
+  {
+   "id": "sira-02",
+   "titre": "Qu'est-ce que la Sîra ?",
+   "sections": [
+    {
+     "titre": "Le sens linguistique",
+     "texte": "Selon le dictionnaire Lisân al-'arab, trois sens : la tradition (sunna), la voie ou manière de faire (tarîqa), la forme ou l'état (hay'a).\nExemple : « Nous allons le ramener à son état (sîratahâ) premier » (20 : 21).",
+     "ref": "Fascicule, p. 6 ; document « Introduction à la Sîra », p. 2"
+    },
+    {
+     "titre": "Le sens conventionnel",
+     "texte": "L'étude des comportements du Prophète ﷺ qui font de lui un modèle éternel à suivre.\nEn français : la biographie. Dans « Sîra prophétique » : la vie et l'œuvre du Prophète Muhammad ﷺ.",
+     "ref": "Fascicule, p. 6 ; document « Introduction à la Sîra », p. 2"
+    },
+    {
+     "titre": "L'évolution du mot",
+     "texte": "Au début de l'islam, on parlait de maghâzî (batailles).\nIbn Hishâm est le premier à utiliser le terme Sîra plutôt que maghâzî.",
+     "ref": "Fascicule, p. 6 ; 8 ; 9 ; document « Introduction à la Sîra », p. 2"
+    },
+    {
+     "titre": "Les trois axes",
+     "texte": "1. La vie du Prophète Muhammad ﷺ.\n2. La vie des compagnons.\n3. L'expansion de l'islam.",
+     "ref": "Document « Introduction à la Sîra », p. 3"
+    }
+   ],
+   "date": "vu le 7 septembre"
+  },
+  {
+   "id": "sira-03",
+   "titre": "Pourquoi étudier la Sîra ?",
+   "sections": [
+    {
+     "titre": "1. La réforme par l'exemplarité",
+     "texte": "La Sîra montre concrètement ce que veut dire l'égalité entre les hommes (49 : 13).\nExemple : le Prophète ﷺ travaille avec ses compagnons à la construction de la mosquée de Médine et à la tranchée.",
+     "ref": "Fascicule, p. 6"
+    },
+    {
+     "titre": "2. Le contexte de la révélation",
+     "texte": "Exemple : le verset sur les coalisés (33 : 22). La Sîra donne les noms des tribus, la date et le comportement des compagnons.",
+     "ref": "Fascicule, p. 6 à 7"
+    },
+    {
+     "titre": "3. Une véritable identité",
+     "texte": "Les croyants forment une unique communauté (umma), avec des nationalités et des cultures différentes.\nLa Sîra donne des repères éthiques et une orientation claire. Le Prophète ﷺ était à la fois mecquois et médinois, et avant tout serviteur de Dieu.",
+     "ref": "Fascicule, p. 7"
+    },
+    {
+     "titre": "Pourquoi connaître le contexte ?",
+     "texte": "Témoigner que Muhammad ﷺ est le Messager de Dieu implique de le connaître.\nL'aimer est une condition de la foi, mais on ne peut aimer que ce qu'on connaît.\nSon époque et son environnement ont influencé sa mission.",
+     "ref": "Document « Contexte historique », p. 2"
+    }
+   ],
+   "date": "vu le 7 septembre"
+  },
+  {
+   "id": "sira-04",
+   "titre": "La naissance de la Sîra",
+   "sections": [
+    {
+     "titre": "Au temps du Prophète ﷺ et des compagnons",
+     "texte": "Les compagnons ne mettent pas sa biographie par écrit : la préservation du Coran est prioritaire.\nLes mots Sîra, Fiqh ou Qiyâs, comme termes techniques, n'existent pas encore.",
+     "ref": "Fascicule, p. 7"
+    },
+    {
+     "titre": "Au temps des successeurs (tâbi'ûn)",
+     "texte": "Ils n'ont pas vu le Prophète ﷺ. Ils interrogent les compagnons encore vivants sur les batailles, les grands évènements, sa description physique et ses qualités.\nLe plus gros du travail se fait à Médine.",
+     "ref": "Fascicule, p. 8 ; document « Introduction à la Sîra », p. 5"
+    },
+    {
+     "titre": "Abân b. 'Uthmân (20 h - 101/105 h)",
+     "texte": "Fils du troisième calife. Ses écrits ont disparu, mais ses élèves rapportent ses propos.",
+     "ref": "Fascicule, p. 8"
+    },
+    {
+     "titre": "'Urwa b. al-Zubayr (26 h - 94 h)",
+     "texte": "Élève de sa tante 'Â'isha. La référence de son époque pour les maghâzî. Ses écrits ne nous sont pas parvenus.",
+     "ref": "Fascicule, p. 8"
+    },
+    {
+     "titre": "Shurahbîl b. Sa'd (m. 123 h)",
+     "texte": "Il grandit à Médine. Il aurait fait des listes de compagnons, dont ceux qui ont combattu à Badr.",
+     "ref": "Fascicule, p. 8"
+    },
+    {
+     "titre": "Wahb b. Munabbih (34 h - 110 h)",
+     "texte": "Il n'a pas grandi à Médine : il y avait donc des spécialistes ailleurs. Il reste quelques fragments de ses travaux.",
+     "ref": "Fascicule, p. 9"
+    }
+   ],
+   "date": "vu le 7 et le 14 septembre"
+  },
+  {
+   "id": "sira-05",
+   "titre": "Les sources et les grands ouvrages de la Sîra",
+   "sections": [
+    {
+     "titre": "Les sources, classées par fiabilité",
+     "texte": "Le Coran, source principale et la plus sûre.\nLes recueils de hadiths (al-Bukhârî, Muslim).\nLes livres spécifiques de Sîra (Ibn Hishâm).\nLes livres de Dalâ'il (preuves).\nLes dictionnaires et encyclopédies biographiques (Tabaqât d'Ibn Sa'd).\nLes ouvrages historiques (Ibn Kathîr, al-Tabarî).\nLe schéma ne numérote pas les sources. Seul le Coran y est dit « la plus sûre ».",
+     "ref": "Document « Introduction à la Sîra », p. 4"
+    },
+    {
+     "titre": "Ibn Ishâq (m. 152 h)",
+     "texte": "Il écrit « al-Maghâzî », la première œuvre majeure, en trois parties : al-Mubtada (le commencement), al-Mab'ath (l'avènement), al-Maghâzî (les expéditions).",
+     "ref": "Fascicule, p. 9 ; document « Introduction à la Sîra », p. 6"
+    },
+    {
+     "titre": "Ibn Hishâm (m. 218 h)",
+     "texte": "Il retouche l'œuvre d'Ibn Ishâq et retire les passages faibles ou non pertinents à son sens. C'est son travail qui nous est parvenu.",
+     "ref": "Fascicule, p. 9 ; document « Introduction à la Sîra », p. 6"
+    },
+    {
+     "titre": "Les autres références",
+     "texte": "Al-Wâqidî (m. 207 h) : al-Maghâzî.\nIbn Sa'd (m. 230 h), son secrétaire : al-Tabaqât.\nAl-Tirmidhî (3e siècle) : al-Shamâ'il al-muhammadiyya.\nAl-Tabarî (4e siècle) : l'histoire des communautés, des Messagers et des rois.\nAl-Qâdî 'Iyâd (6e siècle) : al-Shifâ.\nIbn Kathîr (8e siècle) : al-Bidâya wa al-nihâya. Ibn Qayyim (8e siècle) : Zâd al-Ma'âd.",
+     "ref": "Fascicule, p. 9 ; document « Introduction à la Sîra », p. 6"
+    },
+    {
+     "titre": "Une approche nouvelle",
+     "texte": "Avec al-Tirmidhî puis al-Qâdî 'Iyâd, on étudie les caractéristiques et les qualités du Prophète ﷺ.",
+     "ref": "Fascicule, p. 9"
+    }
+   ],
+   "date": "vu le 14 septembre"
+  },
+  {
+   "id": "sira-06",
+   "titre": "Les livres conseillés en français",
+   "sections": [
+    {
+     "titre": "Pour les détails",
+     "texte": "« Muhammad » d'Ibn Ishâq, connu sous le nom de Sîra d'Ibn Hishâm : une référence.\n« Muhammad, l'ultime joyau de la prophétie » d'al-Mubârakfûrî : sérieux et connu, avec des cartes.",
+     "ref": "Fascicule, p. 10"
+    },
+    {
+     "titre": "Accessibles à un public non musulman",
+     "texte": "Martin Lings, « Le Prophète Muhammad » : il se lit comme un roman.\nTariq Ramadan, « Muhammad, vie du Prophète » : enseignements spirituels et contemporains.",
+     "ref": "Fascicule, p. 10 ; 11"
+    },
+    {
+     "titre": "Pour l'analyse",
+     "texte": "Al-Ghazâlî et al-Bûtî, « Fiqh al-sîra » : enseignements et analyses.\nMuhammad Hamidullah, « Le Prophète de l'islam » : académique, difficile pour débuter.",
+     "ref": "Fascicule, p. 10 ; 11"
+    },
+    {
+     "titre": "Les autres",
+     "texte": "Badawî, « Défense de la vie du Prophète Muhammad contre ses détracteurs » : il répond aux orientalistes.\nWahidudin Khan, « Muhammad un Prophète pour l'humanité » : classé par thèmes.\nIbn Sayyid al-Nâs, « Lumière des yeux » : des éléments absents des autres ouvrages, proche des Shamâ'il.",
+     "ref": "Fascicule, p. 10 ; 11"
+    }
+   ]
+  },
+  {
+   "id": "sira-07",
+   "titre": "La préface d'Abû al-Hasan an-Nadwî",
+   "sections": [
+    {
+     "titre": "La Sîra dans sa vie",
+     "texte": "La Sîra est sa première école, dès l'enfance, dans sa famille. Il lit d'abord en ourdou, puis en arabe : Ibn Hishâm et Zâd al-Ma'âd.\nPour lui, la Sîra est l'un des éléments éducatifs les plus puissants, juste après le Coran.",
+     "ref": "Document « Préface d'an-Nadwî », p. 1"
+    },
+    {
+     "titre": "Le livre qu'il veut écrire",
+     "texte": "Un style scientifique moderne, fondé sur les sources premières, conforme au Coran et à la Sunna. Pas une accumulation d'informations sans analyse.\nC'est la Sîra d'un prophète envoyé et soutenu par Dieu, et non celle d'un grand homme parmi d'autres.",
+     "ref": "Document « Préface d'an-Nadwî », p. 2"
+    },
+    {
+     "titre": "Raison et émotion",
+     "texte": "Les deux sont nécessaires. Sans émotion, l'œuvre devient sèche. Sans exigence intellectuelle, elle se réduit à un livre de piété réservé aux croyants.",
+     "ref": "Document « Préface d'an-Nadwî », p. 2"
+    },
+    {
+     "titre": "Pour qui ?",
+     "texte": "La Sîra s'adresse à toute l'humanité. Le droit des non-musulmans à la Sîra n'est pas moindre que celui des musulmans.",
+     "ref": "Document « Préface d'an-Nadwî », p. 2 à 3"
+    },
+    {
+     "titre": "Décrire l'époque",
+     "texte": "Il faut connaître la Jâhiliyya du VIe siècle, la Mecque, Médine et les États voisins. Sinon, on lit la Sîra comme on marche dans un tunnel obscur.",
+     "ref": "Document « Préface d'an-Nadwî », p. 3 à 4"
+    },
+    {
+     "titre": "La difficulté d'écrire une biographie",
+     "texte": "Certains auteurs projettent leur propre image sur le personnage. Rendre fidèlement l'âme humaine est très difficile.",
+     "ref": "Document « Préface d'an-Nadwî », p. 4 à 5"
+    },
+    {
+     "titre": "Ce qui distingue la Sîra",
+     "texte": "Sa précision et sa complétude, grâce à la science du hadith. Pourtant, les livres ne représentent qu'une partie de ce que Dieu a accordé au Prophète ﷺ.\nLa préface se termine par le verset : « vous avez dans le Messager de Dieu un excellent modèle à suivre » (33 : 21).",
+     "ref": "Document « Préface d'an-Nadwî », p. 5 à 6"
+    }
+   ]
+  },
+  {
+   "id": "sira-08",
+   "titre": "Les puissances autour de la péninsule",
+   "sections": [
+    {
+     "titre": "Les Byzantins, au nord-ouest",
+     "texte": "Chrétiens. Capitale : Constantinople. Ils gouvernent entre autres la Syrie et l'Égypte.\nAlliés : les Ghassanides, des Arabes. Roi à l'époque du Prophète ﷺ : Héraclius.",
+     "ref": "Fascicule, p. 12 ; document « Contexte historique », p. 3"
+    },
+    {
+     "titre": "Les Sassanides, au nord-est",
+     "texte": "Les Perses : Irak et Iran actuels, une partie de l'Asie centrale. Doctrine : le zoroastrisme ou mazdéisme.\nAlliés : les Lakhmides. Roi : Chosroes, à al-Madâ'in. Ils sont en guerre contre les Byzantins.",
+     "ref": "Fascicule, p. 12 ; document « Contexte historique », p. 3"
+    },
+    {
+     "titre": "Le mazdéisme",
+     "texte": "Une religion dualiste : le bien et le mal s'opposent, le bien doit triompher à la fin. Livre sacré : l'Avesta.",
+     "ref": "Fascicule, p. 12"
+    },
+    {
+     "titre": "L'Éthiopie",
+     "texte": "Chrétienne, dirigée par le Négus, roi du royaume d'Aksoum. Sa doctrine diffère de celle des Byzantins.",
+     "ref": "Fascicule, p. 12 à 13"
+    },
+    {
+     "titre": "Le Yémen",
+     "texte": "Plusieurs influences : chrétienne, juive et idolâtre.",
+     "ref": "Fascicule, p. 13"
+    }
+   ],
+   "date": "vu le 21 septembre"
+  },
+  {
+   "id": "sira-09",
+   "titre": "La péninsule Arabique : la carte",
+   "sections": [
+    {
+     "titre": "Les villes",
+     "texte": "Du nord au sud : Al-Quds (Jérusalem) et Al-Hîra, Tabûk, Khaybar, Médine, Al-Yamâma, Qudayd, La Mecque avec Djeddah et Tâ'if, Najrân, Ma'rib et Sanaa.",
+     "ref": "Carte « Péninsule Arabique »"
+    },
+    {
+     "titre": "Autour de la péninsule",
+     "texte": "Au nord-est : les Sassanides et le golfe Persique.\nÀ l'ouest : la mer Rouge, l'Égypte, et l'Abyssinie au sud-ouest.\nAu sud : l'océan Indien.",
+     "ref": "Carte « Péninsule Arabique »"
+    },
+    {
+     "titre": "Les régions",
+     "texte": "Au centre : la plaine du Nejd. Au sud : le Yémen, Himyar, le Hadramawt, Difâr. À l'est : Oman.",
+     "ref": "Carte « Péninsule Arabique »"
+    },
+    {
+     "titre": "Les tribus du nord",
+     "texte": "Banî Ghassân, Banî Lakhm (près d'Al-Hîra), Bakr, Qudâ'a, 'Âmila, Judhâm (près de Tabûk), Banî Asad, Tamîm.",
+     "ref": "Carte « Péninsule Arabique »"
+    },
+    {
+     "titre": "Les tribus du centre et de l'est",
+     "texte": "Ghatafân (à l'est de Khaybar), Banû Sulaym, Banû Hanîfa (près d'Al-Yamâma), Kinda, Al-Azd (vers Oman).",
+     "ref": "Carte « Péninsule Arabique »"
+    },
+    {
+     "titre": "Autour de La Mecque, et au sud",
+     "texte": "Entre Médine et La Mecque : Ghifâr, Khuzâ'a, Kinâna.\nÀ l'est de La Mecque : Hawâzin. Au sud : Azd Al-Surât, Khath'am, puis Hamdân au nord de Sanaa.",
+     "ref": "Carte « Péninsule Arabique »"
+    }
+   ]
+  },
+  {
+   "id": "sira-10",
+   "titre": "Les religions de la péninsule Arabique",
+   "sections": [
+    {
+     "titre": "À l'origine, le monothéisme",
+     "texte": "La Mecque est monothéiste, avec la présence d'Abraham et de son fils Ismaël.",
+     "ref": "Fascicule, p. 13"
+    },
+    {
+     "titre": "L'entrée de l'idolâtrie",
+     "texte": "'Âmir b. Luhayy, des Khuzâ'a, rapporte de Syrie l'idole Hubal et la dresse devant la Ka'ba.\nHadith : « Ce fut le premier à changer la religion d'Ismaël en dressant des idoles. »",
+     "ref": "Fascicule, p. 13"
+    },
+    {
+     "titre": "Les trois déesses",
+     "texte": "Al-Lât, « la déesse » : sanctuaire à Tâ'if.\nAl-'Uzza, « la très puissante » : à Nakhla, vénérée par les Mecquois et les Banî Kinâna.\nManât, déesse du destin : à Qudayd, entre la Mecque et Médine, vénérée par les Médinois.\nLe Coran les cite pour réfuter leur adoration (53 : 20-22).",
+     "ref": "Fascicule, p. 13 ; document « Contexte historique », p. 4"
+    },
+    {
+     "titre": "Le judaïsme et le christianisme",
+     "texte": "Les juifs : à Khaybar et à Médine, avec les Banî Qaynuqâ', les Banî Nadîr et les Banî Quraydha.\nLes chrétiens : à Najrân.",
+     "ref": "Fascicule, p. 14 ; document « Contexte historique », p. 5"
+    },
+    {
+     "titre": "La minorité monothéiste",
+     "texte": "Quelques Arabes restent fidèles à la doctrine d'Abraham : les Hanîfiyya ou Ibrâhîmiyya.",
+     "ref": "Fascicule, p. 14 ; document « Contexte historique », p. 5"
+    },
+    {
+     "titre": "À vérifier : le nom de l'homme des Khuzâ'a",
+     "texte": "Le fascicule écrit 'Âmir b. Luhayy. Le document Contexte historique écrit 'Amir Ibn Lu'ayy.",
+     "ref": "Fascicule, p. 13 ; document « Contexte historique », p. 4"
+    }
+   ],
+   "date": "vu le 21 septembre et le 2 novembre"
+  },
+  {
+   "id": "sira-11",
+   "titre": "La vie arabe : nomades, sédentaires et tribus",
+   "sections": [
+    {
+     "titre": "Les qualités des Arabes",
+     "texte": "Fidélité, générosité, fierté, charité, éloquence. Le poète est le porte-parole officiel de la tribu.",
+     "ref": "Fascicule, p. 14"
+    },
+    {
+     "titre": "Nomades et sédentaires",
+     "texte": "Les bédouins sont la majorité, car le climat est désertique. Sédentaires : la Mecque et Médine.\nLes sédentaires fournissent dattes, vêtements et objets. Les nomades donnent des bêtes et leur protection pendant les voyages.\nLa razzia : on évite de tuer, par crainte de la vengeance.",
+     "ref": "Fascicule, p. 14 ; document « Contexte historique », p. 3"
+    },
+    {
+     "titre": "La tribu et le clan",
+     "texte": "La tribu réunit ceux qui se réclament d'un ancêtre commun, comme Quraysh. Le clan est un sous-groupe, comme les Banî Hâshim, clan du Prophète ﷺ.\nChaque clan a un chef, et tous suivent ses décisions.",
+     "ref": "Fascicule, p. 14 ; document « Contexte historique », p. 6"
+    },
+    {
+     "titre": "La protection du clan",
+     "texte": "Ni police ni tribunaux : c'est le clan qui protège. Un individu excommunié est en danger de mort. Le Prophète ﷺ passera par cette épreuve.",
+     "ref": "Fascicule, p. 14 à 15 ; document « Contexte historique », p. 6"
+    }
+   ],
+   "date": "vu le 21 septembre"
+  },
+  {
+   "id": "sira-12",
+   "titre": "Les origines des Arabes",
+   "sections": [
+    {
+     "titre": "Les Arabes disparus (al-'Arab al-bâ'ida)",
+     "texte": "Des peuples complètement disparus, à l'histoire incertaine : 'Âd, Thamûd, Tasm, Jadîs, et d'autres.",
+     "ref": "Document « Les origines des Arabes », p. 1"
+    },
+    {
+     "titre": "Les Arabes de souche (al-'Arab al-'Âriba)",
+     "texte": "Les Qahtânites, originaires du Yémen : les Arabes du Sud.",
+     "ref": "Document « Les origines des Arabes », p. 1 ; fascicule, p. 16"
+    },
+    {
+     "titre": "Les Arabes arabisés (al-'Arab al-Musta'riba)",
+     "texte": "Les 'Adnânites, descendants d'Ismaël. Il n'est pas arabe à l'origine : il apprend l'arabe auprès de Jurhum et y prend épouse.\nLe Prophète ﷺ est 'Adnânite.",
+     "ref": "Document « Les origines des Arabes », p. 1 ; fascicule, p. 16"
+    },
+    {
+     "titre": "Les deux branches des Qahtânites",
+     "texte": "Himyar : Qudâ'a, les Sakâsik, Zayd al-Jumhûr.\nKahlân : Hamdân, Tayy, Madhhij, Lakhm, 'Âmila, al-Azd, et d'autres.",
+     "ref": "Document « Les origines des Arabes », p. 1 à 2"
+    },
+    {
+     "titre": "Pourquoi quitter le Yémen ?",
+     "texte": "Selon des récits : l'effondrement du barrage, l'échec du commerce, ou la rivalité avec Himyar.\nLe fascicule parle des barrages d'eau qui menacent de s'écrouler.",
+     "ref": "Document « Les origines des Arabes », p. 2 ; fascicule, p. 16"
+    },
+    {
+     "titre": "Où s'installent-ils ?",
+     "texte": "Les Azd : à 'Umân, à Tihâma, à Yathrib (les Aws et les Khazraj), à la Mecque (Khuza'a, qui expulse les Jurhumites), en Syrie (les Ghassânides).\nLakhm : vers l'est et le nord, d'où les rois d'al-Hîra.\nTayy : entre les monts Ajâ' et Salmâ.\nKinda : Bahreïn, Hadramawt, puis Najd.\nQudâ'a : le désert de Samâwa, près de l'Irak.",
+     "ref": "Document « Les origines des Arabes », p. 2 à 3"
+    }
+   ],
+   "date": "vu le 21 septembre"
+  },
+  {
+   "id": "sira-13",
+   "titre": "Ibrahim, Hâjar et Ismaël à la Mecque",
+   "sections": [
+    {
+     "titre": "Le parcours d'Ibrahim",
+     "texte": "Originaire d'Our, il migre vers Harrân, puis vers la Palestine, centre de sa prédication.",
+     "ref": "Document « Les origines des Arabes », p. 3"
+    },
+    {
+     "titre": "Sâra et Hâjar",
+     "texte": "Un tyran veut nuire à Sâra. Elle invoque Dieu, et le mal se retourne contre lui. Il lui offre sa servante Hâjar, qu'elle donne à Ibrahim. Hâjar lui donne Ismaël.",
+     "ref": "Document « Les origines des Arabes », p. 3"
+    },
+    {
+     "titre": "Près de la Ka'ba",
+     "texte": "Ibrahim les laisse dans un endroit désertique, avec un sac de dattes et une outre d'eau. Les provisions s'épuisent, et l'eau de Zamzam jaillit.",
+     "ref": "Document « Les origines des Arabes », p. 3"
+    },
+    {
+     "titre": "Jurhum",
+     "texte": "La tribu s'installe dans la vallée avec la permission de la mère d'Ismaël. Il était encore jeune, d'après al-Bukhârî.",
+     "ref": "Document « Les origines des Arabes », p. 3"
+    },
+    {
+     "titre": "Les visites d'Ibrahim",
+     "texte": "Leur nombre exact n'est pas connu. Les sources fiables en rapportent au moins quatre.",
+     "ref": "Document « Les origines des Arabes », p. 3"
+    }
+   ]
+  },
+  {
+   "id": "sira-14",
+   "titre": "La vie à la Mecque et les fonctions des clans",
+   "sections": [
+    {
+     "titre": "La ville",
+     "texte": "Une vallée aride entourée de montagnes comme Safâ et Marwa. Les lieux sacrés : le puits de Zamzam, le Maqam Ibrahim, la Pierre noire.",
+     "ref": "Document « Contexte historique », p. 7"
+    },
+    {
+     "titre": "Les habitants",
+     "texte": "Environ 10 000 selon Hamidullah. Trois catégories : les Qurayshites, les esclaves, et les confédérés (hulafâ'), qui vivent sous la protection d'un clan.",
+     "ref": "Fascicule, p. 15"
+    },
+    {
+     "titre": "Qui commande ?",
+     "texte": "Pas de roi. Les chefs de clan forment une sorte de Sénat. Au moins 19 fonctions honorifiques, partagées entre 10 chefs.",
+     "ref": "Fascicule, p. 15"
+    },
+    {
+     "titre": "Les fonctions les plus importantes",
+     "texte": "La siqâya : l'eau potable des pèlerins (Banî Hâshim).\nLa sidâna et la hijâba : la garde du temple et de sa porte (Banî 'Abd al-Dâr).\nQawd al-juyûch : conduire les armées et porter l'étendard.\nLa sifâra : représenter la cité dans les traités.\nAbû Bakr, des Banî Taym, s'occupe du prix du sang.",
+     "ref": "Fascicule, p. 15"
+    },
+    {
+     "titre": "Les clans les plus en vue",
+     "texte": "Les Banî 'Abd Shams, les Banî Makhzûm et les Banî Hâshim, dont la prospérité recule.",
+     "ref": "Fascicule, p. 15 à 16"
+    },
+    {
+     "titre": "Les alliés nomades",
+     "texte": "Les Banî Kinâna, les Banî Sulaym, les Ghatafân, les Banî Asad. Plusieurs soutiendront les Mecquois contre les musulmans de Médine.",
+     "ref": "Fascicule, p. 16"
+    }
+   ],
+   "date": "vu le 21 septembre et le 2 novembre"
+  },
+  {
+   "id": "sira-15",
+   "titre": "La Mecque au temps du Prophète ﷺ : la carte",
+   "sections": [
+    {
+     "titre": "Les routes",
+     "texte": "Au nord : la route de Médine. Au nord-est : la route de Bassora, et la route de Minâ et 'Arafât.\nÀ l'ouest : la route de Jeddah. Au sud : la route vers le Yémen, qui passe par Yalamlam.",
+     "ref": "Carte « La Mecque au temps du Prophète ﷺ »"
+    },
+    {
+     "titre": "Autour de la Kaaba",
+     "texte": "Al-Marwa, As-Safâ, Ajyâd et le vallon d'Abû Tâlib. Plus au nord, le vallon des Béni 'Âmir.",
+     "ref": "Carte « La Mecque au temps du Prophète ﷺ »"
+    },
+    {
+     "titre": "Les monts",
+     "texte": "Du côté est : le mont Abû Qubays, la grotte Hirâ' et le mont Khandama.\nDu côté ouest : le mont Rouge, le mont Hindi, le mont Qu'ayqu'ân et le mont 'Umar.",
+     "ref": "Carte « La Mecque au temps du Prophète ﷺ »"
+    },
+    {
+     "titre": "Les autres lieux",
+     "texte": "Au nord : Al-Muhassab, Al-Ji'râna, des puits et le cimetière.\nÀ l'ouest : Kudâ' et Al-Hajûn. Au sud : Al-Lît et la citadelle.",
+     "ref": "Carte « La Mecque au temps du Prophète ﷺ »"
+    },
+    {
+     "titre": "Jabal al-Nûr",
+     "texte": "C'est la montagne de la première Révélation.",
+     "ref": "Image « Jabal al-Nūr : la Montagne de la première Révélation »"
+    }
+   ]
+  },
+  {
+   "id": "sira-16",
+   "titre": "Les ascendants du Prophète ﷺ",
+   "sections": [
+    {
+     "titre": "D'Ismaël à 'Adnân",
+     "texte": "Ismaël a 12 fils. Tous tombent dans l'oubli sauf Nâbit et Qaydar. 'Adnân est de la lignée de Qaydar.\nLes savants sont unanimes jusqu'à 'Adnân. De 'Adnân à Qaydar, il y a divergence.",
+     "ref": "Fascicule, p. 16"
+    },
+    {
+     "titre": "La lignée",
+     "texte": "Muhammad ﷺ, fils de 'Abdallâh, 'Abd al-Muttalib, Hâshim, 'Abd Manâf, Qusayy, Kilâb, Murrah, Ka'b, Lu'ayy, Ghâlib, Fihr, Mâlik, al-Nadr, Kinâna, Khuzayma, Mudrika, Ilyâs, Mudir, Nizâr, Ma'add, 'Adnân.",
+     "ref": "Fascicule, p. 16"
+    },
+    {
+     "titre": "Jurhum et Khuzâ'a",
+     "texte": "Jurhum dirige la Mecque jusqu'à la venue de Khuzâ'a, qui l'expulse. Les deux tribus viennent du Yémen, comme les Aws et les Khazraj.",
+     "ref": "Fascicule, p. 16"
+    },
+    {
+     "titre": "Du côté de sa mère",
+     "texte": "Âmina, fille de Wahb, fils de 'Abd Manâf, fils de Zuhrah, fils de Kilâb. Les deux lignées se rejoignent à Kilâb.\nLes mères des ascendants : Fatima bint Sa'd (Kilâb), Salma bint 'Amr (Hâshim), Fatima bint 'Amr ('Abd al-Muttalib), Barah bint 'Abd al-'Uza (Wahb).",
+     "ref": "Document « La famille prophétique », p. 1"
+    },
+    {
+     "titre": "À vérifier : 'Abd Manâf",
+     "texte": "Dans le fascicule, 'Abd Manâf est le fils de Qusayy. Le schéma le place aussi sous Qusayy, mais le nomme « ibn Kilab ».",
+     "ref": "Fascicule, p. 16 ; document « La famille prophétique », p. 1"
+    }
+   ],
+   "date": "vu le 28 septembre"
+  },
+  {
+   "id": "sira-17",
+   "titre": "La tribu des 'Adnan : l'arbre généalogique",
+   "sections": [
+    {
+     "titre": "Qui sont-ils ?",
+     "texte": "Les Arabes Mousta'ribah, c'est-à-dire les Arabes arabisés.",
+     "ref": "Arbre « La Tribu des 'Adnan »"
+    },
+    {
+     "titre": "De 'Adnan au Prophète ﷺ",
+     "texte": "'Adnan, Ma'ad, Nizâr, Mudar, Ilyâs, Mudrikah, Khuzaimah, Kinânah, An-Nadr, Mâlik, Fihr (Quraish), Ghâlib, Lu'ayy, Ka'ab, Murrah, Kilâb, Qussayy, 'Abd Manâf, Hâshim, 'Abdul Muttalab, 'Abdullah, Muhammad ﷺ.\nC'est la même lignée que dans le fascicule (p. 16).",
+     "ref": "Arbre « La Tribu des 'Adnan »"
+    },
+    {
+     "titre": "La famille du Prophète ﷺ",
+     "texte": "Sa mère, 'Âminah, fille de Wahb : la branche de Zuhrah, qui rejoint la sienne à Kilâb.\nSa première épouse, Khadîjah, fille de Khuwailid : la branche d'Asad, qui la rejoint à Qussayy.\nSa nourrice, Halîmah : la branche de Sa'd, de la tribu des Hawâzin.\n'Abbâs, Hamzah et Abu Tâlib : ses oncles, fils de 'Abdul Muttalab.",
+     "ref": "Arbre « La Tribu des 'Adnan »"
+    },
+    {
+     "titre": "Les quatre califes",
+     "texte": "Abu Bakr : branche de Taim, qui rejoint celle du Prophète ﷺ à Murrah.\n'Umar : branche de 'Adiyy, à Ka'ab.\n'Uthmân : branche de 'Umayyah, à 'Abd Manâf.\n'Ali : fils d'Abu Tâlib, à 'Abdul Muttalab.",
+     "ref": "Arbre « La Tribu des 'Adnan »"
+    },
+    {
+     "titre": "Parmi les dix assurés du Paradis",
+     "texte": "En bleu sur l'arbre : Talhah (Taim), Zubair (Asad), Sa'd et 'Abd-ur-Rahmân (Zuhrah), Sa'îd (par Nufail, branche de 'Adiyy), Abu 'Ubaidah (par Hârith, à Fihr).",
+     "ref": "Arbre « La Tribu des 'Adnan »"
+    },
+    {
+     "titre": "Quelques grandes tribus",
+     "texte": "Par Rabî'ah : 'Abd-ul-Qais, Bakr, Hanîfah, Shaibân.\nPar Qais : Ghatafân, Hawâzin, Sulaim, Thaqîf.\nPar Ilyâs : Tamîm, Khuza'ah, Hudhail.\nPar Kinânah : Quraish (Fihr), Ghifâr, la tribu d'Abu Dharr.",
+     "ref": "Arbre « La Tribu des 'Adnan »"
+    },
+    {
+     "titre": "À vérifier : Khuza'ah",
+     "texte": "Sur l'arbre, Khuza'ah descend de 'Adnan, par Ilyâs. Le fascicule et le document Les origines des Arabes disent qu'elle vient du Yémen, comme le résumé IA.",
+     "ref": "Arbre « La Tribu des 'Adnan » ; fascicule, p. 16 ; document « Les origines des Arabes », p. 2 ; résumé IA du 28 septembre 2026, point 5"
+    }
+   ]
+  },
+  {
+   "id": "sira-18",
+   "titre": "De Qusayy à 'Abd al-Muttalib",
+   "sections": [
+    {
+     "titre": "Qusayy, le fondateur",
+     "texte": "5e ascendant du Prophète ﷺ. Il épouse la fille du chef des Khuzâ'a, puis s'impose par les armes à la tête de la Mecque.\nIl fait construire des maisons en pierre, fonde Dâr al-nadwa (délibérations) et impose la Rafâda, une taxe annuelle pour aider les pèlerins.",
+     "ref": "Fascicule, p. 16 à 17"
+    },
+    {
+     "titre": "'Abd Manâf",
+     "texte": "Il développe les rapports avec les grandes puissances et met en place les voyages d'été (le Cham) et d'hiver (le Yémen), cités dans la sourate 106.",
+     "ref": "Fascicule, p. 17"
+    },
+    {
+     "titre": "Le partage des fonctions",
+     "texte": "Les fils de 'Abd al-Dâr gardent les clés du sanctuaire, Dâr al-nadwa et l'étendard.\nLes descendants de 'Abd Manâf prélèvent l'impôt, donnent à boire et à manger aux pèlerins.",
+     "ref": "Fascicule, p. 17"
+    },
+    {
+     "titre": "Hâshim",
+     "texte": "Il épouse une Médinoise et meurt à Gaza, en l'an 497. Leur fils s'appelle Shayba.",
+     "ref": "Fascicule, p. 17"
+    },
+    {
+     "titre": "'Abd al-Muttalib",
+     "texte": "Son oncle al-Muttalib ramène Shayba à la Mecque. On le prend pour son esclave : d'où le nom 'Abd al-Muttalib.\nDeux évènements marquent sa vie : la rencontre avec l'armée d'Abrahah, et la découverte de Zamzam après un songe.",
+     "ref": "Fascicule, p. 18"
+    },
+    {
+     "titre": "À vérifier : les voyages d'été et d'hiver",
+     "texte": "Le fascicule les attribue à 'Abd Manâf. Le résumé IA les rattache à son fils Hâshim.",
+     "ref": "Fascicule, p. 17 ; résumé IA du 5 octobre 2026, point 2"
+    }
+   ],
+   "date": "vu le 28 septembre et le 5 octobre"
+  },
+  {
+   "id": "sira-19",
+   "titre": "La naissance du Prophète ﷺ",
+   "sections": [
+    {
+     "titre": "La date",
+     "texte": "À la Mecque, un lundi matin, le 9 Rabî' al-Awwal, l'année de l'Éléphant. Selon Mahmûd Pâshâ : 20 ou 22 avril 571.",
+     "ref": "Fascicule, p. 20"
+    },
+    {
+     "titre": "Les miracles rapportés",
+     "texte": "Ibn Sa'd et Ahmad : une lumière jaillit de sa mère et éclaire les palais de Syrie.\nAhmad et al-Bayhaqî : quatorze tours du palais de Chosroes se renversent, le feu des mages s'éteint, des églises s'effondrent près du lac Sâwa, qui se tarit.",
+     "ref": "Fascicule, p. 20"
+    },
+    {
+     "titre": "Son nom",
+     "texte": "'Abd al-Muttalib l'introduit dans la Ka'ba et le nomme Muhammad, un nom peu courant.",
+     "ref": "Fascicule, p. 20"
+    },
+    {
+     "titre": "Celles qui l'ont allaité",
+     "texte": "Sa mère, puis Thuwayba, esclave d'Abû Lahab, qui avait allaité Hamza, puis Halîma des Banî Sa'd.",
+     "ref": "Fascicule, p. 20"
+    },
+    {
+     "titre": "Umm Ayman",
+     "texte": "Sa nourrice, originaire d'Éthiopie. Adulte, il l'affranchit et la marie à Zayd b. Hâritha.",
+     "ref": "Fascicule, p. 21"
+    }
+   ],
+   "date": "vu le 12 et le 19 octobre"
+  },
+  {
+   "id": "sira-20",
+   "titre": "L'enfance chez les Banî Sa'd",
+   "sections": [
+    {
+     "titre": "Pourquoi le désert ?",
+     "texte": "Protéger les enfants des maladies de la cité, leur donner un corps robuste et l'éloquence.\nPersonne d'autre ne veut de lui : il est orphelin, donc le revenu serait petit.",
+     "ref": "Fascicule, p. 21"
+    },
+    {
+     "titre": "Les bénédictions",
+     "texte": "Le lait de Halîma suffit aux deux enfants. La vieille chamelle donne du lait. L'ânesse dépasse les autres bêtes. Les brebis rentrent pleines de lait.",
+     "ref": "Fascicule, p. 21"
+    },
+    {
+     "titre": "La prolongation du séjour",
+     "texte": "Rendu à deux ans, il repart avec Halîma, qui invoque la maladie contagieuse à la Mecque.",
+     "ref": "Fascicule, p. 22"
+    },
+    {
+     "titre": "La fente de la poitrine",
+     "texte": "Vers quatre ou cinq ans, Gabriel lui ouvre la poitrine, retire un caillot du cœur et le lave avec l'eau de Zamzam, dans un récipient en or (rapporté par Muslim).\nUn évènement similaire a lieu près de 48 ans après, au moment du voyage nocturne.",
+     "ref": "Fascicule, p. 22"
+    },
+    {
+     "titre": "Les deuils",
+     "texte": "À six ans, sa mère meurt. Elle est enterrée à al-Abwâ'. À huit ans, il perd son grand-père. Son oncle Abû Tâlib, nouveau chef des Banî Hâshim, le prend en charge.",
+     "ref": "Fascicule, p. 22"
+    }
+   ],
+   "date": "vu le 19 octobre et le 2 novembre"
+  },
+  {
+   "id": "sira-21",
+   "titre": "La rencontre avec le moine Bahîra",
+   "sections": [
+    {
+     "titre": "Le voyage",
+     "texte": "À 12 ans, avec Abû Tâlib, vers le Cham pour le commerce. La caravane passe à Busrâ.",
+     "ref": "Fascicule, p. 23"
+    },
+    {
+     "titre": "Les signes reconnus",
+     "texte": "Un nuage qui le protège du soleil, les pierres et les arbres qui se prosternent, le sceau de la prophétie sous son épaule, et sa description dans leurs livres.",
+     "ref": "Fascicule, p. 23"
+    },
+    {
+     "titre": "Le conseil du moine",
+     "texte": "Retourner à la Mecque et préserver l'enfant. Abû Tâlib le fait raccompagner.",
+     "ref": "Fascicule, p. 23"
+    }
+   ],
+   "date": "vu le 2 et le 9 novembre"
+  },
+  {
+   "id": "sira-22",
+   "titre": "Le pacte d'al-Fudûl",
+   "sections": [
+    {
+     "titre": "L'origine",
+     "texte": "Un Mecquois refuse de payer un marchand étranger. Le vendeur monte sur le mont Abû Qubays et demande l'aide des Qurayshites.",
+     "ref": "Fascicule, p. 23"
+    },
+    {
+     "titre": "Les participants",
+     "texte": "Chez 'Abdullâh b. Jad'ân : les Banî Hâshim, les Banî al-Muttalib, les Asad, les Zuhra et les Taym.",
+     "ref": "Fascicule, p. 23"
+    },
+    {
+     "titre": "L'engagement",
+     "texte": "Défendre les droits des plus faibles contre tout abus de pouvoir.",
+     "ref": "Fascicule, p. 23"
+    },
+    {
+     "titre": "La parole du Prophète ﷺ",
+     "texte": "Il n'échangerait pas sa part à ce pacte contre des chameaux rouges. Appelé en islam, il répondrait encore favorablement.",
+     "ref": "Fascicule, p. 23 à 24"
+    }
+   ],
+   "date": "vu le 5 octobre et le 9 novembre"
+  },
+  {
+   "id": "sira-23",
+   "titre": "Sa jeunesse, son travail et le mariage avec Khadîja",
+   "sections": [
+    {
+     "titre": "Préservé des distractions",
+     "texte": "Deux fois, il veut veiller en ville. Deux fois, Dieu l'endort jusqu'au lever du soleil.",
+     "ref": "Fascicule, p. 24"
+    },
+    {
+     "titre": "Berger, puis commerçant",
+     "texte": "À 13 ans, il garde des moutons contre un modeste salaire. À 25 ans, il dirige une caravane de Khadîja vers la Syrie, avec Maysara.\nMaysara fait ensuite ses éloges auprès de Khadîja.",
+     "ref": "Fascicule, p. 24"
+    },
+    {
+     "titre": "Le mariage",
+     "texte": "Khadîja en parle à son amie Nafîsa. Le mariage est conclu deux mois plus tard. Il a 25 ans, elle en a 40.\nSon âge fait l'objet de divergences : 25, 28 ou 35 ans selon d'autres.",
+     "ref": "Fascicule, p. 25"
+    },
+    {
+     "titre": "Vingt-cinq ans ensemble",
+     "texte": "Il n'épouse aucune autre femme pendant cette période. Khadîja meurt à 65 ans, suite à l'embargo. Elle est considérée comme la première femme à embrasser l'islam.\nHadith : « Marie est la meilleure des femmes [au ciel] et Khadîja est la meilleure des femmes [sur terre]. »",
+     "ref": "Fascicule, p. 25"
+    }
+   ],
+   "date": "vu le 9 novembre"
+  },
+  {
+   "id": "sira-24",
+   "titre": "Résumé en huit post-it",
+   "sections": [
+    {
+     "titre": "Le contexte historique",
+     "texte": "Comprendre la vie et les enseignements du Prophète Muhammad ﷺ nécessite de connaître le contexte historique de la péninsule arabique.",
+     "ref": "Image « Résumé Post it »"
+    },
+    {
+     "titre": "La Mecque",
+     "texte": "Une vallée sans végétation, avec des éléments importants comme le puits de Zamzam, le Maqam Ibrahim et la Pierre Noire.",
+     "ref": "Image « Résumé Post it »"
+    },
+    {
+     "titre": "Le système tribal",
+     "texte": "La structure sociale de la Mecque reposait sur des tribus et des clans, avec des chefs de clan influents.",
+     "ref": "Image « Résumé Post it »"
+    },
+    {
+     "titre": "L'enfance du Prophète ﷺ",
+     "texte": "Orphelin, il a grandi dans le clan des Banî Hâshim, développant des qualités comme la générosité et le monothéisme.",
+     "ref": "Image « Résumé Post it »"
+    },
+    {
+     "titre": "La jeunesse du Prophète ﷺ",
+     "texte": "Connu pour son honnêteté, il a travaillé comme berger et commerçant, et a participé à des retraites spirituelles.",
+     "ref": "Image « Résumé Post it »"
+    },
+    {
+     "titre": "Le contexte géopolitique",
+     "texte": "La péninsule arabique était influencée par les Byzantins, les Sassanides et d'autres puissances régionales.",
+     "ref": "Image « Résumé Post it »"
+    },
+    {
+     "titre": "L'ascendance du Prophète ﷺ",
+     "texte": "Descendant d'Ismaël, avec des ancêtres influents comme Qusayy et 'Abd Manâf.",
+     "ref": "Image « Résumé Post it »"
+    },
+    {
+     "titre": "Les versets du Coran",
+     "texte": "La Kaaba est un lieu de paix et de bénédiction, avec des rites préservés depuis Ibrahim et Ismaël.",
+     "ref": "Image « Résumé Post it »"
+    }
+   ]
+  },
+  {
+   "id": "sira-25",
+   "titre": "Les épouses du Prophète ﷺ",
+   "sections": [
+    {
+     "titre": "Les mères des croyants",
+     "texte": "1. Khadîja bint Khuwaylid.\n2. Sawda, fille de Zam'a.\n3. 'Â'isha, fille d'Abû Bakr.\n4. Hafsa, fille de 'Umar.\n5. Zaynab, fille de Khuzayma.\n6. Umm Salama, fille d'Abû Umayya.\n7. Zaynab, fille de Jahsh.\n8. Juwayriya, fille d'al-Hârith.\n9. Umm Habîba, fille d'Abû Sufyân.\n10. Safiyya, fille de Huyay.\n11. Maymûna, fille d'al-Hârith.\nLes numéros sont ceux du schéma. L'identité de ces femmes fait l'unanimité.",
+     "ref": "Fascicule, p. 25 à 26 ; document « La famille prophétique », p. 2"
+    },
+    {
+     "titre": "À part sur le schéma",
+     "texte": "Rayhâna bint Zayd et Mâriya la Copte. Mâriya est la mère d'Ibrâhîm.",
+     "ref": "Document « La famille prophétique », p. 2 ; fascicule, p. 26"
+    },
+    {
+     "titre": "Les autres noms rapportés",
+     "texte": "Fâtima fille d'al-Dahhâk, Khawla, Asmâ', Mulayka, 'Âliya. Pour les savants, la réalité de ces mariages est discutable.",
+     "ref": "Fascicule, p. 26"
+    }
+   ]
+  },
+  {
+   "id": "sira-26",
+   "titre": "Les enfants et petits-enfants du Prophète ﷺ",
+   "sections": [
+    {
+     "titre": "Les fils",
+     "texte": "Al-Qâsim et 'Abdullah, avec Khadîja. Ibrâhîm, avec Mâriya. Tous meurent en bas âge.\nD'où le surnom Abû al-Qâsim. 'Abdullah est aussi appelé al-Tayyib (le bon) et al-Tâhir (le pur).",
+     "ref": "Fascicule, p. 26 ; document « La famille prophétique », p. 2"
+    },
+    {
+     "titre": "Les filles",
+     "texte": "Zaynab, épouse d'Abû al-'Âs. Ruqayya puis Umm Kulthûm, épouses de 'Uthmân, d'où son surnom Dhû al-Nûrayn. Fâtima, épouse de 'Alî, la seule qui lui survit.",
+     "ref": "Fascicule, p. 26"
+    },
+    {
+     "titre": "Les petits-enfants",
+     "texte": "De Fâtima : al-Hasan, al-Husayn, Muhsin (mort enfant), Umm Kulthûm, Zaynab.\nDe Zaynab : Umâma, et un fils mort enfant. De Ruqayya : un fils mort enfant.",
+     "ref": "Document « La famille prophétique », p. 3"
+    },
+    {
+     "titre": "Zayd b. Hâritha",
+     "texte": "Prisonnier à huit ans, offert par Khadîja au Prophète ﷺ. Il choisit de rester quand son père vient le chercher. Affranchi et adopté, il s'appelle Zayd b. Muhammad, puis retrouve son nom d'origine.\nC'est le seul compagnon nommé dans le Coran (33 : 37).",
+     "ref": "Fascicule, p. 26 à 27"
+    },
+    {
+     "titre": "À vérifier : 'Alî et 'Abd Allâh",
+     "texte": "Sur le schéma, 'Alî est le fils de Ruqayya et 'Abd Allâh celui de Zaynab. Dans le résumé IA, 'Alî est le fils de Zaynab.",
+     "ref": "Document « La famille prophétique », p. 3 ; résumé IA du 16 novembre 2026, points 1 à 4"
+    }
+   ],
+   "date": "vu le 9 et le 16 novembre"
+  },
+  {
+   "id": "sira-27",
+   "titre": "Khadîja et ses enfants : l'arborescence",
+   "sections": [
+    {
+     "titre": "Ses parents",
+     "texte": "Son père : Khuwaylid. Sa mère : Fâtima bt. Zâ'ida.",
+     "ref": "Image « Arborescence enfant du Prophète ﷺ »"
+    },
+    {
+     "titre": "Ses époux",
+     "texte": "Muhammad ﷺ.\nAvant lui : Abû Hâla al-Tamîmî et 'Atîq b. 'Â'idh.",
+     "ref": "Image « Arborescence enfant du Prophète ﷺ »"
+    },
+    {
+     "titre": "Ses enfants avec le Prophète ﷺ",
+     "texte": "Deux fils : al-Qâsim et 'Abd Allâh.\nQuatre filles : Zaynab, Ruqayya, Umm Kulthûm et Fâtima.\nL'image les mêle aux autres enfants de Khadîja. C'est le fascicule qui donne la liste des enfants du Prophète ﷺ.",
+     "ref": "Image « Arborescence enfant du Prophète ﷺ » ; fascicule, p. 26"
+    },
+    {
+     "titre": "Ses enfants des mariages précédents",
+     "texte": "D'après leurs noms, d'Abû Hâla : Hind, Hâla et al-Tâhir. De 'Atîq : une fille, Hind.",
+     "ref": "Image « Arborescence enfant du Prophète ﷺ »"
+    },
+    {
+     "titre": "Ibrâhîm",
+     "texte": "Il n'est pas sur l'image, qui montre seulement la famille de Khadîja. Sa mère est Mâriya la Copte.",
+     "ref": "Fascicule, p. 26"
+    },
+    {
+     "titre": "Ses frères et sœurs",
+     "texte": "Frères : al-'Awwâm, Hizâm, Nawfal et 'Adî. Sœurs : Hâla et Ruqayqa.",
+     "ref": "Image « Arborescence enfant du Prophète ﷺ »"
+    },
+    {
+     "titre": "Sa mort",
+     "texte": "Environ trois ans avant l'Hégire.",
+     "ref": "Image « Arborescence enfant du Prophète ﷺ »"
+    },
+    {
+     "titre": "À vérifier : al-Tâhir",
+     "texte": "Sur l'image, al-Tâhir est un fils d'Abû Hâla. Dans le fascicule, al-Tâhir est aussi un autre nom de 'Abd Allâh, le fils du Prophète ﷺ.",
+     "ref": "Image « Arborescence enfant du Prophète ﷺ » ; fascicule, p. 26"
+    }
+   ]
+  },
+  {
+   "id": "sira-28",
+   "titre": "Les oncles, les tantes et les liens de lait",
+   "sections": [
+    {
+     "titre": "Les oncles paternels qui ont connu l'islam",
+     "texte": "Croyants : Hamza et al-'Abbâs. Mécréants : Abû Tâlib ('Abd Manâf) et Abû Lahab ('Abd al-'Uzzâ).",
+     "ref": "Document « La famille prophétique », p. 5"
+    },
+    {
+     "titre": "Les autres oncles paternels",
+     "texte": "Al-Zubayr, 'Abd Ka'bah, al-Muqawwim, Darâr, Qutham, al-Mughîra, al-Ghaydaq.",
+     "ref": "Document « La famille prophétique », p. 5"
+    },
+    {
+     "titre": "Les tantes paternelles",
+     "texte": "Croyante : Safiyya. Divergence sur leur croyance : 'Âtika et Arwâ. Les autres : Barah, Umayma, Umm Hakîm.",
+     "ref": "Document « La famille prophétique », p. 5"
+    },
+    {
+     "titre": "Du côté maternel",
+     "texte": "Tante : al-Fâri'ah bint Wahb. Oncles : 'Abd Yaghûth ibn Wahb, et les Banû Zuhrah (Sa'd ibn Abî Waqqâs).",
+     "ref": "Document « La famille prophétique », p. 6"
+    },
+    {
+     "titre": "Les mères de lait",
+     "texte": "Halîma al-Sa'diyya. Ses enfants : 'Abd Allâh, Anîsa et al-Shaymâ'. Elle a aussi allaité Hamza, Abû Salama et Abû Sufyân ibn al-Hârith.\nThuwayba. Son fils : Masrûh. Elle a aussi allaité Hamza.",
+     "ref": "Document « La famille prophétique », p. 4"
+    }
+   ]
+  },
+  {
+   "id": "sira-29",
+   "titre": "La rénovation de la Ka'ba",
+   "sections": [
+    {
+     "titre": "Pourquoi ?",
+     "texte": "Le Prophète ﷺ a 35 ans. Il faut protéger les trésors du vol et les murs de l'effondrement.",
+     "ref": "Fascicule, p. 27"
+    },
+    {
+     "titre": "L'argent",
+     "texte": "Pas d'argent de la prostitution, de l'usure ou de l'injustice. Al-Walîd b. al-Mughîra convainc les Qurayshites, qui se souviennent du châtiment d'Abraha.",
+     "ref": "Fascicule, p. 27"
+    },
+    {
+     "titre": "Les changements",
+     "texte": "Longueur réduite, hauteur allongée, porte à 2 mètres du sol, une des deux portes retirée, un toit construit.",
+     "ref": "Fascicule, p. 27"
+    },
+    {
+     "titre": "La pierre noire",
+     "texte": "La querelle dure quatre à cinq jours. Le premier à entrer doit arbitrer : c'est « al-Amîn ». Chaque tribu saisit un côté de l'étoffe, puis il pose la pierre de ses mains.",
+     "ref": "Fascicule, p. 28"
+    },
+    {
+     "titre": "Le muret en demi-cercle",
+     "texte": "Il représente les fondations d'Abraham.",
+     "ref": "Fascicule, p. 28"
+    },
+    {
+     "titre": "Après lui",
+     "texte": "'Abdallah b. Zubayr la reconstruit à l'image de celle d'Abraham, selon le souhait du Prophète ﷺ rapporté par 'Â'isha.\n'Abd al-Mâlik b. Marwân revient à la forme laissée par le Prophète ﷺ : il distingue le souhait et l'acte.\nMâlik b. Anas dissuade al-Rashîd de la refaire. La forme n'a plus changé depuis.",
+     "ref": "Fascicule, p. 28 à 29"
+    }
+   ],
+   "date": "vu le 16 et le 23 novembre"
+  },
+  {
+   "id": "sira-30",
+   "titre": "La première révélation",
+   "sections": [
+    {
+     "titre": "Avant la prophétie",
+     "texte": "Il déteste les idoles, ne mange pas de viande égorgée pour elles, n'assiste pas aux fêtes païennes, ne boit pas de vin. Les Quraychites le disent sage, honnête et digne de confiance.",
+     "ref": "Document « La première révélation », p. 1"
+    },
+    {
+     "titre": "Les retraites",
+     "texte": "Première retraite à 37 ans dans la grotte de Hirâ', à environ 2,5 km de la Mecque. L'expérience se répète sur trois années. À 40 ans, il a des visions qui se réalisent toujours.",
+     "ref": "Fascicule, p. 30"
+    },
+    {
+     "titre": "La rencontre avec Gabriel",
+     "texte": "Au mois de Ramadan, en l'an 610. Trois fois, l'ange le serre et lui demande de lire. Il répond qu'il ne sait pas lire. Puis viennent les versets « Lis au nom de ton Seigneur » (96 : 1-5).",
+     "ref": "Fascicule, p. 30"
+    },
+    {
+     "titre": "Le soutien de Khadîja",
+     "texte": "Il demande à être couvert. Elle le rassure : tu aides tes proches, tu dis la vérité, tu donnes asile aux orphelins, tu fais du bien aux pauvres.",
+     "ref": "Fascicule, p. 30"
+    },
+    {
+     "titre": "Waraqa b. Nawfal",
+     "texte": "Cousin de Khadîja, chrétien, âgé et aveugle, il maîtrise l'hébreu et l'évangile. Il reconnaît le Nâmus (Gabriel), envoyé à Moïse, et annonce que son peuple l'expulsera.\nKhadîja et Waraqa sont les premiers à croire.",
+     "ref": "Fascicule, p. 30 à 31"
+    },
+    {
+     "titre": "Une preuve de véracité",
+     "texte": "Berger, illettré (ummî), sans relations avec les gens du livre, il apporte pourtant des détails sur l'histoire des prophètes et des civilisations.",
+     "ref": "Document « La première révélation », p. 1 à 2"
+    },
+    {
+     "titre": "À vérifier : Waraqa",
+     "texte": "Le fascicule le dit chrétien. D'après le résumé IA, d'autres le disent de la Hanîfiyya, et le cours ne tranche pas.",
+     "ref": "Fascicule, p. 30 ; résumé IA du 23 novembre 2026, point 9"
+    }
+   ],
+   "date": "vu le 23 novembre"
+  },
+  {
+   "id": "sira-31",
+   "titre": "L'interruption et la reprise de la révélation",
+   "sections": [
+    {
+     "titre": "La durée",
+     "texte": "Environ six mois. Certains parlent de quelques jours. Une durée de près de trois ans semble inexacte selon les historiens musulmans.",
+     "ref": "Fascicule, p. 31 ; document « La première révélation », p. 2"
+    },
+    {
+     "titre": "L'état du Prophète ﷺ",
+     "texte": "De la frayeur, il passe au calme, puis au désespoir. Selon al-Bukhârî, il a plusieurs fois l'intention de se jeter d'une montagne. Gabriel lui apparaît alors : « Tu es le Messager de Dieu. »\nLe document y voit la preuve qu'il est un être humain avec des sentiments.",
+     "ref": "Fascicule, p. 31 ; document « La première révélation », p. 2"
+    },
+    {
+     "titre": "Khadîja vérifie",
+     "texte": "Selon Ibn Ishâq, Gabriel part quand elle retire son voile. Elle conclut : c'est un ange, et non Satan.",
+     "ref": "Fascicule, p. 31"
+    },
+    {
+     "titre": "La reprise",
+     "texte": "Il voit l'ange assis sur un siège entre ciel et terre, et rentre : « Couvrez-moi ! » Dieu révèle le début de la sourate al-Muddathir (74 : 1-5). La révélation devient fréquente et régulière.",
+     "ref": "Fascicule, p. 32 à 33 ; document « La première révélation », p. 3"
+    },
+    {
+     "titre": "Quelle sourate en premier ?",
+     "texte": "Selon Ibn Ishâq : al-Duhâ (93). La version d'al-Bukhârî, al-Muddathir, semble la plus authentique.",
+     "ref": "Document « La première révélation », p. 2 à 3"
+    },
+    {
+     "titre": "Les formes de la révélation",
+     "texte": "Gabriel sous sa forme angélique : au début, puis lors de l'ascension.\nLe plus souvent sous l'apparence d'un homme, que les compagnons voient parfois.\nUne inspiration dans le cœur, sans être vu.\nUn son semblable à une cloche, la forme la plus dure à supporter.\nSans intermédiaire, comme pour la prière lors du voyage nocturne.",
+     "ref": "Document « La première révélation », p. 3"
+    }
+   ]
+  },
+  {
+   "id": "sira-32",
+   "titre": "Les phases de la prédication et le premier message",
+   "sections": [
+    {
+     "titre": "Selon la révélation",
+     "texte": "Vingt-trois ans : la période mecquoise, environ treize ans, puis la période médinoise, dix ans. L'hégire les sépare.",
+     "ref": "Fascicule, p. 32"
+    },
+    {
+     "titre": "Selon la prédication",
+     "texte": "À la Mecque : une phase secrète (trois ans), puis une phase publique (dix ans).\nAprès la mort d'Abû Tâlib, l'appel s'élargit à l'ensemble des Arabes. À Médine, il s'étend aux monarques étrangers.",
+     "ref": "Fascicule, p. 32"
+    },
+    {
+     "titre": "Le premier message",
+     "texte": "Avertir les gens, se purifier, glorifier son Seigneur et patienter (74 : 1-7).\nLes versets des trois années suivantes traitent de deux points : le droit chemin et la croyance en un Dieu unique.",
+     "ref": "Fascicule, p. 33 ; document « La prédication secrète », p. 1"
+    },
+    {
+     "titre": "La première adoration",
+     "texte": "La prière : deux cycles le matin et deux le soir. Certains savants parlent seulement de prières nocturnes. Les cinq prières viendront avec le voyage nocturne.\nSelon Ibn Ishâq, Gabriel enseigne au Prophète ﷺ les ablutions, puis la prière.",
+     "ref": "Fascicule, p. 33 ; document « La prédication secrète », p. 1"
+    }
+   ],
+   "date": "vu le 23 et le 30 novembre"
+  },
+  {
+   "id": "sira-33",
+   "titre": "Les premiers convertis et la fin de la phase secrète",
+   "sections": [
+    {
+     "titre": "Les premiers",
+     "texte": "Première femme : Khadîja. Premier enfant : 'Alî. Premier esclave : Bilâl. Premier affranchi : Zayd b. Hâritha. Premier homme libre : Abû Bakr.",
+     "ref": "Fascicule, p. 33 à 34"
+    },
+    {
+     "titre": "Abû Bakr",
+     "texte": "Riche commerçant, généreux. Il embrasse l'islam sans hésiter, d'où son surnom al-Siddîq (le véridique).",
+     "ref": "Fascicule, p. 34 ; document « La prédication secrète », p. 2"
+    },
+    {
+     "titre": "'Alî",
+     "texte": "Dix ans. Il vit chez le Prophète ﷺ, car Abû Tâlib est dans la précarité. Son frère Ja'far est élevé par al-'Abbâs.",
+     "ref": "Fascicule, p. 34 ; document « La prédication secrète », p. 2"
+    },
+    {
+     "titre": "Bilâl",
+     "texte": "Esclave d'Umayya b. Khalaf, racheté et libéré par Abû Bakr. Il appellera à la prière à Médine.",
+     "ref": "Fascicule, p. 34"
+    },
+    {
+     "titre": "Les cinq convertis par Abû Bakr",
+     "texte": "'Uthmân b. 'Affân, al-Zubayr b. al-'Awwâm, 'Abd al-Rahmân b. 'Awf, Sa'd b. Abî Waqqâs, Talha b. 'Abdallah.",
+     "ref": "Fascicule, p. 34"
+    },
+    {
+     "titre": "Après trois ans",
+     "texte": "Environ soixante musulmans, de tous les clans et de toutes les classes sociales. Près de la moitié sont socialement « faibles ». Les femmes sont environ un quart. Beaucoup de jeunes.\nUn noyau dur s'est formé : aucun ne reniera sa foi pendant les persécutions, selon le document.",
+     "ref": "Fascicule, p. 34 ; document « La prédication secrète », p. 3"
+    },
+    {
+     "titre": "La réaction des Quraysh",
+     "texte": "Ils restent neutres tant que l'idolâtrie n'est pas condamnée.",
+     "ref": "Fascicule, p. 35 ; document « La prédication secrète », p. 3"
+    },
+    {
+     "titre": "À vérifier : 'Ammâr",
+     "texte": "Le document dit qu'aucun des premiers musulmans ne reniera sa foi. Le fascicule raconte que 'Ammâr céda sous la torture, et que Dieu l'innocenta.",
+     "ref": "Document « La prédication secrète », p. 3 ; fascicule, p. 40"
+    }
+   ],
+   "date": "vu le 30 novembre"
+  },
+  {
+   "id": "sira-34",
+   "titre": "La prédication publique",
+   "sections": [
+    {
+     "titre": "L'ordre de Dieu",
+     "texte": "« Proclame donc hautement les ordres que tu as reçus », et « Avertis les gens qui te sont les plus proches » (26 : 214-216).",
+     "ref": "Fascicule, p. 35"
+    },
+    {
+     "titre": "Il invite son clan",
+     "texte": "Les Banî Hâshim et un groupe des Banî al-Muttalib. Abû Lahab s'oppose. À la seconde réunion, le Prophète ﷺ annonce la résurrection et le jugement.\nAbû Tâlib promet sa protection, sans suivre son message.",
+     "ref": "Fascicule, p. 35 à 36"
+    },
+    {
+     "titre": "Il invite sa tribu",
+     "texte": "Sur la colline de Safâ : « Si je vous dis qu'une armée se trouve dans la vallée, me croirez-vous ? » Ils reconnaissent qu'il n'a jamais menti.",
+     "ref": "Fascicule, p. 36"
+    },
+    {
+     "titre": "Abû Lahab",
+     "texte": "Il s'emporte, et Dieu révèle la sourate al-Masad (111). Ses deux fils répudient Umm Kulthûm et Ruqayya. C'est le seul idolâtre de cette époque condamné par son nom dans le Coran.",
+     "ref": "Fascicule, p. 36"
+    },
+    {
+     "titre": "Pourquoi les notables refusent",
+     "texte": "Ils rejettent l'unicité de Dieu et l'égalité des êtres. Ils craignent pour leurs privilèges et le commerce lié aux idoles.",
+     "ref": "Fascicule, p. 37"
+    },
+    {
+     "titre": "À vérifier : la référence du verset",
+     "texte": "« Proclame donc hautement » porte la référence 15 : 94 page 32, et 16 : 94 page 35.",
+     "ref": "Fascicule, p. 32 ; 35"
+    }
+   ],
+   "date": "vu le 30 novembre"
+  },
+  {
+   "id": "sira-35",
+   "titre": "Les négociations avec Abû Tâlib et avec le Prophète ﷺ",
+   "sections": [
+    {
+     "titre": "Faire taire le neveu",
+     "texte": "Les notables demandent à Abû Tâlib de l'éloigner ou de le livrer. Il calme la situation et maintient sa protection.",
+     "ref": "Fascicule, p. 37"
+    },
+    {
+     "titre": "Le soleil et la lune",
+     "texte": "« Même s'ils mettent le soleil en ma main droite, et la lune en ma main gauche », le Prophète ﷺ n'abandonnera pas sa mission. Abû Tâlib : « je jure par Dieu de ne jamais te livrer ».",
+     "ref": "Fascicule, p. 37"
+    },
+    {
+     "titre": "L'échange proposé",
+     "texte": "'Umâra b. al-Walîd contre le Prophète ﷺ. Abû Tâlib refuse ce « vil marché ».",
+     "ref": "Fascicule, p. 38"
+    },
+    {
+     "titre": "'Utba b. Rabî'a",
+     "texte": "Il propose argent et prestige. Le Prophète ﷺ l'écoute jusqu'au bout, puis récite le début de la sourate des Versets détaillés (41 : 1-5).\n'Utba revient changé et conseille de le laisser faire, mais reste idolâtre.",
+     "ref": "Fascicule, p. 38 à 39"
+    },
+    {
+     "titre": "Une vie simple",
+     "texte": "Habits simples, repas des pauvres, peu de meubles. À Médine, ses épouses doivent choisir entre une vie humble avec lui et la vie d'ici-bas (33 : 28-29).",
+     "ref": "Fascicule, p. 39"
+    }
+   ]
+  },
+  {
+   "id": "sira-36",
+   "titre": "Les persécutions contre les croyants",
+   "sections": [
+    {
+     "titre": "Selon le statut",
+     "texte": "Les esclaves et les confédérés sont torturés. Les Qurayshites sont réprimandés, insultés, excommuniés ou séquestrés. Les riches commerçants sont boycottés.",
+     "ref": "Fascicule, p. 39 à 40"
+    },
+    {
+     "titre": "La famille de 'Ammâr b. Yâsir",
+     "texte": "Des confédérés des Banî Makhzûm. Abû Jahl les expose au soleil et poignarde la mère, Sumayya, première martyre de l'islam. Le père meurt de ses blessures.\n« Soyez fermes, votre lieu de repos au Paradis vous attend. »",
+     "ref": "Fascicule, p. 40 ; 41"
+    },
+    {
+     "titre": "La contrainte",
+     "texte": "'Ammâr cède sous la torture. Un verset innocente celui qui renie sous la contrainte en gardant la foi intérieurement (16 : 106).",
+     "ref": "Fascicule, p. 40"
+    },
+    {
+     "titre": "Bilâl",
+     "texte": "Traîné par une corde, puis exposé au soleil sous une lourde pierre, il répète : « Unique ! Unique ! » Abû Bakr achète sa liberté.",
+     "ref": "Fascicule, p. 40 à 41"
+    },
+    {
+     "titre": "La générosité d'Abû Bakr",
+     "texte": "Il achète et affranchit environ sept esclaves, dont Zinnîra et Lubayna. « J'ai laissé derrière moi Dieu et Son Messager ﷺ. »",
+     "ref": "Fascicule, p. 41"
+    },
+    {
+     "titre": "Pourquoi ces épreuves ?",
+     "texte": "Elles font partie de la loi divine (29 : 2-3 ; 2 : 214). Dieu demande alors de patienter et de résister pacifiquement. Les épreuves raffermissent la foi.",
+     "ref": "Fascicule, p. 41"
+    }
+   ],
+   "date": "vu le 30 novembre et le 7 décembre"
+  },
+  {
+   "id": "sira-37",
+   "titre": "La calomnie contre le Prophète ﷺ",
+   "sections": [
+    {
+     "titre": "Devin, fou, poète ou magicien ?",
+     "texte": "Avant le pèlerinage, les notables cherchent quoi dire. Al-Walîd b. al-Mughîra fait retenir « magicien » : une magie qui brise les familles.",
+     "ref": "Fascicule, p. 42"
+    },
+    {
+     "titre": "Tufayl b. 'Amr",
+     "texte": "Un chef des Daws. Mis en garde, il se bouche les oreilles avec du coton. Il entend quand même, suit le Prophète ﷺ et se convertit. Il prêche dans sa tribu : Abû Hurayra répond à son appel.",
+     "ref": "Fascicule, p. 42 à 43"
+    },
+    {
+     "titre": "Possédé, instruit par un mortel",
+     "texte": "Le Coran répond à ces accusations (68 : 51 et 16 : 103).",
+     "ref": "Fascicule, p. 43"
+    },
+    {
+     "titre": "La trêve proposée",
+     "texte": "Adorer Dieu une année, et les idoles l'année suivante. Dieu révèle la sourate al-Kâfirûn (109).",
+     "ref": "Fascicule, p. 43 à 44"
+    }
+   ],
+   "date": "vu le 30 novembre"
+  },
+  {
+   "id": "sira-38",
+   "titre": "Les attaques et la maison d'al-Arqam",
+   "sections": [
+    {
+     "titre": "Abû Lahab et sa femme",
+     "texte": "Voisin du Prophète ﷺ, il lui lance des pierres. Umm Jamîl éparpille des épines sur son chemin.",
+     "ref": "Fascicule, p. 44"
+    },
+    {
+     "titre": "Abû Jahl",
+     "texte": "Il fait jeter le placenta d'une chamelle sur le dos du Prophète ﷺ en prosternation. Fâtima le retire. Les agresseurs nommés dans son invocation seront vus morts à Badr.\nUne autre fois, il recule : il voit un fossé de feu et des ailes (rapporté par Muslim).",
+     "ref": "Fascicule, p. 44 à 45"
+    },
+    {
+     "titre": "'Uqba b. Abî Mu'ayt",
+     "texte": "Il crache au visage du Prophète ﷺ et tente de l'étrangler avec un manteau.",
+     "ref": "Fascicule, p. 45 à 46"
+    },
+    {
+     "titre": "La maison d'al-Arqam",
+     "texte": "Un lieu discret sur la colline d'al-Safâ, pour enseigner l'islam. Al-Arqam a embrassé l'islam à 17 ans.",
+     "ref": "Fascicule, p. 46"
+    },
+    {
+     "titre": "Pourquoi cette maison ?",
+     "texte": "1. Son clan, les Banî Makhzûm, est le plus hostile : personne n'y penserait.\n2. On ne soupçonne pas la maison d'un jeune de 17 ans.\n3. Elle est en plein centre-ville.",
+     "ref": "Fascicule, p. 46"
+    }
+   ],
+   "date": "vu le 7 décembre"
+  },
+  {
+   "id": "sira-39",
+   "titre": "La sourate al-Kahf, une préparation à l'émigration",
+   "sections": [
+    {
+     "titre": "Le moment",
+     "texte": "La cinquième année de la révélation, quand les persécutions s'intensifient.",
+     "ref": "Fascicule, p. 47"
+    },
+    {
+     "titre": "Les gens de la caverne",
+     "texte": "Persécutés, ils se réfugient dans une caverne (18 : 16). Leçon : on peut quitter un lieu d'injustice quand on craint pour sa foi et sa vie.",
+     "ref": "Fascicule, p. 47"
+    },
+    {
+     "titre": "Moïse et al-Khidr",
+     "texte": "La barque, le jeune homme et le mur (18 : 78-82). Leçon : les choses ne sont pas toujours comme elles paraissent, et la situation peut changer.",
+     "ref": "Fascicule, p. 47 à 48"
+    },
+    {
+     "titre": "Dhû al-Qarnayn",
+     "texte": "Il construit un rempart contre Ya'jûj et Ma'jûj. Leçon : le Prophète ﷺ est suscité pour soustraire les faibles à l'oppression.",
+     "ref": "Fascicule, p. 48"
+    },
+    {
+     "titre": "La sourate al-Zumar",
+     "texte": "« La Terre de Dieu est assez vaste » (39 : 10) : la solution de l'émigration est claire.",
+     "ref": "Fascicule, p. 48"
+    }
+   ],
+   "date": "vu le 7 décembre"
+  },
+  {
+   "id": "sira-40",
+   "titre": "La première émigration vers l'Abyssinie",
+   "sections": [
+    {
+     "titre": "Pourquoi l'Abyssinie ?",
+     "texte": "Il y règne un souverain juste.",
+     "ref": "Fascicule, p. 48"
+    },
+    {
+     "titre": "Le départ",
+     "texte": "Rajab, cinquième année de la révélation. Douze hommes et quatre femmes, dont 'Uthmân et Ruqayya. Départ en cachette par le port de Shu'ayba.",
+     "ref": "Fascicule, p. 48 à 49"
+    },
+    {
+     "titre": "La sourate al-Najm",
+     "texte": "Au Ramadan, des idolâtres se prosternent en entendant la récitation. En Abyssinie, on croit que les Mecquois sont convertis : des émigrés rentrent.",
+     "ref": "Fascicule, p. 49"
+    },
+    {
+     "titre": "Une autre version",
+     "texte": "Des propos ajoutés par Satan. Selon al-Qâdî 'Iyâd et al-Bayhaqî, sa chaîne n'est pas authentique. Le fascicule préfère la première version.",
+     "ref": "Fascicule, p. 49 à 50"
+    }
+   ],
+   "date": "vu le 7 et le 14 décembre"
+  },
+  {
+   "id": "sira-41",
+   "titre": "La seconde émigration et le Négus",
+   "sections": [
+    {
+     "titre": "Le départ",
+     "texte": "Quatre-vingt-trois hommes et dix-neuf femmes (dix-huit selon une autre version), malgré les Qurayshites. Parmi eux : 'Uthmân, 'Abd al-Rahmân b. 'Awf, Zubayr, Umm Habîba.",
+     "ref": "Fascicule, p. 50"
+    },
+    {
+     "titre": "Les deux buts",
+     "texte": "Protéger les persécutés, et sans doute établir une base sûre pour l'islam.",
+     "ref": "Fascicule, p. 50"
+    },
+    {
+     "titre": "Les émissaires",
+     "texte": "'Amr b. al-'Âs et 'Abdullah b. Rabî'a offrent des présents à la cour. Le Négus, juste, veut entendre les musulmans.",
+     "ref": "Fascicule, p. 50"
+    },
+    {
+     "titre": "Le discours de Ja'far",
+     "texte": "Avant : les idoles, la luxure, l'injustice envers le faible. Puis l'appel du Prophète ﷺ : l'unicité de Dieu, la vérité, les engagements, la famille, les voisins, la prière, l'aumône, le jeûne.",
+     "ref": "Fascicule, p. 50 à 51"
+    },
+    {
+     "titre": "La sourate Maryam",
+     "texte": "Le Négus est touché : « des rayons de lumière provenant de la même source ». Il refuse de rendre les réfugiés.",
+     "ref": "Fascicule, p. 51"
+    },
+    {
+     "titre": "La question sur Jésus",
+     "texte": "Ja'far : « le serviteur de Dieu, Son Messager, Son esprit et Son Verbe insufflés dans la Vierge Marie » (4 : 171). Le Négus approuve et rend les cadeaux.",
+     "ref": "Fascicule, p. 51 à 52"
+    }
+   ],
+   "date": "vu le 14 décembre"
+  },
+  {
+   "id": "sira-42",
+   "titre": "Suite : les conversions de Hamza et de 'Umar",
+   "sections": [
+    {
+     "titre": "Le moment",
+     "texte": "Vers l'an six de la révélation, à quelques jours d'intervalle.",
+     "ref": "Fascicule, p. 52"
+    },
+    {
+     "titre": "Hamza",
+     "texte": "Abû Jahl insulte le Prophète ﷺ et le blesse à la tête. Une esclave le raconte à Hamza, qui frappe Abû Jahl avec son arc. Il embrasse véritablement l'islam quelque temps après.",
+     "ref": "Fascicule, p. 52 à 53"
+    },
+    {
+     "titre": "'Umar, première phase",
+     "texte": "L'invocation du Prophète ﷺ : renforcer l'islam par 'Umar ou par Abû Jahl.",
+     "ref": "Fascicule, p. 53"
+    },
+    {
+     "titre": "'Umar, deuxième phase",
+     "texte": "Il écoute le Prophète ﷺ réciter devant la Ka'ba (69 : 40-43) : « l'islam trouva son chemin vers mon cœur ».",
+     "ref": "Fascicule, p. 53"
+    },
+    {
+     "titre": "'Umar, troisième phase",
+     "texte": "Il part tuer le Prophète ﷺ, apprend que sa sœur est musulmane, la frappe et regrette. Purifié, il lit la sourate Tâ-hâ (20 : 14), puis se convertit dans la maison d'al-Arqam.",
+     "ref": "Fascicule, p. 53 à 54"
+    },
+    {
+     "titre": "Après sa conversion",
+     "texte": "Les musulmans défilent à la Mecque en affichant leur religion. 'Umar est surnommé al-Fârûq : celui qui distingue le vrai du faux.",
+     "ref": "Fascicule, p. 54"
+    }
+   ]
+  },
+  {
+   "id": "sira-43",
+   "titre": "Suite : le blocus économique et social",
+   "sections": [
+    {
+     "titre": "La décision",
+     "texte": "Septième année de la révélation. Les Banî Hâshim et les Banî al-Muttalib se retirent dans un vallon à l'est de la Mecque.",
+     "ref": "Fascicule, p. 54 à 55"
+    },
+    {
+     "titre": "Les interdictions",
+     "texte": "Pas de commerce, pas de mariage, pas de parole avec eux, tant que le Prophète ﷺ n'est pas livré. Le texte est accroché dans la Ka'ba.",
+     "ref": "Fascicule, p. 55"
+    },
+    {
+     "titre": "La faim",
+     "texte": "Ils mangent des feuilles d'arbres. Abû Lahab paie les marchands pour qu'ils ne vendent pas. Le Prophète ﷺ continue d'appeler à l'islam.",
+     "ref": "Fascicule, p. 55"
+    },
+    {
+     "titre": "La fin",
+     "texte": "Après trois ans, cinq idolâtres réclament la fin du boycott : Hishâm b. 'Amr, Zubayr b. Abî Umayya, al-Mut'im b. 'Adî, Abû al-Bukhtarî, Zam'a b. al-Aswad.\nAbû Tâlib annonce que les termites ont mangé le texte, sauf le nom de Dieu. C'est vérifié, et le blocus prend fin.",
+     "ref": "Fascicule, p. 56"
+    }
+   ]
+  },
+  {
+   "id": "sira-44",
+   "titre": "Suite : l'année de la tristesse",
+   "sections": [
+    {
+     "titre": "Quand ?",
+     "texte": "La dixième année de la révélation : 'âm al-huzn.",
+     "ref": "Fascicule, p. 56"
+    },
+    {
+     "titre": "La mort d'Abû Tâlib",
+     "texte": "À quatre-vingts ans. Abû Jahl l'empêche de prononcer la profession de foi. Il meurt non musulman. Pour les chiites duodécimains, il meurt croyant.",
+     "ref": "Fascicule, p. 56"
+    },
+    {
+     "titre": "L'intercession",
+     "texte": "Un verset interdit d'implorer le pardon pour les polythéistes. Selon al-Bukhârî, le Prophète ﷺ intercède : son oncle est dans un feu très peu profond.",
+     "ref": "Fascicule, p. 57"
+    },
+    {
+     "titre": "La mort de Khadîja",
+     "texte": "À 65 ans. Gabriel lui avait transmis le salut de son Seigneur et l'annonce d'une maison au Paradis.\n« Elle me croyait quand tout le monde me démentait. »",
+     "ref": "Fascicule, p. 57"
+    },
+    {
+     "titre": "La conséquence",
+     "texte": "Abû Lahab devient chef des Banî Hâshim et excommunie le Prophète ﷺ. Les agressions deviennent quotidiennes.",
+     "ref": "Fascicule, p. 57"
+    }
+   ]
+  },
+  {
+   "id": "sira-45",
+   "titre": "Suite : le voyage à Tâ'if",
+   "sections": [
+    {
+     "titre": "Pourquoi Tâ'if ?",
+     "texte": "Porter le message hors de la Mecque et obtenir la protection de Thaqîf. À pied, avec Zayd, à environ 90 km. En l'an 619.",
+     "ref": "Fascicule, p. 57 à 58"
+    },
+    {
+     "titre": "Le refus",
+     "texte": "Trois notables se moquent. Ils préviennent la Mecque et font jeter des pierres. Le Prophète ﷺ saigne.",
+     "ref": "Fascicule, p. 58"
+    },
+    {
+     "titre": "L'invocation et 'Adâs",
+     "texte": "Dans le verger de 'Utba et Shayba, il se plaint à Dieu de son impuissance. 'Adâs, esclave chrétien de Ninive, lui apporte du raisin et reconnaît un Prophète quand il parle de Jonas.",
+     "ref": "Fascicule, p. 58 à 59"
+    },
+    {
+     "titre": "L'ange des montagnes",
+     "texte": "Il propose d'écraser les Mecquois entre Abû Qubays et Qu'ayqu'ân. Le Prophète ﷺ refuse : il espère que leurs descendants adoreront Dieu seul.",
+     "ref": "Fascicule, p. 59"
+    },
+    {
+     "titre": "Les djinns à Nakhla",
+     "texte": "Un groupe de djinns écoute le Coran et y croit (46 : 29-31 et 72 : 1-2).",
+     "ref": "Fascicule, p. 60"
+    },
+    {
+     "titre": "Le retour",
+     "texte": "Al-Mut'im b. 'Adî accorde sa protection. Le Prophète ﷺ ne l'oubliera jamais.",
+     "ref": "Fascicule, p. 60"
+    }
+   ]
+  },
+  {
+   "id": "sira-46",
+   "titre": "Suite : la première rencontre avec les Médinois",
+   "sections": [
+    {
+     "titre": "L'appel aux tribus",
+     "texte": "La 11e année de la révélation, il aborde une quinzaine de tribus à Minâ. Toutes refusent. Les Banî 'Âmir voulaient le pouvoir après lui : « Le pouvoir est à Dieu. »",
+     "ref": "Fascicule, p. 61"
+    },
+    {
+     "titre": "Les six jeunes de Yathrib",
+     "texte": "Des Khazraj, menés par As'ad b. Zurâra. Ils écoutent le Coran et embrassent l'islam.",
+     "ref": "Fascicule, p. 62"
+    },
+    {
+     "titre": "Pourquoi acceptent-ils ?",
+     "texte": "Les juifs de Médine annonçaient un Prophète.\nLes Aws et les Khazraj sortaient de cinq ans de guerre, qui avait emporté les grands notables.\nLe Prophète ﷺ leur est apparenté par le mariage de Hâshim.",
+     "ref": "Fascicule, p. 62 à 63"
+    },
+    {
+     "titre": "La sagesse",
+     "texte": "Les premiers à répondre sont des étrangers : personne ne peut croire à une mission aux visées tribales.",
+     "ref": "Fascicule, p. 62 à 63"
+    }
+   ]
+  },
+  {
+   "id": "sira-47",
+   "titre": "Suite : les deux serments d'al-'Aqaba",
+   "sections": [
+    {
+     "titre": "Le premier serment",
+     "texte": "Douze Médinois : huit Khazraj et quatre Aws. Ne rien associer à Dieu, ne pas voler, ne pas forniquer, ne pas tuer ses enfants, ne pas calomnier, ne pas désobéir dans le convenable.\nOn l'appelle « serment des femmes ». Il ne parle ni d'armes ni d'émigration.",
+     "ref": "Fascicule, p. 63"
+    },
+    {
+     "titre": "Mus'ab b. 'Umayr",
+     "texte": "Le premier ambassadeur de l'islam, logé chez As'ad b. Zurâra. Usayd b. Hudayr puis Sa'd b. Mu'âdh, chefs des Aws, se convertissent en l'écoutant.",
+     "ref": "Fascicule, p. 64"
+    },
+    {
+     "titre": "Le deuxième serment",
+     "texte": "L'an 13 de la révélation, de nuit : soixante-treize hommes et deux femmes, Nusayba et Asmâ'. Al-'Abbâs prend la parole le premier.\nEngagement : obéir, dépenser, commander le convenable, défendre la vérité, et protéger le Prophète ﷺ. Récompense : le Paradis.",
+     "ref": "Fascicule, p. 65 à 66"
+    },
+    {
+     "titre": "La promesse du Prophète ﷺ",
+     "texte": "« Je suis des vôtres et vous êtes des miens. »",
+     "ref": "Fascicule, p. 66"
+    },
+    {
+     "titre": "Les Ansâr",
+     "texte": "Leur nom depuis ce jour. Douze représentants sont choisis. Les musulmans reçoivent l'ordre de partir pour Yathrib.",
+     "ref": "Fascicule, p. 67"
+    },
+    {
+     "titre": "À vérifier : l'année du premier serment",
+     "texte": "Le fascicule écrit « en l'an douze de l'hégire », alors que l'année suivante est « l'an 13 de la révélation ».",
+     "ref": "Fascicule, p. 63 ; 64"
+    }
+   ]
+  },
+  {
+   "id": "sira-48",
+   "titre": "Suite : le voyage nocturne et l'ascension",
+   "sections": [
+    {
+     "titre": "Le moment",
+     "texte": "Après le retour de Tâ'if et avant l'hégire. La date exacte est très controversée. Pour la plupart des savants, il voyage avec son corps et son âme (17 : 1).",
+     "ref": "Fascicule, p. 67"
+    },
+    {
+     "titre": "De la Mecque à Jérusalem",
+     "texte": "Sur al-Burâq, avec Gabriel. À al-Aqsâ, il dirige la prière des Prophètes. Entre le lait et le vin, il choisit le lait : la fitra.",
+     "ref": "Fascicule, p. 68"
+    },
+    {
+     "titre": "Les Prophètes rencontrés",
+     "texte": "1er ciel : Adam. 2e : Jésus et Jean-Baptiste. 3e : Joseph. 4e : Idris. 5e : Aaron. 6e : Moïse. 7e : Abraham.",
+     "ref": "Fascicule, p. 68"
+    },
+    {
+     "titre": "Le lotus de la limite",
+     "texte": "Sidratu al-Muntahâ. Gabriel ne peut pas aller plus loin.",
+     "ref": "Fascicule, p. 69"
+    },
+    {
+     "titre": "La prière",
+     "texte": "Cinquante prières, réduites à cinq. Moïse conseille chaque fois de demander un allègement.",
+     "ref": "Fascicule, p. 69"
+    },
+    {
+     "titre": "A-t-il vu Dieu ?",
+     "texte": "Il y a controverse. Aucun compagnon n'a dit qu'il a vu Dieu. Ibn 'Abbâs aurait parlé d'une vision absolue et d'une vision du cœur.",
+     "ref": "Fascicule, p. 69"
+    },
+    {
+     "titre": "D'autres faits",
+     "texte": "La poitrine de nouveau ouverte et lavée avec l'eau de Zamzam. Quatre fleuves au Paradis. Mâlik, gardien de l'Enfer, et plusieurs châtiments.",
+     "ref": "Fascicule, p. 70"
+    },
+    {
+     "titre": "Le retour",
+     "texte": "Il décrit Jérusalem et une caravane mecquoise. Les négateurs s'obstinent. Abû Bakr : « Oui, j'atteste de sa véracité. »",
+     "ref": "Fascicule, p. 70 à 71"
+    }
+   ]
+  },
+  {
+   "id": "sira-49",
+   "titre": "Suite : l'émigration des compagnons",
+   "sections": [
+    {
+     "titre": "Le départ",
+     "texte": "Rapide et discret, après le deuxième serment. Leurs biens sont saisis. Le premier : Abû Salama, sans son épouse ni son fils, retenus à la Mecque.",
+     "ref": "Fascicule, p. 72"
+    },
+    {
+     "titre": "Suhayb al-Rûmî",
+     "texte": "Il laisse tous ses biens aux Qurayshites pour pouvoir partir. « Tu as certes gagné. » (verset 2 : 207)",
+     "ref": "Fascicule, p. 72"
+    },
+    {
+     "titre": "'Umar",
+     "texte": "Il annonce son départ publiquement, après sept tours autour de la Ka'ba. Vingt musulmans pauvres partent sous sa protection.",
+     "ref": "Fascicule, p. 73"
+    },
+    {
+     "titre": "'Ayyâsh",
+     "texte": "Abû Jahl le trompe en parlant du serment de sa mère. Il est enchaîné et torturé, et ne revient à Médine qu'après deux ans.",
+     "ref": "Fascicule, p. 73"
+    },
+    {
+     "titre": "Pourquoi le Prophète ﷺ part-il en secret ?",
+     "texte": "'Umar n'est pas plus courageux. Le Prophète ﷺ est un exemple pour tous : il enseigne la prudence.",
+     "ref": "Fascicule, p. 73 à 74"
+    }
+   ]
+  },
+  {
+   "id": "sira-50",
+   "titre": "Suite : l'hégire du Prophète ﷺ",
+   "sections": [
+    {
+     "titre": "Le complot",
+     "texte": "À Dâr al-Nadwa, l'expulsion et la prison sont rejetées. Abû Jahl propose qu'un jeune de chaque tribu frappe en même temps, pour répartir la responsabilité du sang.",
+     "ref": "Fascicule, p. 74 à 75"
+    },
+    {
+     "titre": "La nuit du départ",
+     "texte": "Gabriel l'informe. 'Alî dort dans son lit et rendra les dépôts. Le Prophète ﷺ jette du sable en récitant (36 : 9) et passe sans être vu.",
+     "ref": "Fascicule, p. 75"
+    },
+    {
+     "titre": "La grotte d'al-Thawr",
+     "texte": "Vers le sud, pour tromper les poursuivants. Trois jours, à environ dix kilomètres de la Mecque.",
+     "ref": "Fascicule, p. 75 à 76"
+    },
+    {
+     "titre": "Qui fait quoi ?",
+     "texte": "'Abdullâh b. Abî Bakr : les nouvelles. 'Âmir b. Fuhayra : effacer les traces avec le troupeau. Asmâ' : les vivres. 'Alî : rendre les dépôts.\nRécompense promise pour la capture : cent chameaux.",
+     "ref": "Fascicule, p. 76"
+    },
+    {
+     "titre": "Abû Bakr dans la grotte",
+     "texte": "Il entre le premier et bouche les cavités. Piqué par un scorpion, il ne crie pas. « Ne t'afflige pas ! Dieu est avec nous. » (9 : 40)",
+     "ref": "Fascicule, p. 76 à 77"
+    }
+   ]
+  },
+  {
+   "id": "sira-51",
+   "titre": "Suite : la route, Qubâ' et l'entrée à Médine",
+   "sections": [
+    {
+     "titre": "Le trajet",
+     "texte": "Par la côte, avec Abû Bakr, 'Âmir b. Fuhayra et le guide 'Abdullâh b. Urayqat, qui n'est pas musulman.",
+     "ref": "Fascicule, p. 77"
+    },
+    {
+     "titre": "Surâqa b. Mâlik",
+     "texte": "Les jambes de son cheval s'enfoncent dans le sol. Il renonce et égare les poursuivants.",
+     "ref": "Fascicule, p. 77 à 78"
+    },
+    {
+     "titre": "Abû Burayda et Umm Ma'bad",
+     "texte": "Abû Burayda, chef du clan d'Aslam, embrasse l'islam avec plusieurs de ses hommes. Chez Umm Ma'bad, une brebis presque sans lait en donne en abondance.",
+     "ref": "Fascicule, p. 78"
+    },
+    {
+     "titre": "Qubâ'",
+     "texte": "Arrivée le jeudi 8 Rabî' al-Awwal de la 14e année de la mission, quatre jours sur place. Début de la première mosquée de l'islam. 'Alî les rejoint.",
+     "ref": "Fascicule, p. 78 à 79"
+    },
+    {
+     "titre": "L'entrée à Médine",
+     "texte": "Un lundi, deux semaines après le départ de la Mecque. Prière du vendredi en route, chez les Banî Sâlim, avec une centaine de musulmans.",
+     "ref": "Fascicule, p. 79"
+    },
+    {
+     "titre": "La chamelle",
+     "texte": "« Elle est sous les ordres de Dieu. » Elle s'arrête sur la terre de deux orphelins des Banî Najjâr. Il l'achète pour y construire la mosquée, et loge chez Abû Ayyûb.",
+     "ref": "Fascicule, p. 79"
+    }
+   ]
+  },
+  {
+   "id": "sira-ia-01",
+   "origine": "ia",
+   "titre": "Introduction à la Sira",
+   "date": "cours du 7 septembre 2026",
+   "sections": [
+    {
+     "titre": "Le cursus",
+     "texte": "Trois années : les deux premières sur la vie du Prophète ﷺ, la troisième sur l'ouvrage « Lumière des yeux ou le guide précieux sur le Prophète ».\nPremière année : la période mecquoise. Deuxième année : la période médinoise.",
+     "ref": "Résumé IA du 7 septembre 2026, point 1"
+    },
+    {
+     "titre": "La méthode de travail",
+     "texte": "Se concentrer d'abord sur le fascicule principal, prendre des notes, réviser au fur et à mesure et rattraper les séances manquées.",
+     "ref": "Résumé IA du 7 septembre 2026, point 2"
+    },
+    {
+     "titre": "Le mot Sira",
+     "texte": "Sens linguistique : la voie, le chemin, la manière de cheminer.\nSens des savants : la vie et l'œuvre du Prophète Muhammad ﷺ.",
+     "ref": "Résumé IA du 7 septembre 2026, points 3 et 4"
+    },
+    {
+     "titre": "Les premières formes d'écriture",
+     "texte": "Les informations étaient réparties entre les ouvrages de maghāzī (batailles et expéditions), les livres de hadith et de tafsir, des feuillets et la transmission orale.\nLe terme Sira se développe à l'époque des tābiʿūn.",
+     "ref": "Résumé IA du 7 septembre 2026, point 5"
+    },
+    {
+     "titre": "Les générations",
+     "texte": "Les Compagnons ont rencontré le Prophète ﷺ et ont cru en son message. Les tābiʿūn ont rencontré les Compagnons et les ont interrogés.",
+     "ref": "Résumé IA du 7 septembre 2026, point 6"
+    },
+    {
+     "titre": "Les trois axes",
+     "texte": "La vie du Prophète ﷺ (la partie principale), la vie des Compagnons, l'expansion de l'islam.\nLa vie du Prophète ﷺ ne se réduit pas aux batailles.",
+     "ref": "Résumé IA du 7 septembre 2026, point 8"
+    },
+    {
+     "titre": "Pourquoi l'étudier ?",
+     "texte": "Un acte d'adoration, le meilleur modèle à suivre, le contexte de la révélation, la défense rationnelle de l'islam, la réforme personnelle et collective, la construction d'une identité.\nExemple : le Coran ordonne la prière, la Sunna et la Sira montrent comment le Prophète ﷺ priait.",
+     "ref": "Résumé IA du 7 septembre 2026, point 9"
+    },
+    {
+     "titre": "Oser poser des questions",
+     "texte": "Deux obstacles au savoir : l'orgueil et une pudeur excessive. Les femmes des Ansar posaient leurs questions au Prophète ﷺ.",
+     "ref": "Résumé IA du 7 septembre 2026, point 10"
+    }
+   ]
+  },
+  {
+   "id": "sira-ia-02",
+   "origine": "ia",
+   "titre": "Les sources de la Sira",
+   "date": "cours du 14 septembre 2026",
+   "sections": [
+    {
+     "titre": "Les sources, de la plus fiable à la moins fiable",
+     "texte": "1. Le Coran.\n2. Les recueils de hadiths, d'abord al-Bukhārī et Muslim.\n3. Les ouvrages de Sira, comme celui d'Ibn Hishām.\n4. Les dictionnaires biographiques.\n5. Les ouvrages spécialisés : miracles, qualités, caractéristiques du Prophète ﷺ.\n6. Les ouvrages historiques.",
+     "ref": "Résumé IA du 14 septembre 2026, point 1"
+    },
+    {
+     "titre": "Les ouvrages historiques",
+     "texte": "Ils rassemblent les récits plus qu'ils n'en vérifient l'authenticité. Ils peuvent contenir des récits faibles ou faux, mais aussi des éléments de contexte utiles.",
+     "ref": "Résumé IA du 14 septembre 2026, point 1"
+    },
+    {
+     "titre": "Les maghāzī",
+     "texte": "Les récits des expéditions du Prophète ﷺ. Elles ne sont qu'une partie de la Sira.",
+     "ref": "Résumé IA du 14 septembre 2026, point 2"
+    },
+    {
+     "titre": "Les chaînes de transmission",
+     "texte": "Un transmetteur doit être juste, fiable, capable de mémoriser et exempt de mensonge connu.",
+     "ref": "Résumé IA du 14 septembre 2026, point 3"
+    },
+    {
+     "titre": "Le hadith mursal",
+     "texte": "Un tābiʿī rapporte une parole du Prophète ﷺ sans citer le compagnon intermédiaire.",
+     "ref": "Résumé IA du 14 septembre 2026, point 4"
+    },
+    {
+     "titre": "ʿUrwa ibn al-Zubayr",
+     "texte": "Une référence pour les maghāzī. C'est un tābiʿī, pas un compagnon.\nIl a appris de son père al-Zubayr, de sa mère Asmāʾ et de sa tante ʿĀʾisha.",
+     "ref": "Résumé IA du 14 septembre 2026, point 6"
+    },
+    {
+     "titre": "D'Ibn Isḥāq à Ibn Hishām",
+     "texte": "Ibn Isḥāq compose al-Maghāzī en trois parties : le commencement, l'avènement, les expéditions.\nEnviron cinquante ans plus tard, Ibn Hishām retravaille l'œuvre et retire des passages jugés moins fiables.",
+     "ref": "Résumé IA du 14 septembre 2026, point 7"
+    },
+    {
+     "titre": "Choisir un livre",
+     "texte": "Demander conseil à une personne compétente, vérifier la qualité du traducteur, ne pas se disperser, écarter les ouvrages trop romancés.",
+     "ref": "Résumé IA du 14 septembre 2026, point 8"
+    },
+    {
+     "titre": "Travail demandé",
+     "texte": "Lire la préface de l'ouvrage d'Abū al-Ḥasan al-Nadwī et déposer une fiche de lecture d'une à deux pages, dans un délai de deux semaines.",
+     "ref": "Résumé IA du 14 septembre 2026, devoirs"
+    }
+   ]
+  },
+  {
+   "id": "sira-ia-03",
+   "origine": "ia",
+   "titre": "Le contexte de l'Arabie avant l'islam",
+   "date": "cours du 21 septembre 2026",
+   "sections": [
+    {
+     "titre": "Pourquoi étudier ce contexte ?",
+     "texte": "Pour mieux comprendre la vie du Prophète ﷺ, sa mission et le comportement de ses compagnons.",
+     "ref": "Résumé IA du 21 septembre 2026, point 1"
+    },
+    {
+     "titre": "Nomades et sédentaires",
+     "texte": "Les nomades : élevage, commerce caravanier, tribu, honneur, poésie.\nLes sédentaires, à La Mecque ou à Médine : commerce, artisanat, gestion des sanctuaires, marchés.\nLes deux modes de vie dépendent l'un de l'autre.",
+     "ref": "Résumé IA du 21 septembre 2026, point 2"
+    },
+    {
+     "titre": "Les puissances voisines",
+     "texte": "Les Byzantins, chrétiens, au nord-ouest, avec Héraclius.\nLes Sassanides (Perses), au nord-est, avec Khosroès. Religion : mazdéisme ou zoroastrisme.\nL'Éthiopie, chrétienne, dirigée par le Négus.\nLe Yémen, avec une présence chrétienne à Najrān.",
+     "ref": "Résumé IA du 21 septembre 2026, point 4"
+    },
+    {
+     "titre": "Du monothéisme à l'idolâtrie",
+     "texte": "La Mecque était monothéiste, liée à Ibrahim et Ismaïl. Un homme des Khuzāʿa y a introduit des idoles venues de Syrie.\nIdoles citées : Hubal, al-Lāt, al-ʿUzzā, Manāt.",
+     "ref": "Résumé IA du 21 septembre 2026, point 5"
+    },
+    {
+     "titre": "Trois catégories d'Arabes",
+     "texte": "Les Arabes disparus (ʿĀd et Thamūd), les Arabes de souche (Yémen), les Arabes arabisés (Adnānites, descendants d'Ismaïl).",
+     "ref": "Résumé IA du 21 septembre 2026, point 6"
+    },
+    {
+     "titre": "La tribu et la justice",
+     "texte": "Le clan protège ses membres, applique les sanctions et paie la compensation (diya). Sans protection tribale, une personne est très vulnérable.\nQualités valorisées : fidélité, générosité, fierté, éloquence.",
+     "ref": "Résumé IA du 21 septembre 2026, point 7"
+    },
+    {
+     "titre": "Les fonctions à La Mecque",
+     "texte": "Dār al-Nadwa (délibérations), la garde de l'étendard, al-Hijāba (intendance de la Kaaba), as-Siqāya (eau des pèlerins), ar-Rifāda (nourriture des pèlerins).",
+     "ref": "Résumé IA du 21 septembre 2026, point 8"
+    },
+    {
+     "titre": "Travail demandé",
+     "texte": "Rendre l'analyse de la lecture complémentaire avant le lundi suivant.",
+     "ref": "Résumé IA du 21 septembre 2026, devoirs"
+    }
+   ]
+  },
+  {
+   "id": "sira-ia-04",
+   "origine": "ia",
+   "titre": "La Mecque, la Kaaba et la généalogie du Prophète ﷺ",
+   "date": "cours du 28 septembre 2026",
+   "sections": [
+    {
+     "titre": "Tribu et clan",
+     "texte": "La tribu est plus large, le clan en est une subdivision. Les deux mots s'emploient parfois l'un pour l'autre.",
+     "ref": "Résumé IA du 28 septembre 2026, point 1"
+    },
+    {
+     "titre": "La construction de la Kaaba",
+     "texte": "Selon les récits : construite par les anges, rénovée par Adam, endommagée par le déluge de Nuh, puis rebâtie par Ibrahim et Ismaël.\nCes périodes anciennes ne sont pas connues avec certitude dans tous leurs détails.",
+     "ref": "Résumé IA du 28 septembre 2026, points 2 et 3"
+    },
+    {
+     "titre": "Al-Bayt al-Maʿmūr",
+     "texte": "L'équivalent céleste de la Kaaba, au septième ciel.",
+     "ref": "Résumé IA du 28 septembre 2026, point 2"
+    },
+    {
+     "titre": "La forme et le Maqām Ibrāhīm",
+     "texte": "Une forme rectangulaire, des murs d'environ quatre mètres et demi. Le demi-cercle voisin faisait partie de l'édifice.\nLe Maqām : la pierre utilisée par Ibrahim pour atteindre les parties élevées, avec les empreintes de ses pieds.",
+     "ref": "Résumé IA du 28 septembre 2026, point 4"
+    },
+    {
+     "titre": "Jurhum et Khuzaʿa",
+     "texte": "Jurhum, venue du Yémen, s'installe avec l'accord d'Ismaël et de sa mère. Khuzaʿa prend ensuite le contrôle de La Mecque.\nLa raison précise de l'expulsion de Jurhum n'est pas établie avec certitude.",
+     "ref": "Résumé IA du 28 septembre 2026, point 5"
+    },
+    {
+     "titre": "La généalogie à retenir",
+     "texte": "Muhammad ﷺ, ʿAbd Allāh, ʿAbd al-Muṭṭalib, Hāshim, ʿAbd Manāf, Qusayy, Kilāb, Murrah, Kaʿb, Luʾayy, Ghālib, Fihr, Mālik, al-Naḍr, Kināna, Khuzaima, Mudrika, Ilyās, Muḍar, Nizār, Maʿadd, ʿAdnān.\nElle est certaine jusqu'à ʿAdnān. Entre ʿAdnān et Ismaël, il y a des divergences, et cette partie n'est pas à mémoriser.",
+     "ref": "Résumé IA du 28 septembre 2026, points 6 et 7"
+    },
+    {
+     "titre": "Qusayy",
+     "texte": "Il remplace les tentes par des maisons en pierre, construit Dār al-Nadwa, répartit les responsabilités entre les clans et organise une contribution pour les pèlerins.",
+     "ref": "Résumé IA du 28 septembre 2026, point 8"
+    },
+    {
+     "titre": "Le monothéisme avant la mission",
+     "texte": "Les ḥunafāʾ, très minoritaires, suivaient la voie d'Ibrahim et rejetaient les idoles.\nOn ne peut pas affirmer avec certitude que toute l'ascendance du Prophète ﷺ était monothéiste.",
+     "ref": "Résumé IA du 28 septembre 2026, point 9"
+    },
+    {
+     "titre": "Travail demandé",
+     "texte": "Lire le support de cours jusqu'à la page 16 et noter ses questions.",
+     "ref": "Résumé IA du 28 septembre 2026, devoirs"
+    }
+   ]
+  },
+  {
+   "id": "sira-ia-05",
+   "origine": "ia",
+   "titre": "La Mecque et les ancêtres du Prophète ﷺ",
+   "date": "cours du 5 octobre 2026",
+   "sections": [
+    {
+     "titre": "Une ville religieuse et commerciale",
+     "texte": "La Mecque passe d'un petit regroupement de tentes à une ville en pierre.\nLe résumé nomme « Conseil » la figure fondatrice : le fascicule la nomme Qusayy (p. 17).",
+     "ref": "Résumé IA du 5 octobre 2026, point 1"
+    },
+    {
+     "titre": "Hachim et l'Ilāf",
+     "texte": "Hachim, fils d'Abdou Manaf, développe le commerce. L'accord appelé Ilāf, avec l'empereur Héraclius, protège les caravanes.\nVoyage d'hiver vers le Yémen, voyage d'été vers le Shām : la sourate Quraysh est citée à ce propos.",
+     "ref": "Résumé IA du 5 octobre 2026, point 2"
+    },
+    {
+     "titre": "Les fonctions",
+     "texte": "Le sanctuaire et ses clés, la Nadwa, l'étendard, la collecte, l'accueil des pèlerins. Hachim est chargé de les nourrir (rifāda).",
+     "ref": "Résumé IA du 5 octobre 2026, point 3"
+    },
+    {
+     "titre": "Hilf al-Fuḍūl",
+     "texte": "Un pacte pour défendre les victimes d'injustice à La Mecque, habitants ou étrangers.\nLe Prophète ﷺ y participe avant sa mission. Il dira plus tard qu'il répondrait encore à une telle invitation.",
+     "ref": "Résumé IA du 5 octobre 2026, point 4"
+    },
+    {
+     "titre": "Hachim et Chaïba",
+     "texte": "Hachim épouse une femme des Banū al-Najjār à Médine et meurt à Gaza. Son fils Chaïba porte ce nom à cause d'une mèche blanche.\nRamené à La Mecque par son oncle, il est pris pour son esclave : il devient Abdul-Muttalib, le grand-père du Prophète ﷺ.",
+     "ref": "Résumé IA du 5 octobre 2026, point 5"
+    },
+    {
+     "titre": "Zamzam",
+     "texte": "Abdul-Muttalib redécouvre le puits après un songe. Le puits bénéficie à tous, et sa gestion revient aux Banū Hachim.",
+     "ref": "Résumé IA du 5 octobre 2026, point 6"
+    },
+    {
+     "titre": "Le vœu",
+     "texte": "Il promet de sacrifier l'un de ses fils si Allah lui en accorde dix. Le sort désigne Abdullah, finalement épargné en échange de chameaux.",
+     "ref": "Résumé IA du 5 octobre 2026, point 7"
+    },
+    {
+     "titre": "Travail demandé",
+     "texte": "Lire le support de cours jusqu'à la page 16.",
+     "ref": "Résumé IA du 5 octobre 2026, devoirs"
+    }
+   ]
+  },
+  {
+   "id": "sira-ia-06",
+   "origine": "ia",
+   "titre": "L'année de l'Éléphant et la naissance",
+   "date": "cours du 12 octobre 2026",
+   "sections": [
+    {
+     "titre": "Le vœu de ʿAbd al-Muṭṭalib",
+     "texte": "100 chameaux sont sacrifiés à la place de ʿAbdullah. La diyya passe de 10 à 100 chameaux.",
+     "ref": "Résumé IA du 12 octobre 2026, point 1"
+    },
+    {
+     "titre": "ʿAbdullah",
+     "texte": "Il épouse une femme noble des Banū Zuhra, la mère du Prophète ﷺ.\nIl meurt à Médine ou dans ses environs, avant la naissance selon l'avis majoritaire, environ deux mois après selon un avis minoritaire.\nIl laisse cinq chameaux, un troupeau de moutons et une servante, Baraka, appelée aussi Umm Ayman.",
+     "ref": "Résumé IA du 12 octobre 2026, point 2"
+    },
+    {
+     "titre": "L'expédition de l'Éléphant",
+     "texte": "Une église est construite à Sanaa pour détourner les pèlerins. Après sa profanation, une armée d'environ 6 000 hommes selon un récit marche sur La Mecque.\nL'éléphant refuse d'avancer à Wādī Muḥassir, entre Mina et Muzdalifa. Des oiseaux lancent des pierres et détruisent l'armée.",
+     "ref": "Résumé IA du 12 octobre 2026, point 3"
+    },
+    {
+     "titre": "La réponse de ʿAbd al-Muṭṭalib",
+     "texte": "Il réclame ses 200 chameaux : il en est le propriétaire, et la Kaʿba a son propre Seigneur, qui la protégera.",
+     "ref": "Résumé IA du 12 octobre 2026, point 4"
+    },
+    {
+     "titre": "Les dates",
+     "texte": "Au mois de Muḥarram, environ 55 jours avant la naissance selon le récit retenu.\nLes Arabes se repéraient par des événements marquants. Avant l'Hégire, les événements sont moins précisément documentés.",
+     "ref": "Résumé IA du 12 octobre 2026, point 5"
+    },
+    {
+     "titre": "La naissance",
+     "texte": "À La Mecque, dans le quartier des Banū Hāshim, un lundi de Rabīʿ al-Awwal, l'année de l'Éléphant.\nLe jour exact est discuté : notamment le 9 ou le 12. Année grégorienne donnée : 571.",
+     "ref": "Résumé IA du 12 octobre 2026, point 7"
+    },
+    {
+     "titre": "L'allaitement",
+     "texte": "Ḥalīma al-Saʿdiyya, chez les Banū Saʿd. Sont aussi citées Suwayba (Thuwayba dans le fascicule, p. 20), servante d'Abū Lahab, et Baraka (Umm Ayman).",
+     "ref": "Résumé IA du 12 octobre 2026, point 8"
+    }
+   ]
+  },
+  {
+   "id": "sira-ia-07",
+   "origine": "ia",
+   "titre": "La naissance et l'enfance du Prophète ﷺ",
+   "date": "cours du 19 octobre 2026",
+   "sections": [
+    {
+     "titre": "La naissance",
+     "texte": "À La Mecque, chez les Banu Hashim, un lundi de l'année de l'Éléphant. Le 9 ou le 12 de Rabīʿ al-Awwal ; 20 ou 22 avril 571 selon certaines études.",
+     "ref": "Résumé IA du 19 octobre 2026, point 1"
+    },
+    {
+     "titre": "Les signes rapportés",
+     "texte": "Une lumière illuminant les palais de Syrie, quatorze balcons effondrés au palais de Kisra, le feu des Mages éteint, des églises effondrées autour du lac de Sawa.\nCes récits ne sont ni affirmés comme absolument authentiques, ni rejetés catégoriquement.",
+     "ref": "Résumé IA du 19 octobre 2026, point 2"
+    },
+    {
+     "titre": "Le nom Muhammad ﷺ",
+     "texte": "Donné par son grand-père : celui qui est digne de louanges, constamment loué. Autres noms : Ahmad, Al-Mustafa, Al-Amīn.",
+     "ref": "Résumé IA du 19 octobre 2026, point 3"
+    },
+    {
+     "titre": "Les nourrices et le désert",
+     "texte": "On envoyait les enfants à la campagne pour leur santé et pour apprendre un arabe plus pur.",
+     "ref": "Résumé IA du 19 octobre 2026, point 4"
+    },
+    {
+     "titre": "Halima Saadia",
+     "texte": "Les autres nourrices refusent l'enfant, orphelin de père. Halima l'accepte : son lait revient, les bêtes et les terres deviennent plus productives.\nIl reste deux ans, puis plus longtemps : jusqu'à quatre, cinq ou six ans selon les récits. Hamza est son frère de lait.",
+     "ref": "Résumé IA du 19 octobre 2026, point 5"
+    },
+    {
+     "titre": "L'ouverture de la poitrine",
+     "texte": "Vers quatre ans, un ange lui ouvre la poitrine, lave son cœur avec l'eau de Zamzam et en retire un caillot. Halima le ramène à sa mère.",
+     "ref": "Résumé IA du 19 octobre 2026, point 6"
+    },
+    {
+     "titre": "Les deuils",
+     "texte": "Sa mère meurt à Al-Abwa quand il a six ans. Son grand-père le prend en charge, puis son oncle Abu Talib quand il a huit ans.\nCes épreuves ont contribué à former sa patience, sa miséricorde et sa confiance.",
+     "ref": "Résumé IA du 19 octobre 2026, points 7 et 8"
+    },
+    {
+     "titre": "Travail demandé",
+     "texte": "Chercher le récit de la guérison de l'œil de ʿAli, et celui d'un autre compagnon évoqué en cours.",
+     "ref": "Résumé IA du 19 octobre 2026, devoirs"
+    }
+   ]
+  },
+  {
+   "id": "sira-ia-08",
+   "origine": "ia",
+   "titre": "L'enfance du Prophète ﷺ et le voyage en Syrie",
+   "date": "cours du 2 novembre 2026",
+   "sections": [
+    {
+     "titre": "Rappel : l'enfance",
+     "texte": "Son père est décédé avant sa naissance, sa mère vers ses six ans, son grand-père vers ses huit ans. Abū Ṭālib prend soin de lui.\nAllaité par Thuwayba, servante d'Abū Lahab, puis par Ḥalīma des Banū Saʿd.",
+     "ref": "Résumé IA du 2 novembre 2026, points 1 à 3"
+    },
+    {
+     "titre": "La protection tribale",
+     "texte": "Exclue de sa tribu, une personne s'expose aux agressions, au vol de ses biens et même à la mort.",
+     "ref": "Résumé IA du 2 novembre 2026, point 4"
+    },
+    {
+     "titre": "Les religions de la péninsule",
+     "texte": "Le polythéisme à La Mecque, le judaïsme vers Médine, le christianisme vers le Yémen, Najrān et l'Abyssinie, la ḥanafiyya chez une minorité.",
+     "ref": "Résumé IA du 2 novembre 2026, point 5"
+    },
+    {
+     "titre": "Les fonctions honorifiques",
+     "texte": "Al-Sidāna (entretien et clés de la Kaaba), al-Siqāya (eau des pèlerins), al-Sifāra (diplomatie), et la conduite des armées avec l'étendard.",
+     "ref": "Résumé IA du 2 novembre 2026, point 6"
+    },
+    {
+     "titre": "Les signes durant l'enfance",
+     "texte": "L'ouverture de la poitrine, le sceau de la prophétie sur l'omoplate, une ombre ou des nuages qui le protègent du soleil, la pluie après l'invocation d'Abū Ṭālib.",
+     "ref": "Résumé IA du 2 novembre 2026, point 9"
+    },
+    {
+     "titre": "Le voyage à douze ans",
+     "texte": "Avec Abū Ṭālib, jusqu'à Buṣrā al-Shām. Un moine reconnaît des signes et conseille de le ramener vite à La Mecque.\nLe nom du moine : souvent Baḥīrā, plutôt Jirjīs selon une distinction donnée en séance. Il reste secondaire. Le fascicule écrit Bahîra (p. 23).",
+     "ref": "Résumé IA du 2 novembre 2026, point 11"
+    },
+    {
+     "titre": "Une idée réfutée",
+     "texte": "Le Prophète ﷺ n'a pas appris sa religion auprès de ce moine : la rencontre fut très courte, il était enfant et illettré.",
+     "ref": "Résumé IA du 2 novembre 2026, point 11"
+    }
+   ]
+  },
+  {
+   "id": "sira-ia-09",
+   "origine": "ia",
+   "titre": "La jeunesse du Prophète ﷺ avant la révélation",
+   "date": "cours du 9 novembre 2026",
+   "sections": [
+    {
+     "titre": "Le moine",
+     "texte": "Dans le récit cité d'al-Bukhārī, son nom n'est pas donné. Il savait que les peuples rejettent souvent les messagers, et voulait protéger l'enfant.",
+     "ref": "Résumé IA du 9 novembre 2026, points 1 et 2"
+    },
+    {
+     "titre": "La guerre d'al-Fijār",
+     "texte": "Vers ses 20 ans, Qurayshites et Banū Kināna contre Qays ʿAylān. Elle viole l'interdiction de combattre pendant les mois sacrés.\nLe Prophète ﷺ ne combat pas : il ramasse les flèches et les remet à ses oncles.",
+     "ref": "Résumé IA du 9 novembre 2026, points 3 et 4"
+    },
+    {
+     "titre": "Les quatre mois sacrés",
+     "texte": "Dhū al-Qaʿda, Dhū al-Ḥijja, Muḥarram, Rajab.",
+     "ref": "Résumé IA du 9 novembre 2026, point 3"
+    },
+    {
+     "titre": "Le pacte d'al-Fuḍūl",
+     "texte": "Conclu chez ʿAbd Allāh ibn Judʿān, après l'injustice subie par un marchand de Zabīd, au Yémen, qu'un notable refusait de payer.",
+     "ref": "Résumé IA du 9 novembre 2026, point 5"
+    },
+    {
+     "titre": "Ses activités",
+     "texte": "Berger, puis commerçant. Surnommé al-Amīn, « le digne de confiance ».",
+     "ref": "Résumé IA du 9 novembre 2026, point 6"
+    },
+    {
+     "titre": "Le voyage pour Khadīja",
+     "texte": "À 25 ans, avec le serviteur Maisara, qui rapporte son honnêteté, sa douceur et les bénéfices réalisés.",
+     "ref": "Résumé IA du 9 novembre 2026, point 7"
+    },
+    {
+     "titre": "Le mariage",
+     "texte": "Il a 25 ans. Khadīja en a 40 selon l'avis retenu dans le cours, 28 selon un autre avis. Le mariage dure 25 ans, sans autre épouse.",
+     "ref": "Résumé IA du 9 novembre 2026, point 8"
+    },
+    {
+     "titre": "Ses enfants",
+     "texte": "De Khadīja : al-Qāsim, Zaynab, Ruqayya, Umm Kulthūm, Fāṭima, ʿAbd Allāh (al-Ṭayyib ou al-Ṭāhir). De Māriya al-Qibṭiyya : Ibrāhīm.\nLes fils meurent en bas âge. Fāṭima est la seule à lui survivre, environ six mois.",
+     "ref": "Résumé IA du 9 novembre 2026, point 9"
+    },
+    {
+     "titre": "Travail demandé",
+     "texte": "Préparer une courte fiche sur l'une des filles du Prophète ﷺ ou l'un des enfants de Khadīja.",
+     "ref": "Résumé IA du 9 novembre 2026, devoirs"
+    }
+   ]
+  },
+  {
+   "id": "sira-ia-10",
+   "origine": "ia",
+   "titre": "Les filles du Prophète ﷺ et la reconstruction de la Kaaba",
+   "date": "cours du 16 novembre 2026",
+   "sections": [
+    {
+     "titre": "Zaynab",
+     "texte": "L'aînée, épouse d'Abū al-ʿĀṣ. Deux enfants : ʿAlī et Umāma.\nAprès Badr, elle envoie le collier de Khadīja pour libérer son époux. Le collier lui est rendu, à condition qu'il la laisse rejoindre Médine.\nAgressée pendant son émigration, elle en garde des blessures. Abū al-ʿĀṣ rend les biens confiés, puis annonce son islam.",
+     "ref": "Résumé IA du 16 novembre 2026, points 1 à 4"
+    },
+    {
+     "titre": "Ruqayya et Umm Kulthum",
+     "texte": "Elles épousent l'une après l'autre ʿUthmān, surnommé Dhū al-Nūrayn, « celui qui possède les deux lumières ».\nRuqayya émigre en Abyssinie, puis à Médine. Elle meurt à l'époque de Badr.",
+     "ref": "Résumé IA du 16 novembre 2026, point 5"
+    },
+    {
+     "titre": "Fāṭima",
+     "texte": "Elle épouse ʿAlī après Badr. Enfants cités : al-Ḥasan, al-Ḥusayn, Zaynab, Umm Kulthum. Al-Ḥasan et al-Ḥusayn n'étaient pas jumeaux.",
+     "ref": "Résumé IA du 16 novembre 2026, point 6"
+    },
+    {
+     "titre": "L'ordre de naissance",
+     "texte": "Il fait l'objet de divergences. Les dates d'avant la révélation sont approximatives.",
+     "ref": "Résumé IA du 16 novembre 2026, point 7"
+    },
+    {
+     "titre": "Reconstruire la Kaaba",
+     "texte": "Le Prophète ﷺ a 35 ans. Raison principale : éviter l'effondrement. Al-Walīd ibn al-Mughīra donne le premier coup de pioche.\nMurs élevés, une seule porte placée en hauteur, un plafond. Faute de pierres, une partie reste à l'extérieur : al-Ḥijr, ou al-Ḥaṭīm.\nSeuls des biens considérés comme licites sont utilisés.",
+     "ref": "Résumé IA du 16 novembre 2026, points 8 et 9"
+    },
+    {
+     "titre": "La Pierre noire",
+     "texte": "Les tribus se disputent l'honneur de la replacer. Le Prophète ﷺ la pose sur un tissu que chaque chef soulève, puis la place lui-même.",
+     "ref": "Résumé IA du 16 novembre 2026, point 10"
+    },
+    {
+     "titre": "Les lieux",
+     "texte": "Al-Multazam (entre la porte et la Pierre noire), al-Ḥijr, la gouttière, Maqām Ibrāhīm.",
+     "ref": "Résumé IA du 16 novembre 2026, point 11"
+    }
+   ]
+  },
+  {
+   "id": "sira-ia-11",
+   "origine": "ia",
+   "titre": "La première révélation",
+   "date": "cours du 23 novembre 2026",
+   "sections": [
+    {
+     "titre": "La Kaaba et l'imam Mālik",
+     "texte": "ʿAbd Allāh ibn al-Zubayr la reconstruit selon le souhait du Prophète ﷺ. ʿAbd al-Malik ibn Marwān lui rend sa forme précédente.\nL'imam Mālik dissuade Hārūn al-Rashīd de la refaire, pour préserver son caractère sacré.",
+     "ref": "Résumé IA du 23 novembre 2026, point 1"
+    },
+    {
+     "titre": "Les périodes",
+     "texte": "Selon le lieu : dix années à La Mecque et treize à Médine, d'après ce résumé. Le fascicule dit l'inverse : environ treize ans à La Mecque et dix à Médine (p. 32).\nSelon la prédication : secrète pendant trois ans, puis publique à La Mecque dès la quatrième année, puis hors de La Mecque.",
+     "ref": "Résumé IA du 23 novembre 2026, point 2"
+    },
+    {
+     "titre": "La grotte de Ḥirāʾ",
+     "texte": "À partir de 37 ans, le Prophète ﷺ s'y retire, surtout pendant le mois de Ramadan, pour méditer. Après la révélation, l'isolement complet n'est pas son mode de vie.",
+     "ref": "Résumé IA du 23 novembre 2026, point 3"
+    },
+    {
+     "titre": "Les signes",
+     "texte": "Des rêves qui se réalisent, une pierre qui le salue, le goût croissant de la solitude.",
+     "ref": "Résumé IA du 23 novembre 2026, point 5"
+    },
+    {
+     "titre": "La première révélation",
+     "texte": "Vers quarante ans. Dates données sans certitude : un lundi, nuit du 21 Ramadan, an 610, peut-être le 10 août.\nJibrīl lui transmet les cinq premiers versets de la sourate « Iqra ».",
+     "ref": "Résumé IA du 23 novembre 2026, point 6"
+    },
+    {
+     "titre": "Les rêves",
+     "texte": "Le rêve véridique est l'une des quarante-six parties de la prophétie, selon un hadith cité. On ne fonde pas de certitude religieuse sur un rêve incertain.",
+     "ref": "Résumé IA du 23 novembre 2026, point 7"
+    },
+    {
+     "titre": "Khadīja",
+     "texte": "Elle le rassure en rappelant ses qualités : il entretient les liens de parenté, dit la vérité, aide les faibles, accueille les orphelins.",
+     "ref": "Résumé IA du 23 novembre 2026, point 8"
+    },
+    {
+     "titre": "Waraqa ibn Nawfal",
+     "texte": "Il reconnaît l'ange venu à Mūsā, et annonce au Prophète ﷺ que son peuple l'expulsera. Chrétien pour certains, de la Ḥanīfiyya pour d'autres : le cours ne tranche pas.",
+     "ref": "Résumé IA du 23 novembre 2026, point 9"
+    }
+   ]
+  },
+  {
+   "id": "sira-ia-12",
+   "origine": "ia",
+   "titre": "Le début de la prédication et les premières persécutions",
+   "date": "cours du 30 novembre 2026",
+   "sections": [
+    {
+     "titre": "Les parents du Prophète ﷺ",
+     "texte": "La question n'est pas présentée comme unanimement tranchée. Deux hadiths de Muslim (n° 976 et 203) sont confrontés au verset disant qu'Allah ne châtie pas un peuple avant de lui avoir envoyé un messager.\nAvis privilégié dans le cours : ils n'étaient pas tous musulmans.",
+     "ref": "Résumé IA du 30 novembre 2026, points 1 et 2"
+    },
+    {
+     "titre": "Ceux qui n'ont pas reçu le message",
+     "texte": "Un avis : ils seront interrogés le Jour du Jugement. Quatre catégories sont citées dans un hadith attribué à l'imam Ahmad.",
+     "ref": "Résumé IA du 30 novembre 2026, point 2"
+    },
+    {
+     "titre": "Ḥirāʾ et Jabal Nūr",
+     "texte": "La montagne s'appelait Ḥirāʾ avant la révélation, puis Jabal Nūr, la montagne de la Lumière.",
+     "ref": "Résumé IA du 30 novembre 2026, point 3"
+    },
+    {
+     "titre": "La prédication secrète",
+     "texte": "Trois ans. Premiers croyants cités : Khadīja, ʿAlī, Zayd ibn Ḥāritha, Abū Bakr, Bilāl.",
+     "ref": "Résumé IA du 30 novembre 2026, point 4"
+    },
+    {
+     "titre": "La prédication publique",
+     "texte": "Il appelle d'abord les Banū Hāshim. Abū Ṭālib garde sa religion, mais promet de le protéger.\nSur aṣ-Ṣafā, les tribus reconnaissent qu'il n'a jamais menti. Abū Lahab lui répond avec hostilité.",
+     "ref": "Résumé IA du 30 novembre 2026, points 5 et 6"
+    },
+    {
+     "titre": "Les stratégies des Quraysh",
+     "texte": "Devin, fou, poète, magicien : al-Walīd ibn al-Mughīra retient la magie. L'effet est inverse, le message se fait connaître.",
+     "ref": "Résumé IA du 30 novembre 2026, point 7"
+    },
+    {
+     "titre": "Les persécutions",
+     "texte": "Moqueries et calomnies, puis violences vers la troisième ou quatrième année, surtout contre les esclaves convertis et ceux qui n'ont pas de protection tribale. Exemple : Bilāl.",
+     "ref": "Résumé IA du 30 novembre 2026, point 8"
+    }
+   ]
+  },
+  {
+   "id": "sira-ia-13",
+   "origine": "ia",
+   "titre": "Les persécutions et la première émigration",
+   "date": "cours du 7 décembre 2026",
+   "sections": [
+    {
+     "titre": "Deux adversaires à distinguer",
+     "texte": "Abou Lahab : l'oncle du Prophète ﷺ. Abou Jahl : un opposant mecquois, qui n'appartenait pas à son clan.",
+     "ref": "Résumé IA du 7 décembre 2026, point 2"
+    },
+    {
+     "titre": "Les persécutions",
+     "texte": "Elles visent surtout les esclaves et ceux qui n'ont pas de protection suffisante. Le Prophète ﷺ subit lui aussi des agressions, dont une tentative d'étranglement.",
+     "ref": "Résumé IA du 7 décembre 2026, points 3 et 4"
+    },
+    {
+     "titre": "La protection du clan",
+     "texte": "Abou Talib refuse de livrer le Prophète ﷺ et rassemble son clan. Seul Abou Lahab s'y oppose.",
+     "ref": "Résumé IA du 7 décembre 2026, point 5"
+    },
+    {
+     "titre": "La maison d'al-Arqam",
+     "texte": "Un lieu discret pour enseigner et prier : la maison d'un jeune homme, au cœur de La Mecque, dans le quartier du clan le plus hostile.",
+     "ref": "Résumé IA du 7 décembre 2026, point 6"
+    },
+    {
+     "titre": "La sourate Al-Kahf",
+     "texte": "Révélée la cinquième année. Les gens de la caverne montrent qu'on peut quitter un lieu où sa foi et sa vie sont menacées.",
+     "ref": "Résumé IA du 7 décembre 2026, point 7"
+    },
+    {
+     "titre": "L'autorisation d'émigrer",
+     "texte": "La sourate Az-Zumar indique que la terre d'Allah est vaste pour celui qui veut Le servir.",
+     "ref": "Résumé IA du 7 décembre 2026, point 8"
+    },
+    {
+     "titre": "La première émigration",
+     "texte": "Cinquième année de la révélation, au mois de Rajab, dans la discrétion. 12 hommes et 4 femmes, avec des divergences sur le nombre.\nDépart par le port de Shuʿayba, vers l'Abyssinie (royaume d'Aksum). « Négus » est un titre, pas un nom.",
+     "ref": "Résumé IA du 7 décembre 2026, point 9"
+    },
+    {
+     "titre": "Travail demandé",
+     "texte": "Relire dans le fascicule l'histoire de Mūsā et d'Al-Khidr. Un QCM sur la plateforme.",
+     "ref": "Résumé IA du 7 décembre 2026, devoirs"
+    }
+   ]
+  },
+  {
+   "id": "sira-ia-14",
+   "origine": "ia",
+   "titre": "Les émigrations vers l'Abyssinie",
+   "date": "cours du 14 décembre 2026",
+   "sections": [
+    {
+     "titre": "Le retour d'une partie des émigrés",
+     "texte": "Au mois de Ramadan, des polythéistes se prosternent en entendant la sourate An-Najm. La nouvelle arrive incomplète en Abyssinie : on les croit devenus musulmans.\nUne autre version parle de paroles ajoutées par Satan. Le cours la juge moins fiable.",
+     "ref": "Résumé IA du 14 décembre 2026, points 3 et 4"
+    },
+    {
+     "titre": "La seconde émigration",
+     "texte": "83 hommes selon la plupart des récits, et 18 ou 19 femmes. Les Qurayshites tentent en vain de les empêcher de partir.",
+     "ref": "Résumé IA du 14 décembre 2026, point 5"
+    },
+    {
+     "titre": "Le jiwar",
+     "texte": "La protection accordée par un notable, fondée sur l'honneur et la parole donnée.",
+     "ref": "Résumé IA du 14 décembre 2026, point 6"
+    },
+    {
+     "titre": "La délégation auprès du Négus",
+     "texte": "Deux émissaires apportent des présents pour faire expulser les musulmans. Le Négus, roi juste, veut entendre les deux parties.",
+     "ref": "Résumé IA du 14 décembre 2026, point 7"
+    },
+    {
+     "titre": "Le discours de Jaʿfar",
+     "texte": "Jaʿfar ibn Abī Ṭālib rappelle la vie d'avant, puis ce que le Prophète ﷺ enseigne : adorer Allah seul, dire la vérité, honorer la famille et les voisins, prier, donner l'aumône, jeûner.\nIl commence par les valeurs communes avec les chrétiens avant les divergences.",
+     "ref": "Résumé IA du 14 décembre 2026, points 8 et 9"
+    },
+    {
+     "titre": "La sourate Maryam",
+     "texte": "Le Négus, ému, refuse de livrer les musulmans. Sur Jésus, Jaʿfar répond : serviteur d'Allah, Son Messager, Son Esprit et Sa Parole insufflée à Maryam.",
+     "ref": "Résumé IA du 14 décembre 2026, point 10"
+    },
+    {
+     "titre": "Les enseignements",
+     "texte": "On peut chercher la justice auprès d'une personne d'une autre foi. Il faut rester fidèle au message. Une faiblesse personnelle ne rend pas licite ce qui est interdit.\nLe Négus a-t-il embrassé l'islam ? Les savants divergent.",
+     "ref": "Résumé IA du 14 décembre 2026, point 11"
+    },
+    {
+     "titre": "Travail demandé pour la reprise",
+     "texte": "Faire le QCM de la plateforme : plusieurs essais possibles, la meilleure note est conservée.\nPréparer une présentation orale d'environ deux minutes, au choix : les deux émigrations, l'année de la révélation, la prédication secrète, la prédication publique.\nUn travail d'environ 15 minutes sur Jaʿfar a été proposé pour le début du prochain cours.",
+     "ref": "Résumé IA du 14 décembre 2026, devoirs"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "sira-1-cartes-et-genealogie",
+   "titre": "Quiz 1 : cartes et généalogie",
+   "questions": [
+    {
+     "question": "Quel est le lien entre Khadîja et al-'Awwâm ?",
+     "choix": [
+      "Il est son frère",
+      "Il est son père",
+      "Il est son fils",
+      "Il est un époux précédent"
+     ],
+     "bonne": 0,
+     "explication": "Ses frères sur l'image : al-'Awwâm, Hizâm, Nawfal et 'Adî.",
+     "source": "Image « Arborescence enfant du Prophète ﷺ »"
+    },
+    {
+     "question": "Comment s'appelle la plaine au centre de la péninsule ?",
+     "choix": [
+      "Le Nejd",
+      "Le Hadramawt",
+      "Difâr",
+      "Oman"
+     ],
+     "bonne": 0,
+     "explication": "Le Hadramawt, Difâr et Oman sont au sud et à l'est.",
+     "source": "Carte « Péninsule Arabique »"
+    },
+    {
+     "question": "De quelle branche vient 'Âminah, la mère du Prophète ﷺ ?",
+     "choix": [
+      "Taim",
+      "'Adiyy",
+      "Zuhrah",
+      "'Umayyah"
+     ],
+     "bonne": 2,
+     "explication": "'Âminah est la fille de Wahb, de la branche de Zuhrah.",
+     "source": "Arbre « La Tribu des 'Adnan »"
+    },
+    {
+     "question": "Quel ancêtre du Prophète ﷺ porte aussi le nom de Quraish sur l'arbre ?",
+     "choix": [
+      "Qussayy",
+      "Kinânah",
+      "Fihr",
+      "Mudar"
+     ],
+     "bonne": 2,
+     "explication": "L'arbre écrit « Fihr (Quraish) ».",
+     "source": "Arbre « La Tribu des 'Adnan »"
+    },
+    {
+     "question": "De quel côté de La Mecque la carte place-t-elle la grotte Hirâ' ?",
+     "choix": [
+      "À l'ouest",
+      "À l'est",
+      "Au sud",
+      "Au sud-ouest"
+     ],
+     "bonne": 1,
+     "explication": "Entre le mont Abû Qubays et le mont Khandama.",
+     "source": "Carte « La Mecque au temps du Prophète ﷺ »"
+    },
+    {
+     "question": "À quel ancêtre la branche d'Abu Bakr rejoint-elle celle du Prophète ﷺ ?",
+     "choix": [
+      "Murrah",
+      "Hâshim",
+      "'Abd Manâf",
+      "Nizâr"
+     ],
+     "bonne": 0,
+     "explication": "Abu Bakr est de la branche de Taim, qui part de Murrah.",
+     "source": "Arbre « La Tribu des 'Adnan »"
+    },
+    {
+     "question": "Qui est le père de Hâshim ?",
+     "choix": [
+      "'Abdul Muttalab",
+      "'Abd Manâf",
+      "Qussayy",
+      "Kilâb"
+     ],
+     "bonne": 1,
+     "explication": "Dans l'ordre : Qussayy, 'Abd Manâf, Hâshim, 'Abdul Muttalab.",
+     "source": "Arbre « La Tribu des 'Adnan »"
+    },
+    {
+     "question": "Quelle route part de La Mecque vers le sud ?",
+     "choix": [
+      "La route de Médine",
+      "La route de Bassora",
+      "La route de Minâ et 'Arafât",
+      "La route vers le Yémen"
+     ],
+     "bonne": 3,
+     "explication": "Elle passe par Yalamlam.",
+     "source": "Carte « La Mecque au temps du Prophète ﷺ »"
+    },
+    {
+     "question": "Quelle puissance se trouve au nord-est de la péninsule ?",
+     "choix": [
+      "L'Abyssinie",
+      "L'Égypte",
+      "Les Sassanides",
+      "Himyar"
+     ],
+     "bonne": 2,
+     "explication": "L'Égypte et l'Abyssinie sont à l'ouest, de l'autre côté de la mer Rouge. Himyar est au sud.",
+     "source": "Carte « Péninsule Arabique »"
+    },
+    {
+     "question": "Lequel de ces enfants de Khadîja n'est pas un enfant du Prophète ﷺ ?",
+     "choix": [
+      "al-Qâsim",
+      "Umm Kulthûm",
+      "'Abd Allâh",
+      "Hind b. Abî Hâla"
+     ],
+     "bonne": 3,
+     "explication": "Son nom indique son père : Abû Hâla, un époux précédent de Khadîja.",
+     "source": "Image « Arborescence enfant du Prophète ﷺ »"
+    },
+    {
+     "question": "Quelle ville se trouve entre Tabûk et Médine ?",
+     "choix": [
+      "Najrân",
+      "Tâ'if",
+      "Ma'rib",
+      "Khaybar"
+     ],
+     "bonne": 3,
+     "explication": "Khaybar est juste au nord de Médine. Les trois autres sont plus au sud.",
+     "source": "Carte « Péninsule Arabique »"
+    },
+    {
+     "question": "Quelle tribu se trouve près d'Al-Yamâma ?",
+     "choix": [
+      "Judhâm",
+      "Banû Hanîfa",
+      "Hamdân",
+      "Ghifâr"
+     ],
+     "bonne": 1,
+     "explication": "La carte place Banû Hanîfa juste à côté d'Al-Yamâma.",
+     "source": "Carte « Péninsule Arabique »"
+    }
+   ]
+  },
+  {
+   "id": "sira-2-la-science-de-la-sira",
+   "titre": "Quiz 2 : la science de la Sîra",
+   "questions": [
+    {
+     "question": "De qui 'Urwa b. al-Zubayr est-il l'élève ?",
+     "choix": [
+      "D'Ibn Hishâm",
+      "De sa tante 'Â'isha",
+      "D'Ibn Sa'd",
+      "De Wahb b. Munabbih"
+     ],
+     "bonne": 1,
+     "explication": "Il est la référence de son époque pour les maghâzî.",
+     "source": "Fascicule, p. 8"
+    },
+    {
+     "question": "Quel sens du mot Sîra illustre le verset 20 : 21 ?",
+     "choix": [
+      "La bataille",
+      "La forme ou l'état",
+      "La biographie",
+      "La preuve"
+     ],
+     "bonne": 1,
+     "explication": "« Nous allons le ramener à son état (sîratahâ) premier. »",
+     "source": "Fascicule, p. 6"
+    },
+    {
+     "question": "Où se fait le plus gros du travail des successeurs ?",
+     "choix": [
+      "À Médine",
+      "À Constantinople",
+      "À Tâ'if",
+      "À al-Madâ'in"
+     ],
+     "bonne": 0,
+     "explication": "Wahb b. Munabbih montre toutefois qu'il y avait des spécialistes ailleurs.",
+     "source": "Fascicule, p. 8"
+    },
+    {
+     "question": "Selon an-Nadwî, que faut-il réunir pour goûter à la Sîra ?",
+     "choix": [
+      "La raison et l'émotion",
+      "La poésie et la prose",
+      "L'ourdou et l'arabe",
+      "La critique et le doute"
+     ],
+     "bonne": 0,
+     "explication": "Sans émotion, l'œuvre est sèche. Sans exigence intellectuelle, elle se réduit à un livre de piété.",
+     "source": "Document « Préface d'an-Nadwî », p. 2"
+    },
+    {
+     "question": "Quel est le titre du livre d'al-Tirmidhî sur les qualités du Prophète ﷺ ?",
+     "choix": [
+      "Al-Shifâ",
+      "Al-Tabaqât",
+      "Al-Shamâ'il al-muhammadiyya",
+      "Zâd al-Ma'âd"
+     ],
+     "bonne": 2,
+     "explication": "Al-Shifâ est d'al-Qâdî 'Iyâd, al-Tabaqât d'Ibn Sa'd, Zâd al-Ma'âd d'Ibn Qayyim.",
+     "source": "Fascicule, p. 9"
+    },
+    {
+     "question": "Pourquoi les compagnons n'écrivent-ils pas la biographie du Prophète ﷺ ?",
+     "choix": [
+      "La préservation du Coran est prioritaire",
+      "Ils ne connaissent pas les détails",
+      "Les successeurs l'ont déjà fait",
+      "Ils attendent les livres d'Ibn Ishâq"
+     ],
+     "bonne": 0,
+     "explication": "L'intérêt pour les maghâzî commence avec les successeurs.",
+     "source": "Fascicule, p. 7"
+    },
+    {
+     "question": "Qui est le premier à utiliser le terme Sîra plutôt que maghâzî ?",
+     "choix": [
+      "Ibn Ishâq",
+      "Al-Wâqidî",
+      "'Urwa b. al-Zubayr",
+      "Ibn Hishâm"
+     ],
+     "bonne": 3,
+     "explication": "Ibn Ishâq intitulait encore son œuvre « al-Maghâzî ».",
+     "source": "Fascicule, p. 9"
+    },
+    {
+     "question": "Quel mot désignait la Sîra au début de l'islam ?",
+     "choix": [
+      "Fiqh",
+      "Shamâ'il",
+      "Maghâzî",
+      "Dalâ'il"
+     ],
+     "bonne": 2,
+     "explication": "Maghâzî veut dire batailles. Le mot Sîra, dans ce sens, est apparu plus tard.",
+     "source": "Fascicule, p. 6"
+    },
+    {
+     "question": "Quels sont les trois axes de la Sîra ?",
+     "choix": [
+      "Les batailles, les miracles, les épouses",
+      "Le Coran, le hadith, l'histoire",
+      "La Mecque, Médine, Tâ'if",
+      "La vie du Prophète ﷺ, la vie des compagnons, l'expansion de l'islam"
+     ],
+     "bonne": 3,
+     "explication": "Ils sont donnés dans le document d'introduction.",
+     "source": "Document « Introduction à la Sîra », p. 3"
+    },
+    {
+     "question": "Quelle est la source principale et la plus sûre de la Sîra ?",
+     "choix": [
+      "La Sira d'Ibn Hishâm",
+      "Les chroniques d'al-Tabarî",
+      "Les Tabaqât d'Ibn Sa'd",
+      "Le Coran"
+     ],
+     "bonne": 3,
+     "explication": "Viennent ensuite les recueils de hadiths et les autres livres.",
+     "source": "Document « Introduction à la Sîra », p. 4"
+    }
+   ]
+  },
+  {
+   "id": "sira-3-l-arabie-avant-l-islam",
+   "titre": "Quiz 3 : l'Arabie avant l'islam",
+   "questions": [
+    {
+     "question": "Qui fait construire des maisons en pierre et fonde Dâr al-nadwa ?",
+     "choix": [
+      "Hâshim",
+      "'Abd al-Muttalib",
+      "Qusayy",
+      "'Abd al-Dâr"
+     ],
+     "bonne": 2,
+     "explication": "Il est le 5e ascendant du Prophète ﷺ.",
+     "source": "Fascicule, p. 17"
+    },
+    {
+     "question": "Qui dirige l'Éthiopie ?",
+     "choix": [
+      "Héraclius",
+      "Chosroes",
+      "Abrahah",
+      "Le Négus"
+     ],
+     "bonne": 3,
+     "explication": "Il est roi du royaume d'Aksoum.",
+     "source": "Fascicule, p. 12"
+    },
+    {
+     "question": "Jusqu'à quel ancêtre les savants sont-ils unanimes sur la lignée du Prophète ﷺ ?",
+     "choix": [
+      "Qaydar",
+      "'Adnân",
+      "Ismaël",
+      "Fihr"
+     ],
+     "bonne": 1,
+     "explication": "De 'Adnân à Qaydar, il y a divergence.",
+     "source": "Fascicule, p. 16"
+    },
+    {
+     "question": "Que désigne la siqâya ?",
+     "choix": [
+      "Garder la porte du temple",
+      "Fournir de l'eau potable aux pèlerins",
+      "Porter l'étendard",
+      "Négocier les traités"
+     ],
+     "bonne": 1,
+     "explication": "Elle revient aux Banî Hâshim. Les autres sont la hijâba, qawd al-juyûch et la sifâra.",
+     "source": "Fascicule, p. 15"
+    },
+    {
+     "question": "Quel est le risque pour une personne exclue de son clan ?",
+     "choix": [
+      "Sa vie est en danger, car plus personne ne la protège",
+      "Elle perd seulement ses fonctions honorifiques",
+      "Elle doit payer une taxe annuelle",
+      "Elle passe devant un tribunal"
+     ],
+     "bonne": 0,
+     "explication": "Il n'y a ni police ni tribunaux : c'est le clan qui protège.",
+     "source": "Fascicule, p. 14 à 15"
+    },
+    {
+     "question": "D'où viennent les Arabes de souche, les Qahtânites ?",
+     "choix": [
+      "De Syrie",
+      "D'Irak",
+      "D'Abyssinie",
+      "Du Yémen"
+     ],
+     "bonne": 3,
+     "explication": "On les appelle les Arabes du Sud.",
+     "source": "Document « Les origines des Arabes », p. 1"
+    },
+    {
+     "question": "Quelle est la doctrine officielle des Sassanides ?",
+     "choix": [
+      "Le christianisme",
+      "Le zoroastrisme",
+      "Le judaïsme",
+      "La Hanîfiyya"
+     ],
+     "bonne": 1,
+     "explication": "On l'appelle aussi mazdéisme.",
+     "source": "Fascicule, p. 12"
+    },
+    {
+     "question": "Où se trouve le sanctuaire de Manât ?",
+     "choix": [
+      "À Tâ'if",
+      "À Nakhla",
+      "À Qudayd",
+      "À Najrân"
+     ],
+     "bonne": 2,
+     "explication": "Al-Lât est à Tâ'if et al-'Uzza à Nakhla.",
+     "source": "Fascicule, p. 13"
+    },
+    {
+     "question": "Quelle idole l'homme des Khuzâ'a rapporte-t-il de Syrie ?",
+     "choix": [
+      "Al-Lât",
+      "Manât",
+      "Hubal",
+      "Al-'Uzza"
+     ],
+     "bonne": 2,
+     "explication": "Il la dresse devant la Ka'ba.",
+     "source": "Fascicule, p. 13"
+    },
+    {
+     "question": "Quel est le premier nom de 'Abd al-Muttalib ?",
+     "choix": [
+      "'Abd Manâf",
+      "Shayba",
+      "Hâshim",
+      "'Abdallâh"
+     ],
+     "bonne": 1,
+     "explication": "À la Mecque, on le prend pour l'esclave de son oncle al-Muttalib.",
+     "source": "Fascicule, p. 17"
+    },
+    {
+     "question": "Où vivent surtout les chrétiens d'Arabie ?",
+     "choix": [
+      "À Khaybar",
+      "À la Mecque",
+      "À Qudayd",
+      "À Najrân"
+     ],
+     "bonne": 3,
+     "explication": "Les juifs sont plutôt à Khaybar et à Médine.",
+     "source": "Fascicule, p. 14"
+    },
+    {
+     "question": "Qui sont les alliés arabes des Byzantins ?",
+     "choix": [
+      "Les Ghassanides",
+      "Les Lakhmides",
+      "Les Banî Hanîfa",
+      "Les Jurhum"
+     ],
+     "bonne": 0,
+     "explication": "Les Lakhmides sont les alliés des Sassanides.",
+     "source": "Fascicule, p. 12"
+    },
+    {
+     "question": "Auprès de quelle tribu Ismaël apprend-il l'arabe ?",
+     "choix": [
+      "Jurhum",
+      "Khuza'a",
+      "Kinda",
+      "Quraysh"
+     ],
+     "bonne": 0,
+     "explication": "Ses descendants sont les Arabes arabisés, ou 'Adnânites.",
+     "source": "Document « Les origines des Arabes », p. 1"
+    }
+   ]
+  },
+  {
+   "id": "sira-4-naissance-et-jeunesse",
+   "titre": "Quiz 4 : de la naissance à la rénovation de la Ka'ba",
+   "questions": [
+    {
+     "question": "Qui est la mère d'Ibrâhîm, fils du Prophète ﷺ ?",
+     "choix": [
+      "Khadîja",
+      "'Â'isha",
+      "Hafsa",
+      "Mâriya la Copte"
+     ],
+     "bonne": 3,
+     "explication": "Tous les autres enfants sont de Khadîja.",
+     "source": "Fascicule, p. 26"
+    },
+    {
+     "question": "Pourquoi les autres femmes ne veulent-elles pas prendre l'enfant ?",
+     "choix": [
+      "Il est malade",
+      "Il est trop âgé",
+      "Sa mère refuse de le confier",
+      "Il est orphelin, ce qui implique un petit revenu"
+     ],
+     "bonne": 3,
+     "explication": "Halîma, elle, l'accepte.",
+     "source": "Fascicule, p. 21"
+    },
+    {
+     "question": "Où Âmina est-elle enterrée ?",
+     "choix": [
+      "À Gaza",
+      "À Yathrib",
+      "À al-Abwâ'",
+      "À Busrâ"
+     ],
+     "bonne": 2,
+     "explication": "Al-Abwâ' est au sud de Médine. C'est Hâshim qui meurt à Gaza.",
+     "source": "Fascicule, p. 22"
+    },
+    {
+     "question": "Quel compagnon est le seul nommé dans le Coran ?",
+     "choix": [
+      "Zayd b. Hâritha",
+      "Abû Bakr",
+      "Bilâl",
+      "'Alî"
+     ],
+     "bonne": 0,
+     "explication": "Voir sourate 33, verset 37.",
+     "source": "Fascicule, p. 26"
+    },
+    {
+     "question": "Quel âge le fascicule retient-il pour Khadîja au mariage ?",
+     "choix": [
+      "25 ans",
+      "40 ans",
+      "35 ans",
+      "65 ans"
+     ],
+     "bonne": 1,
+     "explication": "Une note signale des divergences : 25, 28 ou 35 ans.",
+     "source": "Fascicule, p. 25"
+    },
+    {
+     "question": "Que représente le muret en demi-cercle près de la Ka'ba ?",
+     "choix": [
+      "L'ancienne porte",
+      "Le lieu de la pierre noire",
+      "Les fondations d'Abraham",
+      "Le puits de Zamzam"
+     ],
+     "bonne": 2,
+     "explication": "La longueur de la Ka'ba avait été réduite lors des travaux.",
+     "source": "Fascicule, p. 28"
+    },
+    {
+     "question": "Quel âge a-t-il lors de la rencontre avec Bahîra ?",
+     "choix": [
+      "12 ans",
+      "8 ans",
+      "20 ans",
+      "25 ans"
+     ],
+     "bonne": 0,
+     "explication": "Il accompagne Abû Tâlib au Cham pour le commerce.",
+     "source": "Fascicule, p. 23"
+    },
+    {
+     "question": "Quel âge a-t-il à la mort de sa mère ?",
+     "choix": [
+      "Deux ans",
+      "Six ans",
+      "Quatre ans",
+      "Douze ans"
+     ],
+     "bonne": 1,
+     "explication": "Il perd son grand-père à huit ans.",
+     "source": "Fascicule, p. 22"
+    },
+    {
+     "question": "Qui accompagne le Prophète ﷺ dans la caravane de Khadîja ?",
+     "choix": [
+      "Zayd",
+      "Abû Tâlib",
+      "Waraqa",
+      "Maysara"
+     ],
+     "bonne": 3,
+     "explication": "Maysara fait ensuite ses éloges auprès de Khadîja.",
+     "source": "Fascicule, p. 24"
+    },
+    {
+     "question": "Quelle date de naissance le fascicule donne-t-il ?",
+     "choix": [
+      "Vendredi 9 Ramadan, l'année de l'Éléphant",
+      "Lundi 8 Rabî' al-Awwal, l'année de la tristesse",
+      "Lundi 9 Rabî' al-Awwal, l'année de l'Éléphant",
+      "Jeudi 10 Rajab, l'année de l'Éléphant"
+     ],
+     "bonne": 2,
+     "explication": "Selon Mahmûd Pâshâ, cela correspond au 20 ou 22 avril 571.",
+     "source": "Fascicule, p. 20"
+    },
+    {
+     "question": "Qui allaite le Prophète ﷺ juste après sa mère ?",
+     "choix": [
+      "Thuwayba",
+      "Halîma",
+      "Umm Ayman",
+      "Nafîsa"
+     ],
+     "bonne": 0,
+     "explication": "Thuwayba est une esclave d'Abû Lahab. Halîma vient ensuite.",
+     "source": "Fascicule, p. 20"
+    },
+    {
+     "question": "À quoi engage le pacte d'al-Fudûl ?",
+     "choix": [
+      "Protéger les caravanes de Khadîja",
+      "Défendre les droits des plus faibles",
+      "Nourrir les pèlerins",
+      "Rénover la Ka'ba"
+     ],
+     "bonne": 1,
+     "explication": "Il est conclu chez 'Abdullâh b. Jad'ân.",
+     "source": "Fascicule, p. 23"
+    },
+    {
+     "question": "Comment le Prophète ﷺ règle-t-il la querelle de la pierre noire ?",
+     "choix": [
+      "Chaque tribu saisit un côté de l'étoffe, puis il pose la pierre",
+      "Il tire au sort une tribu",
+      "Il laisse le plus âgé la poser",
+      "Il la confie aux Banî Hâshim"
+     ],
+     "bonne": 0,
+     "explication": "On l'accueille en disant : « Voici al-Amîn. »",
+     "source": "Fascicule, p. 28"
+    },
+    {
+     "question": "Quelle fille du Prophète ﷺ lui survit ?",
+     "choix": [
+      "Zaynab",
+      "Ruqayya",
+      "Fâtima",
+      "Umm Kulthûm"
+     ],
+     "bonne": 2,
+     "explication": "Elle est l'épouse de 'Alî.",
+     "source": "Fascicule, p. 26"
+    }
+   ]
+  },
+  {
+   "id": "sira-5-revelation-et-predication",
+   "titre": "Quiz 5 : la révélation et la prédication",
+   "questions": [
+    {
+     "question": "À quel âge a lieu la première retraite dans la grotte de Hirâ' ?",
+     "choix": [
+      "25 ans",
+      "37 ans",
+      "35 ans",
+      "40 ans"
+     ],
+     "bonne": 1,
+     "explication": "La révélation vient à 40 ans, en l'an 610.",
+     "source": "Fascicule, p. 30"
+    },
+    {
+     "question": "Selon al-Bukhârî, quelle sourate est révélée après l'interruption ?",
+     "choix": [
+      "Al-Duhâ",
+      "Al-Masad",
+      "Al-Kahf",
+      "Al-Muddathir"
+     ],
+     "bonne": 3,
+     "explication": "Ibn Ishâq cite al-Duhâ, mais la version d'al-Bukhârî semble la plus authentique.",
+     "source": "Document « La première révélation », p. 3"
+    },
+    {
+     "question": "Quelle sourate répond à Abû Lahab ?",
+     "choix": [
+      "Al-Kâfirûn",
+      "Al-Masad",
+      "Al-Najm",
+      "Al-Zumar"
+     ],
+     "bonne": 1,
+     "explication": "C'est la sourate 111.",
+     "source": "Fascicule, p. 36"
+    },
+    {
+     "question": "Combien de musulmans compte-t-on à la fin des trois premières années ?",
+     "choix": [
+      "Environ dix",
+      "Environ soixante",
+      "Environ deux cents",
+      "Quatre-vingt-trois"
+     ],
+     "bonne": 1,
+     "explication": "Presque la moitié sont « faibles » sur le plan social.",
+     "source": "Fascicule, p. 34"
+    },
+    {
+     "question": "Combien de temps dure l'interruption de la révélation ?",
+     "choix": [
+      "Environ trois ans",
+      "Environ dix ans",
+      "Quarante jours",
+      "Environ six mois"
+     ],
+     "bonne": 3,
+     "explication": "Une note signale que certains parlent de quelques jours seulement.",
+     "source": "Fascicule, p. 31"
+    },
+    {
+     "question": "Quels versets Gabriel récite-t-il en premier ?",
+     "choix": [
+      "« Couvrez-moi »",
+      "« Par la clarté du matin »",
+      "« Lis au nom de ton Seigneur »",
+      "« Périssent les mains d'Abû Lahab »"
+     ],
+     "bonne": 2,
+     "explication": "Sourate 96, versets 1 à 5.",
+     "source": "Fascicule, p. 30"
+    },
+    {
+     "question": "Qui est le premier homme libre à embrasser l'islam ?",
+     "choix": [
+      "Zayd b. Hâritha",
+      "Bilâl",
+      "Abû Bakr",
+      "'Umar"
+     ],
+     "bonne": 2,
+     "explication": "Zayd est le premier affranchi et Bilâl le premier esclave.",
+     "source": "Fascicule, p. 34"
+    },
+    {
+     "question": "Où le Prophète ﷺ rassemble-t-il les Qurayshites ?",
+     "choix": [
+      "Sur la colline de Safâ",
+      "Dans la maison d'al-Arqam",
+      "À al-'Aqaba",
+      "Sur le mont Abû Qubays"
+     ],
+     "bonne": 0,
+     "explication": "Ils reconnaissent alors n'avoir jamais entendu de mensonge de sa part.",
+     "source": "Fascicule, p. 36"
+    },
+    {
+     "question": "Qui les notables proposent-ils à Abû Tâlib en échange de son neveu ?",
+     "choix": [
+      "'Utba b. Rabî'a",
+      "'Uqba b. Abî Mu'ayt",
+      "'Umâra b. al-Walîd",
+      "Tufayl b. 'Amr"
+     ],
+     "bonne": 2,
+     "explication": "Abû Tâlib refuse : « Quel vil marché ! »",
+     "source": "Fascicule, p. 38"
+    },
+    {
+     "question": "Que désigne le mot « Nâmus » employé par Waraqa ?",
+     "choix": [
+      "L'ange Gabriel",
+      "Le Prophète Moïse",
+      "L'évangile",
+      "La grotte"
+     ],
+     "bonne": 0,
+     "explication": "C'est celui que Dieu envoya à Moïse.",
+     "source": "Fascicule, p. 31"
+    },
+    {
+     "question": "Combien de temps dure la prédication secrète ?",
+     "choix": [
+      "Trois ans",
+      "Un an",
+      "Dix ans",
+      "Treize ans"
+     ],
+     "bonne": 0,
+     "explication": "La phase publique à la Mecque dure ensuite dix ans.",
+     "source": "Fascicule, p. 32"
+    }
+   ]
+  },
+  {
+   "id": "sira-6-persecutions-et-abyssinie",
+   "titre": "Quiz 6 : les persécutions et l'Abyssinie",
+   "questions": [
+    {
+     "question": "De quel port part la première émigration ?",
+     "choix": [
+      "Qudayd",
+      "Busrâ",
+      "Qubâ'",
+      "Shu'ayba"
+     ],
+     "bonne": 3,
+     "explication": "Au mois de Rajab, la cinquième année de la révélation.",
+     "source": "Fascicule, p. 49"
+    },
+    {
+     "question": "Quelle sourate Ja'far récite-t-il au Négus ?",
+     "choix": [
+      "Maryam",
+      "Al-Najm",
+      "Al-Kahf",
+      "Al-Zumar"
+     ],
+     "bonne": 0,
+     "explication": "Le Négus y reconnaît la même lumière que dans la parole révélée à Jésus.",
+     "source": "Fascicule, p. 51"
+    },
+    {
+     "question": "Combien de personnes comptait la première émigration ?",
+     "choix": [
+      "Quatre-vingt-trois hommes et dix-neuf femmes",
+      "Douze hommes et quatre femmes",
+      "Soixante-treize hommes et deux femmes",
+      "Six hommes"
+     ],
+     "bonne": 1,
+     "explication": "Quatre-vingt-trois hommes et dix-neuf femmes : c'est la seconde.",
+     "source": "Fascicule, p. 48"
+    },
+    {
+     "question": "Quelle leçon les musulmans tirent-ils des gens de la caverne ?",
+     "choix": [
+      "Il faut répondre par la force",
+      "On peut quitter un lieu où l'on craint pour sa foi et sa vie",
+      "Il faut cacher sa foi toute sa vie",
+      "Il faut négocier avec les tyrans"
+     ],
+     "bonne": 1,
+     "explication": "La sourate al-Zumar rend ensuite la solution de l'émigration très claire.",
+     "source": "Fascicule, p. 47"
+    },
+    {
+     "question": "Quelle accusation al-Walîd b. al-Mughîra fait-il retenir ?",
+     "choix": [
+      "Poète",
+      "Devin",
+      "Magicien",
+      "Fou"
+     ],
+     "bonne": 2,
+     "explication": "Une magie qui, selon lui, sépare les familles.",
+     "source": "Fascicule, p. 42"
+    },
+    {
+     "question": "À quel clan appartient al-Arqam ?",
+     "choix": [
+      "Les Banî Hâshim",
+      "Les Banî Taym",
+      "Les Banî Makhzûm",
+      "Les Banî Sa'd"
+     ],
+     "bonne": 2,
+     "explication": "C'est le clan le plus hostile : personne n'y chercherait les musulmans.",
+     "source": "Fascicule, p. 46"
+    },
+    {
+     "question": "Que répète Bilâl sous la torture ?",
+     "choix": [
+      "« Couvrez-moi ! »",
+      "« Unique ! Unique ! »",
+      "« Dieu est avec nous ! »",
+      "« Soyez fermes ! »"
+     ],
+     "bonne": 1,
+     "explication": "Abû Bakr achète ensuite sa liberté.",
+     "source": "Fascicule, p. 40"
+    },
+    {
+     "question": "Que fait Tufayl b. 'Amr pour ne pas entendre le Prophète ﷺ ?",
+     "choix": [
+      "Il met du coton dans ses oreilles",
+      "Il quitte la Mecque",
+      "Il récite de la poésie",
+      "Il se couvre d'un manteau"
+     ],
+     "bonne": 0,
+     "explication": "Il l'entend quand même et embrasse l'islam.",
+     "source": "Fascicule, p. 43"
+    },
+    {
+     "question": "Quelle sourate répond à la proposition d'adorer à tour de rôle ?",
+     "choix": [
+      "Al-Kâfirûn",
+      "Al-Masad",
+      "Maryam",
+      "Al-Muddathir"
+     ],
+     "bonne": 0,
+     "explication": "« À vous votre religion, et à moi la mienne ! »",
+     "source": "Fascicule, p. 43 à 44"
+    },
+    {
+     "question": "Qui parle au nom des musulmans devant le Négus ?",
+     "choix": [
+      "'Uthmân",
+      "'Amr b. al-'Âs",
+      "Mus'ab b. 'Umayr",
+      "Ja'far"
+     ],
+     "bonne": 3,
+     "explication": "'Amr b. al-'Âs est un des deux émissaires des Qurayshites.",
+     "source": "Fascicule, p. 50"
+    },
+    {
+     "question": "Qui est la première martyre de l'islam ?",
+     "choix": [
+      "Zinnîra",
+      "Lubayna",
+      "Umm Jamîl",
+      "Sumayya, la mère de 'Ammâr"
+     ],
+     "bonne": 3,
+     "explication": "Abû Jahl l'a tuée.",
+     "source": "Fascicule, p. 40 à 41"
+    }
+   ]
+  },
+  {
+   "id": "sira-7-suite-du-blocus-au-voyage-nocturne",
+   "titre": "Quiz 7 (suite) : de Hamza au voyage nocturne",
+   "questions": [
+    {
+     "question": "Que signifie al-Fârûq ?",
+     "choix": [
+      "Le digne de confiance",
+      "Le véridique",
+      "Celui qui distingue le vrai du faux",
+      "L'homme aux deux lumières"
+     ],
+     "bonne": 2,
+     "explication": "C'est le surnom de 'Umar. Les autres : al-Amîn, al-Siddîq, Dhû al-Nûrayn.",
+     "source": "Fascicule, p. 54"
+    },
+    {
+     "question": "Qui est envoyé à Médine comme premier ambassadeur ?",
+     "choix": [
+      "Ja'far",
+      "Mus'ab b. 'Umayr",
+      "Al-'Abbâs",
+      "'Uthmân"
+     ],
+     "bonne": 1,
+     "explication": "Il loge chez As'ad b. Zurâra.",
+     "source": "Fascicule, p. 64"
+    },
+    {
+     "question": "Qui accompagne le Prophète ﷺ à Tâ'if ?",
+     "choix": [
+      "Abû Bakr",
+      "'Alî",
+      "Bilâl",
+      "Zayd"
+     ],
+     "bonne": 3,
+     "explication": "Le trajet se fait à pied, sur environ 90 km.",
+     "source": "Fascicule, p. 58"
+    },
+    {
+     "question": "Quelle sourate 'Umar lit-il chez sa sœur ?",
+     "choix": [
+      "Tâ-hâ",
+      "Maryam",
+      "Al-Najm",
+      "Al-Masad"
+     ],
+     "bonne": 0,
+     "explication": "Il s'arrête au verset 14.",
+     "source": "Fascicule, p. 54"
+    },
+    {
+     "question": "Quelle récompense est promise aux Médinois du deuxième serment ?",
+     "choix": [
+      "Le pouvoir après lui",
+      "Des terres",
+      "Cent chameaux",
+      "Le Paradis"
+     ],
+     "bonne": 3,
+     "explication": "Il ne leur promet ni argent, ni royauté, ni terres.",
+     "source": "Fascicule, p. 66"
+    },
+    {
+     "question": "Quel évènement provoque la conversion de Hamza ?",
+     "choix": [
+      "La lecture de la sourate Tâ-hâ",
+      "Abû Jahl insulte et blesse le Prophète ﷺ",
+      "La fin du blocus",
+      "Le discours de Ja'far"
+     ],
+     "bonne": 1,
+     "explication": "Hamza frappe Abû Jahl avec son arc.",
+     "source": "Fascicule, p. 52 à 53"
+    },
+    {
+     "question": "Quel Prophète est rencontré au septième ciel ?",
+     "choix": [
+      "Abraham",
+      "Moïse",
+      "Adam",
+      "Joseph"
+     ],
+     "bonne": 0,
+     "explication": "Moïse est au sixième, Joseph au troisième, Adam au premier.",
+     "source": "Fascicule, p. 68"
+    },
+    {
+     "question": "Quels deux décès marquent l'année de la tristesse ?",
+     "choix": [
+      "Abû Tâlib et Khadîja",
+      "Hamza et Sumayya",
+      "'Abd al-Muttalib et Âmina",
+      "Waraqa et Abû Lahab"
+     ],
+     "bonne": 0,
+     "explication": "C'est la dixième année de la révélation.",
+     "source": "Fascicule, p. 56"
+    },
+    {
+     "question": "De quelle tribu sont les six premiers Médinois convertis ?",
+     "choix": [
+      "Les Aws",
+      "Les Thaqîf",
+      "Les Khazraj",
+      "Les Banî 'Âmir"
+     ],
+     "bonne": 2,
+     "explication": "Ils sont menés par As'ad b. Zurâra.",
+     "source": "Fascicule, p. 62"
+    },
+    {
+     "question": "Que reste-t-il de la déclaration du blocus ?",
+     "choix": [
+      "La signature d'Abû Jahl",
+      "La liste des clans",
+      "Les mots « En Ton nom, ô Dieu »",
+      "Rien du tout"
+     ],
+     "bonne": 2,
+     "explication": "Les termites ont mangé le reste, comme le Prophète ﷺ l'avait annoncé.",
+     "source": "Fascicule, p. 56"
+    },
+    {
+     "question": "Que répond le Prophète ﷺ à l'ange des montagnes ?",
+     "choix": [
+      "Il accepte pour Tâ'if seulement",
+      "Il espère que des descendants adoreront Dieu seul",
+      "Il demande un délai de trois ans",
+      "Il demande l'avis de Zayd"
+     ],
+     "bonne": 1,
+     "explication": "Il refuse que les Mecquois soient écrasés.",
+     "source": "Fascicule, p. 59"
+    },
+    {
+     "question": "Combien de temps dure le blocus ?",
+     "choix": [
+      "Un an",
+      "Six mois",
+      "Dix ans",
+      "Trois ans"
+     ],
+     "bonne": 3,
+     "explication": "Cinq idolâtres réclament sa fin.",
+     "source": "Fascicule, p. 56"
+    },
+    {
+     "question": "Combien de prières restent prescrites à la fin ?",
+     "choix": [
+      "Cinq",
+      "Deux",
+      "Dix",
+      "Cinquante"
+     ],
+     "bonne": 0,
+     "explication": "Moïse conseille de demander un allègement.",
+     "source": "Fascicule, p. 69"
+    }
+   ]
+  },
+  {
+   "id": "sira-8-suite-l-hegire",
+   "titre": "Quiz 8 (suite) : l'hégire",
+   "questions": [
+    {
+     "question": "Pourquoi le Prophète ﷺ part-il discrètement ?",
+     "choix": [
+      "Il est un exemple, et sa conduite enseigne la prudence",
+      "Il est moins courageux que 'Umar",
+      "Il a reçu une menace de Médine",
+      "Il attend une caravane"
+     ],
+     "bonne": 0,
+     "explication": "S'il avait agi comme 'Umar, on aurait cru que le croyant ne doit jamais être prudent.",
+     "source": "Fascicule, p. 74"
+    },
+    {
+     "question": "Qu'arrive-t-il au cheval de Surâqa ?",
+     "choix": [
+      "Ses jambes s'enfoncent dans le sol",
+      "Il refuse la récompense",
+      "Il s'enfuit vers la Mecque",
+      "Il meurt de soif"
+     ],
+     "bonne": 0,
+     "explication": "Surâqa renonce et aide à égarer les poursuivants.",
+     "source": "Fascicule, p. 77"
+    },
+    {
+     "question": "Vers quelle direction partent-ils d'abord ?",
+     "choix": [
+      "Le sud",
+      "Le nord",
+      "L'est",
+      "L'ouest"
+     ],
+     "bonne": 0,
+     "explication": "Les poursuivants les cherchent au nord, sur la route de Médine.",
+     "source": "Fascicule, p. 75 à 76"
+    },
+    {
+     "question": "Où est commencée la première mosquée de l'islam ?",
+     "choix": [
+      "À Tâ'if",
+      "Sur la terre des deux orphelins",
+      "À Qubâ'",
+      "À Nakhla"
+     ],
+     "bonne": 2,
+     "explication": "La mosquée de Médine est construite sur la terre des deux orphelins.",
+     "source": "Fascicule, p. 78 à 79"
+    },
+    {
+     "question": "Qui dort dans le lit du Prophète ﷺ ?",
+     "choix": [
+      "Zayd",
+      "'Alî",
+      "'Abdullâh b. Abî Bakr",
+      "'Âmir b. Fuhayra"
+     ],
+     "bonne": 1,
+     "explication": "Il doit aussi rendre les dépôts à leurs propriétaires.",
+     "source": "Fascicule, p. 75"
+    },
+    {
+     "question": "Quelle est la proposition d'Abû Jahl à Dâr al-Nadwa ?",
+     "choix": [
+      "L'expulser de la Mecque",
+      "L'emprisonner",
+      "Lui offrir la royauté",
+      "Un jeune de chaque tribu frappe en même temps"
+     ],
+     "bonne": 3,
+     "explication": "La responsabilité du sang serait ainsi répartie entre les tribus.",
+     "source": "Fascicule, p. 74 à 75"
+    },
+    {
+     "question": "Chez qui le Prophète ﷺ loge-t-il à Médine ?",
+     "choix": [
+      "As'ad b. Zurâra",
+      "Abû Ayyûb",
+      "Kulthûm b. al-Hadm",
+      "Sa'd b. Mu'âdh"
+     ],
+     "bonne": 1,
+     "explication": "« L'homme suit son bagage. » Kulthûm b. al-Hadm l'a logé à Qubâ'.",
+     "source": "Fascicule, p. 79"
+    },
+    {
+     "question": "Quel est le rôle de 'Âmir b. Fuhayra ?",
+     "choix": [
+      "Apporter les nouvelles",
+      "Préparer les vivres",
+      "Effacer les traces avec le troupeau",
+      "Guider le groupe"
+     ],
+     "bonne": 2,
+     "explication": "Les nouvelles : 'Abdullâh b. Abî Bakr. Les vivres : Asmâ'. Le guide : 'Abdullâh b. Urayqat.",
+     "source": "Fascicule, p. 76"
+    },
+    {
+     "question": "Que donne Suhayb pour pouvoir partir ?",
+     "choix": [
+      "Cent chameaux",
+      "Tout ce qu'il possède",
+      "Son épée",
+      "Sa maison de Médine"
+     ],
+     "bonne": 1,
+     "explication": "« Tu es certes gagnant Suhayb. »",
+     "source": "Fascicule, p. 72"
+    },
+    {
+     "question": "Combien de jours restent-ils dans la grotte d'al-Thawr ?",
+     "choix": [
+      "Un",
+      "Sept",
+      "Quatorze",
+      "Trois"
+     ],
+     "bonne": 3,
+     "explication": "Ils attendent que les recherches s'atténuent.",
+     "source": "Fascicule, p. 76"
+    },
+    {
+     "question": "Qui est le premier à émigrer pour Médine ?",
+     "choix": [
+      "'Umar",
+      "Suhayb al-Rûmî",
+      "Abû Salama",
+      "Bilâl"
+     ],
+     "bonne": 2,
+     "explication": "Son épouse et son fils sont retenus à la Mecque.",
+     "source": "Fascicule, p. 72"
+    }
+   ]
+  }
+ ],
+ "themes": {
+  "2026-09-07-2100": {
+   "theme": "Introduction à la Sira",
+   "fiche": "sira-ia-01"
+  },
+  "2026-09-14-2100": {
+   "theme": "Les sources de la Sira",
+   "fiche": "sira-ia-02"
+  },
+  "2026-09-21-2100": {
+   "theme": "Le contexte de l'Arabie avant l'islam",
+   "fiche": "sira-ia-03"
+  },
+  "2026-09-28-2100": {
+   "theme": "La Mecque, la Kaaba et la généalogie du Prophète ﷺ",
+   "fiche": "sira-ia-04"
+  },
+  "2026-10-05-2100": {
+   "theme": "La Mecque et les ancêtres du Prophète ﷺ",
+   "fiche": "sira-ia-05"
+  },
+  "2026-10-12-2100": {
+   "theme": "L'année de l'Éléphant et la naissance",
+   "fiche": "sira-ia-06"
+  },
+  "2026-10-19-2100": {
+   "theme": "La naissance et l'enfance du Prophète ﷺ",
+   "fiche": "sira-ia-07"
+  },
+  "2026-11-02-2100": {
+   "theme": "L'enfance du Prophète ﷺ et le voyage en Syrie",
+   "fiche": "sira-ia-08"
+  },
+  "2026-11-09-2100": {
+   "theme": "La jeunesse du Prophète ﷺ avant la révélation",
+   "fiche": "sira-ia-09"
+  },
+  "2026-11-16-2100": {
+   "theme": "Les filles du Prophète ﷺ et la reconstruction de la Kaaba",
+   "fiche": "sira-ia-10"
+  },
+  "2026-11-23-2100": {
+   "theme": "La première révélation",
+   "fiche": "sira-ia-11"
+  },
+  "2026-11-30-2100": {
+   "theme": "Le début de la prédication et les premières persécutions",
+   "fiche": "sira-ia-12"
+  },
+  "2026-12-07-2100": {
+   "theme": "Les persécutions et la première émigration",
+   "fiche": "sira-ia-13"
+  },
+  "2026-12-14-2100": {
+   "theme": "Les émigrations vers l'Abyssinie",
+   "fiche": "sira-ia-14"
+  }
+ },
+ "devoirs": []
+}

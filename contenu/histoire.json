@@ -1,0 +1,2268 @@
+{
+ "fiches": [
+  {
+   "id": "histoire-01",
+   "titre": "Le programme et l'examen",
+   "sections": [
+    {
+     "titre": "Partie I : de la Jāhiliyya au premier califat",
+     "texte": "1. Introduction à l'histoire de l'islam et des musulmans.\n2. L'Arabie avant l'islam.\n3. La période prophétique.\n4. La succession du Prophète ﷺ et la naissance du califat.",
+     "ref": "Document « Programme », p. 1"
+    },
+    {
+     "titre": "Partie II : les califes bien guidés",
+     "texte": "Abū Bakr, ʿUmar, ʿUthmān, ʿAlī : un chapitre chacun.",
+     "ref": "Document « Programme », p. 1"
+    },
+    {
+     "titre": "Partie III : le temps des dynasties",
+     "texte": "1. La réconciliation et la dynastie omeyyade.\n2. Les Omeyyades : construire et gouverner un empire.\n3. Karbalāʾ.\n4. ʿAbd Allāh ibn al-Zubayr et la deuxième Fitna.\n5. La chute des Omeyyades et la révolution abbasside.\n6. Les Abbassides et Bagdad.\n7. L'affaiblissement abbasside et la pluralité du monde musulman.",
+     "ref": "Document « Programme », p. 1"
+    },
+    {
+     "titre": "L'examen",
+     "texte": "Écrit sur table et surveillé. Il faut montrer qu'on comprend la progression, pas seulement réciter des dates.",
+     "ref": "Document « Présentation et méthodologie », p. 3 à 4"
+    },
+    {
+     "titre": "Ce qui peut être demandé",
+     "texte": "Replacer un événement ou un personnage sur une frise.\nAssocier date, lieu, personnage et événement.\nRaconter brièvement un événement.\nExpliquer les causes d'une crise et ses conséquences.\nComparer deux périodes ou deux formes de gouvernement.\nMontrer les conséquences religieuses, juridiques ou doctrinales d'un événement politique.",
+     "ref": "Document « Présentation et méthodologie », p. 3"
+    },
+    {
+     "titre": "Deux exemples donnés",
+     "texte": "Ṣiffīn : pourquoi la bataille, qu'est-ce que l'arbitrage, et comment naissent les Khārijites.\nKarbalāʾ : un événement de 61 H, et son rôle dans la formation du chiisme.",
+     "ref": "Document « Présentation et méthodologie », p. 4"
+    }
+   ],
+   "date": "vu le 13 septembre"
+  },
+  {
+   "id": "histoire-02",
+   "titre": "La méthode de travail",
+   "sections": [
+    {
+     "titre": "Pourquoi étudier cette histoire ?",
+     "texte": "Comprendre comment la communauté s'est constituée, organisée, divisée et transmise. Éviter à la fois l'idéalisation et le jugement anachronique.",
+     "ref": "Document « Présentation et méthodologie », p. 1"
+    },
+    {
+     "titre": "Quatre questions",
+     "texte": "Qui ? Où ? Quand ? Que s'est-il passé, et quelles en furent les conséquences ?",
+     "ref": "Document « Présentation et méthodologie », p. 2"
+    },
+    {
+     "titre": "Après chaque séance",
+     "texte": "1. Relire le cours et vérifier l'enchaînement.\n2. Identifier personnages, lieux, dates et événements.\n3. Refaire les frises sans regarder.\n4. Raconter avec ses mots : cause, événement, conséquence.\n5. Poser des questions.",
+     "ref": "Document « Présentation et méthodologie », p. 3"
+    },
+    {
+     "titre": "Les sources",
+     "texte": "Support principal : al-Tārīkh al-Islāmī de Maḥmūd Shākir. S'y ajoutent les sources classiques et les recueils authentiques de hadith. Tous les récits n'ont pas la même valeur.",
+     "ref": "Document « Présentation et méthodologie », p. 2"
+    },
+    {
+     "titre": "Le cadre",
+     "texte": "Principalement sunnite. Les autres courants sont expliqués, avec leur propre lecture des événements.",
+     "ref": "Document « Présentation et méthodologie », p. 3"
+    }
+   ],
+   "date": "vu le 13 septembre"
+  },
+  {
+   "id": "histoire-03",
+   "titre": "Histoire de l'islam et histoire des musulmans",
+   "sections": [
+    {
+     "titre": "L'histoire",
+     "texte": "Explorer avec méthode les événements, les sociétés, les idées et les personnages du passé. Trois fils rouges : le lieu, le temps, les événements.",
+     "ref": "Document « Cours 1 », p. 1"
+    },
+    {
+     "titre": "L'islam",
+     "texte": "Une religion apparue en Arabie au début du VIIe siècle. La révélation va de 610 à 632 environ, soit vingt-trois années. Elle continue le message d'Ibrāhīm, Mūsā et ʿĪsā.",
+     "ref": "Document « Cours 1 », p. 2"
+    },
+    {
+     "titre": "La Sunna",
+     "texte": "Ce qui est transmis du Prophète ﷺ : ses paroles, ses actes et ses approbations.",
+     "ref": "Document « Cours 1 », p. 2"
+    },
+    {
+     "titre": "Les musulmans",
+     "texte": "Leur histoire est celle d'hommes et de femmes, avec des réussites, des crises et des erreurs. Un événement de cette histoire n'est pas forcément une prescription de l'islam.",
+     "ref": "Document « Cours 1 », p. 2 à 3"
+    },
+    {
+     "titre": "Pourquoi l'étudier ?",
+     "texte": "Une divergence peut venir d'une crise politique antérieure. Une ville peut devenir un centre de savoir parce que des Compagnons s'y sont installés.",
+     "ref": "Document « Cours 1 », p. 3"
+    }
+   ],
+   "date": "vu le 13 septembre"
+  },
+  {
+   "id": "histoire-04",
+   "titre": "L'histoire dans le Coran",
+   "sections": [
+    {
+     "titre": "La ʿibra",
+     "texte": "Tirer un enseignement de ce que l'on observe. « Il y avait certainement dans leurs récits une leçon pour les doués d'intelligence » (Yūsuf, 111).",
+     "ref": "Document « Cours 1 », p. 4"
+    },
+    {
+     "titre": "Observer les peuples",
+     "texte": "« Parcourez donc la terre et observez quelle fut la fin de ceux qui démentaient » (Āl ʿImrān, 137).",
+     "ref": "Document « Cours 1 », p. 4"
+    },
+    {
+     "titre": "Affermir le cœur",
+     "texte": "« Nous te racontons les récits des Messagers afin d'affermir ton cœur » (Hūd, 120).",
+     "ref": "Document « Cours 1 », p. 4"
+    },
+    {
+     "titre": "Pas un manuel d'histoire",
+     "texte": "Le Coran ne donne pas toutes les dates, tous les noms ni tous les lieux. Son objectif premier est la guidance.",
+     "ref": "Document « Cours 1 », p. 5"
+    }
+   ],
+   "date": "vu le 13 septembre"
+  },
+  {
+   "id": "histoire-05",
+   "titre": "Le temps et le calendrier hégirien",
+   "sections": [
+    {
+     "titre": "La lune et le soleil",
+     "texte": "La lune fixe les mois : Ramaḍān, mois sacrés, pèlerinage, fêtes (al-Baqara, 189). Le soleil rythme la journée et les cinq prières.",
+     "ref": "Document « Cours 1 », p. 6 à 7"
+    },
+    {
+     "titre": "Avant l'islam",
+     "texte": "Douze mois connus, mais pas d'ère commune. On nommait les années par un événement, comme l'année de l'Éléphant.",
+     "ref": "Document « Cours 1 », p. 9"
+    },
+    {
+     "titre": "L'année lunaire",
+     "texte": "Douze mois de 29 ou 30 jours, 354 ou 355 jours : 10 à 11 jours de moins que l'année grégorienne.",
+     "ref": "Document « Cours 1 », p. 9"
+    },
+    {
+     "titre": "Les douze mois",
+     "texte": "1. Muḥarram. 2. Ṣafar. 3. Rabīʿ al-Awwal. 4. Rabīʿ al-Thānī. 5. Jumādā al-Ūlā. 6. Jumādā al-Ākhira. 7. Rajab. 8. Shaʿbān. 9. Ramaḍān. 10. Shawwāl. 11. Dhū al-Qaʿda. 12. Dhū al-Ḥijja.",
+     "ref": "Document « Cours 1 », p. 10"
+    },
+    {
+     "titre": "Les quatre mois sacrés",
+     "texte": "Muḥarram, Rajab, Dhū al-Qaʿda et Dhū al-Ḥijja (al-Tawba, 36).",
+     "ref": "Document « Cours 1 », p. 9 à 10"
+    },
+    {
+     "titre": "L'Hégire et l'ère hégirienne",
+     "texte": "L'Hégire a lieu en 622. L'ère est adoptée sous ʿUmar, vers 17 H / 638.\nL'Hégire n'a pas eu lieu le 1er Muḥarram : c'est seulement le premier mois de l'année.",
+     "ref": "Document « Cours 1 », p. 11"
+    }
+   ],
+   "date": "vu le 13 septembre"
+  },
+  {
+   "id": "histoire-06",
+   "titre": "La Jāhiliyya",
+   "sections": [
+    {
+     "titre": "Le mot",
+     "texte": "De al-jahl, l'ignorance. C'est aussi une manière d'agir sans discernement, sous l'effet de la colère. Le terme désigne la période avant l'islam.",
+     "ref": "Document « Cours 2 », p. 1"
+    },
+    {
+     "titre": "Dans le Coran",
+     "texte": "Le jugement (5 : 50), les pensées (3 : 154), la parure (33 : 33), la fougue (48 : 26) de la Jāhiliyya.",
+     "ref": "Document « Cours 2 », p. 1"
+    },
+    {
+     "titre": "Ce qu'elle n'est pas",
+     "texte": "Les Arabes avaient une langue élaborée, une poésie, des généalogies, des règles sociales, un commerce et une transmission orale.",
+     "ref": "Document « Cours 2 », p. 1"
+    }
+   ],
+   "date": "vu le 20 septembre"
+  },
+  {
+   "id": "histoire-07",
+   "titre": "La péninsule Arabique",
+   "sections": [
+    {
+     "titre": "Le territoire",
+     "texte": "Mer Rouge à l'ouest, golfe Persique à l'est. Déserts, montagnes, plateaux et oasis. Des nomades, des semi-nomades et des sédentaires.",
+     "ref": "Document « Cours 2 », p. 2"
+    },
+    {
+     "titre": "Cinq lieux à situer",
+     "texte": "La Mecque : dans le Ḥijāz, à l'ouest, avec la Kaʿba.\nYathrib : une oasis au nord, future Médine.\nṬāʾif : plus haute et plus fertile, près de La Mecque.\nLe Yémen : au sud, ouvert sur la mer et l'Afrique orientale.\nLe Shām : au nord, relations commerciales et politiques.",
+     "ref": "Document « Cours 2 », p. 2"
+    },
+    {
+     "titre": "Une Arabie ouverte",
+     "texte": "Deux grandes puissances voisines : l'Empire byzantin et l'Empire sassanide. Quraysh voyage en hiver et en été (Quraysh, 1-2).",
+     "ref": "Document « Cours 2 », p. 3"
+    }
+   ],
+   "date": "vu le 20 septembre"
+  },
+  {
+   "id": "histoire-08",
+   "titre": "Les Arabes et la tribu",
+   "sections": [
+    {
+     "titre": "Trois groupes",
+     "texte": "Disparus : al-ʿArab al-bāʾida.\nOriginels : al-ʿArab al-ʿāriba.\nArabisés : al-ʿArab al-mustaʿriba.\nC'est une tradition généalogique, pas une classification scientifique.",
+     "ref": "Document « Cours 2 », p. 4"
+    },
+    {
+     "titre": "Pas d'État unique",
+     "texte": "Quraysh à La Mecque. Les Aws, les Khazraj et des tribus juives à Yathrib. La tribu donne identité et protection.",
+     "ref": "Document « Cours 2 », p. 4 à 5"
+    },
+    {
+     "titre": "Deux niveaux",
+     "texte": "Qabīla : la tribu. ʿAshīra : le clan ou la parenté proche.",
+     "ref": "Document « Cours 2 », p. 5"
+    },
+    {
+     "titre": "L'exemple du Prophète ﷺ",
+     "texte": "Tribu : Quraysh. Clan : Banū Hāshim. Grand-père : ʿAbd al-Muṭṭalib. Père : ʿAbd Allāh.",
+     "ref": "Document « Cours 2 », p. 6"
+    }
+   ],
+   "date": "vu le 20 et le 27 septembre"
+  },
+  {
+   "id": "histoire-09",
+   "titre": "Les valeurs gardées, les pratiques réformées",
+   "sections": [
+    {
+     "titre": "Les valeurs",
+     "texte": "Générosité, hospitalité, courage, fidélité à la parole, protection de l'hôte, respect des engagements, éloquence, solidarité.",
+     "ref": "Document « Cours 2 », p. 6"
+    },
+    {
+     "titre": "Ce que l'islam change",
+     "texte": "La générosité cherche l'agrément d'Allah. La solidarité ne soutient plus l'injustice. La valeur d'une personne ne dépend plus de son lignage.",
+     "ref": "Document « Cours 2 », p. 6 à 7"
+    },
+    {
+     "titre": "Les pratiques combattues",
+     "texte": "Mauvais accueil de la naissance d'une fille (16 : 58), infanticide (81 : 8-9 et 17 : 31), cycles de vengeance, jeux de hasard, boissons enivrantes, certaines pratiques économiques.",
+     "ref": "Document « Cours 2 », p. 7 à 8"
+    },
+    {
+     "titre": "Ne pas généraliser",
+     "texte": "Les pratiques variaient selon les tribus, les régions et les individus.",
+     "ref": "Document « Cours 2 », p. 7"
+    },
+    {
+     "titre": "L'esprit tribal",
+     "texte": "L'appartenance reste. C'est l'injustice commise en son nom qui est combattue.",
+     "ref": "Document « Cours 2 », p. 8"
+    }
+   ],
+   "date": "vu le 27 septembre"
+  },
+  {
+   "id": "histoire-10",
+   "titre": "La Mecque : les noms et le rôle de la cité",
+   "sections": [
+    {
+     "titre": "Les noms de la cité",
+     "texte": "Makka (48 : 24), Bakka (3 : 96), Umm al-Qurā « la mère des cités », al-Balad al-Amīn « la cité sûre » (95 : 3).",
+     "ref": "Document « Cours 3 », p. 1 à 2"
+    },
+    {
+     "titre": "Ne pas confondre",
+     "texte": "La Mecque : la cité.\nLa Kaʿba, al-Bayt al-Ḥarām : la Maison sacrée.\nAl-Masjid al-Ḥarām : le sanctuaire associé à la Kaʿba.\nAl-Ḥaram : le territoire sacré.",
+     "ref": "Document « Cours 3 », p. 2"
+    },
+    {
+     "titre": "Religion et échanges",
+     "texte": "Un lieu de pèlerinage et de rassemblement, intégré aux échanges de la péninsule.",
+     "ref": "Document « Cours 3 », p. 2"
+    }
+   ],
+   "date": "vu le 27 septembre"
+  },
+  {
+   "id": "histoire-11",
+   "titre": "D'Ibrāhīm à Quraysh : l'histoire du sanctuaire",
+   "sections": [
+    {
+     "titre": "Ibrāhīm et Ismāʿīl",
+     "texte": "Ils élèvent les assises de la Maison (2 : 127). Ibrāhīm reçoit l'ordre de ne rien associer à Allah, de purifier la Maison et d'appeler au pèlerinage (22 : 26-27).",
+     "ref": "Document « Cours 3 », p. 3"
+    },
+    {
+     "titre": "Qui contrôle La Mecque ?",
+     "texte": "1. Jurhum, après l'installation d'Ismāʿīl et de Hājar près de Zamzam.\n2. Khuzāʿa.\n3. Quraysh, installée et organisée par Quṣayy ibn Kilāb, ancêtre du Prophète ﷺ.",
+     "ref": "Document « Cours 3 », p. 3 à 4"
+    },
+    {
+     "titre": "ʿAmr ibn Luḥayy",
+     "texte": "Chef des Khuzāʿa. La tradition lui attribue la diffusion du culte des idoles. Des récits disent qu'il en rapporte une du Shām.",
+     "ref": "Document « Cours 3 », p. 3 ; document « Cours 3 », p. 6"
+    },
+    {
+     "titre": "Ce qui reste",
+     "texte": "La Kaʿba, le pèlerinage et certains rites demeurent, mêlés à des croyances polythéistes.",
+     "ref": "Document « Cours 3 », p. 4 ; document « Cours 3 », p. 6"
+    }
+   ],
+   "date": "vu le 27 septembre"
+  },
+  {
+   "id": "histoire-12",
+   "titre": "Les religions en Arabie avant l'islam",
+   "sections": [
+    {
+     "titre": "Le christianisme",
+     "texte": "Empire byzantin, Shām, Abyssinie, Najrān.",
+     "ref": "Document « Cours 3 », p. 4"
+    },
+    {
+     "titre": "Le judaïsme",
+     "texte": "Notamment Yathrib et Khaybar.",
+     "ref": "Document « Cours 3 », p. 4"
+    },
+    {
+     "titre": "Le zoroastrisme",
+     "texte": "Dominant dans l'Empire sassanide.",
+     "ref": "Document « Cours 3 », p. 4"
+    },
+    {
+     "titre": "Le polythéisme",
+     "texte": "Très répandu, notamment dans le Ḥijāz.",
+     "ref": "Document « Cours 3 », p. 4"
+    },
+    {
+     "titre": "Les Ṣābiʾūn",
+     "texte": "Cités dans le Coran. Leur identification historique est discutée.",
+     "ref": "Document « Cours 3 », p. 5"
+    },
+    {
+     "titre": "La ḥanīfiyya",
+     "texte": "Le monothéisme d'Ibrāhīm : adorer Allah seul et rejeter l'association. Les ḥunafāʾ ne formaient pas une religion structurée.",
+     "ref": "Document « Cours 3 », p. 5 à 6"
+    },
+    {
+     "titre": "À retenir",
+     "texte": "Être arabe ne signifie pas appartenir à une seule religion.",
+     "ref": "Document « Cours 3 », p. 5"
+    }
+   ],
+   "date": "vu le 27 septembre"
+  },
+  {
+   "id": "histoire-13",
+   "titre": "Les divinités et la croyance de Quraysh",
+   "sections": [
+    {
+     "titre": "Les trois citées dans le Coran",
+     "texte": "Al-Lāt : Ṭāʾif.\nAl-ʿUzzā : région de Nakhla.\nManāt : route entre La Mecque et Yathrib. (53 : 19-20)",
+     "ref": "Document « Cours 3 », p. 7"
+    },
+    {
+     "titre": "Hubal",
+     "texte": "Associé à la Kaʿba. Il n'est pas nommé dans le Coran.",
+     "ref": "Document « Cours 3 », p. 7"
+    },
+    {
+     "titre": "Ṣanam et shirk",
+     "texte": "Ṣanam : l'idole, une représentation matérielle. Shirk : associer d'autres êtres à Allah.",
+     "ref": "Document « Cours 3 », p. 7"
+    },
+    {
+     "titre": "Croyaient-ils en Allah ?",
+     "texte": "Certains reconnaissaient Allah comme Créateur (31 : 25), mais disaient adorer les idoles pour se rapprocher de Lui (39 : 3).",
+     "ref": "Document « Cours 3 », p. 7 à 8"
+    }
+   ],
+   "date": "vu le 27 septembre"
+  },
+  {
+   "id": "histoire-14",
+   "titre": "Muhammad ﷺ avant la révélation",
+   "sections": [
+    {
+     "titre": "Bahîra",
+     "texte": "Un moine chrétien reconnaît des signes et conseille à Abou-Tâleb de le ramener au pays.",
+     "ref": "Document « La vie du Prophète avant la Révélation », p. 1"
+    },
+    {
+     "titre": "Sa jeunesse",
+     "texte": "Proche de la pauvreté, berger, d'une grande pudeur. On le surnomme al-Amîne, l'homme fidèle et sûr.",
+     "ref": "Document « La vie du Prophète avant la Révélation », p. 1"
+    },
+    {
+     "titre": "La Ligue du Foudoul",
+     "texte": "À vingt ans. Elle soutient les faibles et rend justice aux opprimés.",
+     "ref": "Document « La vie du Prophète avant la Révélation », p. 1"
+    },
+    {
+     "titre": "Son mariage",
+     "texte": "À vingt-cinq ans, avec Khadîdja, son unique épouse pendant un quart de siècle. Deux garçons morts en bas âge, Al-Qâssime et 'Abdullah, et quatre filles : Zeinab, Rouqaya, Om-Kolthoûm, Fâtima.",
+     "ref": "Document « La vie du Prophète avant la Révélation », p. 2"
+    },
+    {
+     "titre": "La Pierre Noire",
+     "texte": "À trente-cinq ans. Il pose la pierre sur son manteau, chaque chef en tient un bout, puis il la place lui-même.",
+     "ref": "Document « La vie du Prophète avant la Révélation », p. 2 à 3"
+    },
+    {
+     "titre": "Son caractère",
+     "texte": "Simple, sobre, doux. Intransigeant sur la justice commune, indulgent pour ses droits personnels.",
+     "ref": "Document « La vie du Prophète avant la Révélation », p. 3 à 4"
+    }
+   ]
+  },
+  {
+   "id": "histoire-15",
+   "titre": "Le commencement de la révélation",
+   "sections": [
+    {
+     "titre": "Dans la grotte de Ḥirāʾ",
+     "texte": "Vers quarante ans. Jibrīl transmet les premiers versets de la sourate al-ʿAlaq.",
+     "ref": "Document « Cours 4 », p. 2"
+    },
+    {
+     "titre": "Le récit détaillé",
+     "texte": "Le 17 Ramaḍān, d'après Ibn Saʿd. D'abord des songes qui se réalisent, puis la retraite. L'ange ordonne trois fois de lire.",
+     "ref": "Document « La révélation », p. 1 à 2"
+    },
+    {
+     "titre": "Khadīja et Ouaraqā",
+     "texte": "Elle le rassure en rappelant ses qualités. Ouaraqā, vieillard converti au christianisme, reconnaît le Namous qui visitait Moïse et annonce que son peuple le chassera.",
+     "ref": "Document « La révélation », p. 2"
+    },
+    {
+     "titre": "L'interruption et la reprise",
+     "texte": "Une longue attente. Puis l'ordre d'avertir : il n'est plus seulement prophète, il transmet aussi.",
+     "ref": "Document « La révélation », p. 3 à 4"
+    },
+    {
+     "titre": "Une révélation progressive",
+     "texte": "Le waḥy accompagne les événements pendant environ vingt-trois années et enseigne peu à peu croyances, adoration et règles.",
+     "ref": "Document « Cours 4 », p. 2"
+    },
+    {
+     "titre": "À vérifier : la durée à La Mecque",
+     "texte": "Environ treize années, de 610 à 622, dans le Cours 4. Le texte « La révélation » part de 612 et compte dix années à La Mecque.",
+     "ref": "Document « Cours 4 », p. 1 ; document « La révélation », p. 4"
+    }
+   ],
+   "date": "vu le 4 octobre"
+  },
+  {
+   "id": "histoire-16",
+   "titre": "La période mecquoise",
+   "sections": [
+    {
+     "titre": "Les premiers croyants",
+     "texte": "Khadīja, Abū Bakr, ʿAlī, Zayd ibn Ḥāritha.",
+     "ref": "Document « Cours 4 », p. 2"
+    },
+    {
+     "titre": "Le message",
+     "texte": "L'unicité d'Allah, la prophétie, la Résurrection, le Jugement, la responsabilité morale, la justice et l'attention aux plus vulnérables.",
+     "ref": "Document « Cours 4 », p. 2"
+    },
+    {
+     "titre": "La frise",
+     "texte": "610 : début de la révélation.\n610 à 614 : premiers croyants.\n615 : première émigration en Abyssinie.\nVers 616 à 619 : boycott des Banū Hāshim.\nVers 619 : année de la tristesse, mort de Khadīja et d'Abū Ṭālib.\n620 à 622 : rencontres avec des habitants de Yathrib (Aqaba 1 et 2).\n622 : Hégire.",
+     "ref": "Document « Cours 4 », p. 3"
+    },
+    {
+     "titre": "La limite",
+     "texte": "La communauté existe, mais n'a pas d'espace où s'organiser de manière autonome.",
+     "ref": "Document « Cours 4 », p. 3"
+    }
+   ],
+   "date": "vu le 4 octobre"
+  },
+  {
+   "id": "histoire-17",
+   "titre": "L'Hégire et la période médinoise",
+   "sections": [
+    {
+     "titre": "Al-Hijra",
+     "texte": "En 622, de La Mecque à Yathrib, qui devient Madīnat al-Nabī. Une communauté persécutée dispose enfin d'un espace où s'organiser.",
+     "ref": "Document « Cours 4 », p. 3"
+    },
+    {
+     "titre": "Les deux groupes",
+     "texte": "Muhājirūn : les Émigrés. Anṣār : les Auxiliaires, à Médine (al-Tawba, 100).",
+     "ref": "Document « Cours 4 », p. 3"
+    },
+    {
+     "titre": "Les événements dans l'ordre",
+     "texte": "1. Hégire avec Abū Bakr.\n2. Installation à Médine.\n3. Réformes économiques et sociales.\n4. Badr.\n5. Uhud.\n6. Les coalisés (la Tranchée).\n7. Pacte de Hudaybiya.\n8. Siège de Khaybar et Omra de compensation.\n9. Muʾta.\n10. Conquête de La Mecque.\n11. Tabūk.\n12. Pèlerinage d'adieu.\n13. Décès du Prophète ﷺ.",
+     "ref": "Frise « Période prophétique médinoise » (image du cours)"
+    },
+    {
+     "titre": "À vérifier : les dates de la frise",
+     "texte": "La frise place le pèlerinage d'adieu au-dessus de 11 H / 633. Le résumé IA dit l'an 10, et le Cours 5 place la mort du Prophète ﷺ en 11 H / 632.",
+     "ref": "Frise « Période prophétique médinoise » ; résumé IA du 18 octobre 2026, point 8 ; cours 5, p. 1"
+    },
+    {
+     "titre": "À vérifier : un âge",
+     "texte": "Au pèlerinage d'adieu, l'âge se lit 61 ou 67, entre 62 et 63.",
+     "ref": "Frise « Période prophétique médinoise » (image du cours)"
+    }
+   ],
+   "date": "vu le 11 et le 18 octobre"
+  },
+  {
+   "id": "histoire-18",
+   "titre": "Les idées à retenir, d'après les synthèses du cours",
+   "sections": [
+    {
+     "titre": "De la conquête de La Mecque au pèlerinage d'adieu",
+     "texte": "1. Le pardon : la conquête de La Mecque.\n2. La confiance en Allah : la bataille de Ḥunayn.\n3. La sincérité et le repentir : l'expédition de Tabūk.\n4. La transmission de l'islam : les délégations et le pèlerinage d'adieu.",
+     "ref": "Synthèse du cours du 18/10, « Les 4 grandes idées à retenir »"
+    },
+    {
+     "titre": "Le décès du Prophète ﷺ et le passage au califat",
+     "texte": "1. La fin de la prophétie : le décès du Prophète ﷺ marque la fin de la direction prophétique.\n2. La préservation du Coran : sa double révision avec Jibrīl (AS) durant la dernière année.\n3. L'importance de la prière : l'une des dernières recommandations du Prophète ﷺ.\n4. L'adoration d'Allah seul : le rappel essentiel d'Abū Bakr (RA) après le décès.\n5. La continuité de la communauté : le passage de la direction prophétique au califat.",
+     "ref": "Synthèse du cours, « Les 5 idées fondamentales à mémoriser » (sans date)"
+    }
+   ],
+   "date": "vu le 18 et le 25 octobre"
+  },
+  {
+   "id": "histoire-19",
+   "titre": "La maladie et le décès du Prophète ﷺ",
+   "sections": [
+    {
+     "titre": "Avant la maladie",
+     "texte": "Iʿtikāf prolongé, Coran révisé deux fois avec Jibrīl, pèlerinage d'adieu, visites aux martyrs de Uḥud et à al-Baqīʿ, commandement confié à Usāma ibn Zayd.",
+     "ref": "Document « Synthèse chronologique », p. 1"
+    },
+    {
+     "titre": "La maladie",
+     "texte": "Environ 13 à 14 jours, chez ʿĀʾisha.",
+     "ref": "Document « Synthèse chronologique », p. 1"
+    },
+    {
+     "titre": "L'écrit",
+     "texte": "ʿÂ'isha rapporte : il demande Abû Bakr, « Allah et les croyants n'accepteront personne d'autre qu'Abû Bakr ».\nIbn ʿAbbâs rapporte : il demande de quoi écrire. Les présents divergent, et il leur dit de partir.",
+     "ref": "Document « Hadith », p. 1"
+    },
+    {
+     "titre": "La prière",
+     "texte": "« Ordonnez à Abû Bakr de diriger les gens dans la prière. » ʿÂ'isha le trouve trop sensible, mais il répète son ordre.",
+     "ref": "Document « Hadith », p. 1"
+    },
+    {
+     "titre": "Le décès",
+     "texte": "Un lundi de l'an 11 H, à environ 63 ans. Le texte « La révélation » donne le 12 ou le 13 Rabīʿ I (7 ou 8 juin 632).",
+     "ref": "Document « Synthèse chronologique », p. 1 ; document « La révélation », p. 4"
+    },
+    {
+     "titre": "Les paroles d'Abū Bakr",
+     "texte": "« Que celui qui adorait Muḥammad sache que Muḥammad est mort ; et que celui qui adore Allah sache qu'Allah est vivant et ne meurt pas. » Puis il récite Āl ʿImrān, 144.",
+     "ref": "Document « Succession et naissance du califat », p. 1"
+    }
+   ],
+   "date": "vu le 25 octobre et le 8 novembre"
+  },
+  {
+   "id": "histoire-20",
+   "titre": "Ce qui s'achève et ce qui continue",
+   "sections": [
+    {
+     "titre": "Ce qui s'achève",
+     "texte": "La mission prophétique et la révélation. Il est « le sceau des prophètes » (al-Aḥzāb, 40). Personne ne lui succède comme prophète.",
+     "ref": "Document « Succession et naissance du califat », p. 2"
+    },
+    {
+     "titre": "Ce qui continue",
+     "texte": "La communauté, son territoire, ses biens, sa justice, sa sécurité. Il faut donc une direction.",
+     "ref": "Document « Succession et naissance du califat », p. 2"
+    },
+    {
+     "titre": "La question",
+     "texte": "Qui doit désormais exercer l'autorité sur la communauté musulmane ?",
+     "ref": "Document « Succession et naissance du califat », p. 1"
+    }
+   ],
+   "date": "vu le 8 novembre"
+  },
+  {
+   "id": "histoire-21",
+   "titre": "Califat et imamat",
+   "sections": [
+    {
+     "titre": "Khilāfa et khalīfa",
+     "texte": "De la racine kh-l-f, succéder. Le khalīfa dirige la communauté après le Prophète ﷺ, sans révélation ni autorité prophétique.",
+     "ref": "Document « La question de la succession », p. 1"
+    },
+    {
+     "titre": "La conception sunnite",
+     "texte": "Consultation (shūrā), bayʿa et reconnaissance par la communauté. Quatre califes bien guidés : Abū Bakr, ʿUmar, ʿUthmān, ʿAlī.",
+     "ref": "Document « La question de la succession », p. 1"
+    },
+    {
+     "titre": "La conception chiite",
+     "texte": "L'autorité légitime reste attachée à ʿAlī, puis à des imams de la famille prophétique, Ahl al-Bayt. L'imamat a une dimension religieuse et doctrinale.",
+     "ref": "Document « La question de la succession », p. 1 à 2"
+    },
+    {
+     "titre": "À distinguer",
+     "texte": "L'événement de 632, et les doctrines élaborées plus tard.",
+     "ref": "Document « La question de la succession », p. 3"
+    }
+   ],
+   "date": "vu le 8 et le 15 novembre"
+  },
+  {
+   "id": "histoire-22",
+   "titre": "La Saqīfa et la bayʿa d'Abū Bakr",
+   "sections": [
+    {
+     "titre": "La réunion",
+     "texte": "Des Anṣār se réunissent à Saqīfat Banī Sāʿida, avec Saʿd ibn ʿUbāda. Abū Bakr, ʿUmar et Abū ʿUbayda les rejoignent.",
+     "ref": "Document « La question de la succession », p. 2"
+    },
+    {
+     "titre": "Les arguments",
+     "texte": "Anṣār : l'accueil du Prophète ﷺ et la construction de Médine.\nMuhājirūn : l'ancienneté dans l'islam, la proximité avec le Prophète ﷺ et la place de Quraysh.\n« Un dirigeant parmi nous et un dirigeant parmi vous » est écarté.",
+     "ref": "Document « La question de la succession », p. 2"
+    },
+    {
+     "titre": "Le choix",
+     "texte": "Abū Bakr propose ʿUmar et Abū ʿUbayda. ʿUmar prête allégeance à Abū Bakr.",
+     "ref": "Document « La question de la succession », p. 2"
+    },
+    {
+     "titre": "ʿAlī",
+     "texte": "Absent, comme plusieurs Banū Hāshim, occupés par les funérailles. Cousin du Prophète ﷺ, époux de Fāṭima, père d'al-Ḥasan et d'al-Ḥusayn.",
+     "ref": "Document « La question de la succession », p. 3"
+    },
+    {
+     "titre": "La bayʿa",
+     "texte": "Un engagement d'allégeance. D'abord à la Saqīfa, puis publiquement à Médine. Ni monarchie héréditaire, ni élection au sens contemporain.",
+     "ref": "Document « La question de la succession », p. 3"
+    },
+    {
+     "titre": "Le titre",
+     "texte": "Khalīfat Rasūl Allāh, « successeur du Messager d'Allah ».",
+     "ref": "Document « La question de la succession », p. 4"
+    }
+   ],
+   "date": "vu le 8 et le 15 novembre"
+  },
+  {
+   "id": "histoire-23",
+   "titre": "Abū Bakr, premier calife",
+   "sections": [
+    {
+     "titre": "Qui est-il ?",
+     "texte": "ʿAbd Allāh ibn Abī Quḥāfa, des Banū Taym, un clan de Quraysh. Parmi les premiers musulmans, compagnon de l'Hégire (al-Tawba, 40).",
+     "ref": "Document « Abū Bakr face aux premières crises du califat », p. 1"
+    },
+    {
+     "titre": "Son califat",
+     "texte": "De 11 H à 13 H. Il gouverne avec le Coran, l'enseignement du Prophète ﷺ, la consultation et son jugement.",
+     "ref": "Document « Abū Bakr face aux premières crises du califat », p. 1"
+    },
+    {
+     "titre": "Une unité récente",
+     "texte": "Les tribus restent puissantes. Leur engagement était-il lié à la personne du Prophète ﷺ, ou devait-il continuer ?",
+     "ref": "Document « Abū Bakr face aux premières crises du califat », p. 1 à 2"
+    },
+    {
+     "titre": "La Ridda",
+     "texte": "Littéralement, revenir en arrière : l'apostasie. Le mot couvre plusieurs réalités : abandon de l'islam, prétendants à la prophétie, contestation de Médine, refus de la zakāt.",
+     "ref": "Document « Abū Bakr face aux premières crises du califat », p. 2"
+    },
+    {
+     "titre": "Les prétendants à la prophétie",
+     "texte": "Musaylima : Banū Ḥanīfa, Yamāma.\nṬulayḥa ibn Khuwaylid : Banū Asad.\nSajāḥ bint al-Ḥārith : nord-est de l'Arabie.\nAl-Aswad al-ʿAnsī : Yémen, déjà du vivant du Prophète ﷺ.",
+     "ref": "Document « Abū Bakr face aux premières crises du califat », p. 2"
+    }
+   ],
+   "date": "vu le 22 novembre"
+  },
+  {
+   "id": "histoire-24",
+   "titre": "Le refus de la zakāt",
+   "sections": [
+    {
+     "titre": "La zakāt",
+     "texte": "Une obligation religieuse, avec une dimension collective (al-Tawba, 103).",
+     "ref": "Document « Le refus de la zakāt », p. 1"
+    },
+    {
+     "titre": "Le problème",
+     "texte": "Des groupes se réclament encore de l'islam, mais refusent de la remettre à Médine.",
+     "ref": "Document « Le refus de la zakāt », p. 1"
+    },
+    {
+     "titre": "Le débat",
+     "texte": "ʿUmar : celui qui professe l'unicité voit sa vie et ses biens protégés, sauf si un droit le permet.\nAbū Bakr : « Par Allah, je combattrai celui qui établit une distinction entre la prière et la zakāt. »\nʿUmar comprend ensuite la justesse de cette décision.",
+     "ref": "Document « Le refus de la zakāt », p. 1"
+    },
+    {
+     "titre": "À retenir",
+     "texte": "Les Compagnons discutent face à une situation nouvelle. L'histoire rencontre ici le fiqh.",
+     "ref": "Document « Le refus de la zakāt », p. 1"
+    }
+   ],
+   "date": "vu le 22 et le 29 novembre"
+  },
+  {
+   "id": "histoire-25",
+   "titre": "Les guerres de la Ridda",
+   "sections": [
+    {
+     "titre": "La décision",
+     "texte": "Refuser la fragmentation. La mort du Prophète ﷺ ne met fin ni aux obligations ni à l'appartenance à la communauté.",
+     "ref": "Document « Préserver l'unité », p. 1"
+    },
+    {
+     "titre": "L'expédition d'Usāma",
+     "texte": "Vers le nord, sous un commandant jeune et contesté, que le Prophète ﷺ avait défendu. Abū Bakr la maintient malgré le danger : il affirme la continuité.",
+     "ref": "Document « Préserver l'unité », p. 1 à 2"
+    },
+    {
+     "titre": "Les régions",
+     "texte": "Najd, Yamāma, Baḥrayn, ʿUmān, Yémen. Khālid ibn al-Walīd reçoit plusieurs missions.",
+     "ref": "Document « Préserver l'unité », p. 2"
+    },
+    {
+     "titre": "La bataille de Yamāma",
+     "texte": "Contre Musaylima et les Banū Ḥanīfa. Le dernier refuge s'appelle « le jardin de la mort ». Musaylima est tué. Beaucoup de récitateurs du Coran (qurrāʾ) tombent.",
+     "ref": "Document « Préserver l'unité », p. 2 à 3"
+    },
+    {
+     "titre": "Le résultat",
+     "texte": "L'autorité du califat est rétablie et la péninsule largement réunifiée.",
+     "ref": "Document « Préserver l'unité », p. 5"
+    },
+    {
+     "titre": "À vérifier : la date de Yamāma",
+     "texte": "11 H / 632-633 dans le document. Fin 11 ou début 12 H sur la frise.",
+     "ref": "Document « Préserver l'unité », p. 2 ; frise « Abû Bakr as-Siddîq » (image du cours)"
+    }
+   ],
+   "date": "vu le 29 novembre"
+  },
+  {
+   "id": "histoire-26",
+   "titre": "Le rassemblement du Coran",
+   "sections": [
+    {
+     "titre": "Le risque",
+     "texte": "Le Coran était mémorisé et écrit, mais pas réuni en un seul corpus. Après Yamāma, ʿUmar craint la mort d'autres récitateurs.",
+     "ref": "Document « Préserver l'unité », p. 3"
+    },
+    {
+     "titre": "La décision",
+     "texte": "Abū Bakr hésite : comment faire ce que le Prophète ﷺ n'a pas fait ? ʿUmar répond que c'est un bien, et il accepte.",
+     "ref": "Document « Préserver l'unité », p. 4"
+    },
+    {
+     "titre": "Zayd ibn Thābit",
+     "texte": "Jeune, digne de confiance, ancien scribe de la Révélation. « Si l'on m'avait demandé de déplacer une montagne, cela ne m'aurait pas semblé plus lourd. »",
+     "ref": "Document « Préserver l'unité », p. 4"
+    },
+    {
+     "titre": "La méthode",
+     "texte": "Les supports écrits et la mémoire des hommes. Ce n'est pas un nouveau Coran.",
+     "ref": "Document « Préserver l'unité », p. 4"
+    },
+    {
+     "titre": "Les feuillets (ṣuḥuf)",
+     "texte": "Chez Abū Bakr, puis ʿUmar, puis sa fille Ḥafṣa.",
+     "ref": "Document « Préserver l'unité », p. 4"
+    },
+    {
+     "titre": "Ne pas confondre",
+     "texte": "Abū Bakr : rassembler et préserver.\nʿUthmān : établir et diffuser des copies de référence, à partir des feuillets de Ḥafṣa.",
+     "ref": "Document « Préserver l'unité », p. 5"
+    }
+   ],
+   "date": "vu le 29 novembre, le 6 et le 13 décembre"
+  },
+  {
+   "id": "histoire-ia-01",
+   "origine": "ia",
+   "titre": "Programme, méthode et premiers repères",
+   "date": "cours du 13 septembre 2026",
+   "sections": [
+    {
+     "titre": "Le programme en trois parties",
+     "texte": "1. L'Arabie avant l'islam et la période prophétique, jusqu'à la naissance de la Khilāfa.\n2. Les quatre califes : Abū Bakr, ʿUmar, ʿUthmān, ʿAlī.\n3. Les dynasties : Omeyyades, Abbassides, Andalousie, puis la transition vers l'Empire ottoman. En synthèse : Fatimides, Mamelouks, Seldjoukides.",
+     "ref": "Résumé IA du 13 septembre 2026, point 1"
+    },
+    {
+     "titre": "Islam et musulmans",
+     "texte": "L'islam est le message. L'histoire des musulmans concerne les personnes et les sociétés. Une faute d'un musulman ne s'attribue pas à l'islam.",
+     "ref": "Résumé IA du 13 septembre 2026, point 2"
+    },
+    {
+     "titre": "Un héritage",
+     "texte": "Comprendre ce qui s'est passé, identifier causes et conséquences, tirer des leçons, ne pas refaire les mêmes erreurs.",
+     "ref": "Résumé IA du 13 septembre 2026, point 3"
+    },
+    {
+     "titre": "Les compagnons",
+     "texte": "Respecter leur statut, présenter les faits dans leur contexte, ne pas juger ni prendre parti.",
+     "ref": "Résumé IA du 13 septembre 2026, point 4"
+    },
+    {
+     "titre": "Les cinq questions",
+     "texte": "Qui ? Quand ? Où ? Que s'est-il passé ? Quelles conséquences ?",
+     "ref": "Résumé IA du 13 septembre 2026, point 5"
+    },
+    {
+     "titre": "Le calendrier hégirien",
+     "texte": "Il est lunaire et part de la Hijra. Douze mois de 29 ou 30 jours. Quatre mois sont sacrés. Le jeûne et le pèlerinage se décalent dans le calendrier grégorien.",
+     "ref": "Résumé IA du 13 septembre 2026, point 6"
+    },
+    {
+     "titre": "La révélation progressive",
+     "texte": "Elle dure 23 années et accompagne les événements. La mort du Prophète ﷺ marque sa fin.",
+     "ref": "Résumé IA du 13 septembre 2026, point 7"
+    },
+    {
+     "titre": "La Hijra",
+     "texte": "Un départ de La Mecque vers Médine, sur ordre d'Allah. Elle ouvre une nouvelle société et une organisation politique et sociale.",
+     "ref": "Résumé IA du 13 septembre 2026, point 8"
+    },
+    {
+     "titre": "La ʿibra",
+     "texte": "La leçon tirée de ce qui est observé. Exemple : la sourate Yūsuf, avec la patience, les épreuves et la jalousie.",
+     "ref": "Résumé IA du 13 septembre 2026, point 9"
+    },
+    {
+     "titre": "À faire",
+     "texte": "Relire le document après chaque cours. Refaire les frises. Mémoriser les périodes, les dates et les lieux. Relier chaque événement à ses causes et conséquences. Lire, si possible, la sourate Yūsuf en français.",
+     "ref": "Résumé IA du 13 septembre 2026, travail à faire"
+    }
+   ]
+  },
+  {
+   "id": "histoire-ia-02",
+   "origine": "ia",
+   "titre": "La période de la Jāhiliyyah",
+   "date": "cours du 20 septembre 2026",
+   "sections": [
+    {
+     "titre": "Définition",
+     "texte": "La période avant la révélation de l'islam, en Arabie avant 610. Pas de date précise de début.\nLa fatra : la période sans révélation entre ʿĪsā (AS) et Muhammad ﷺ.",
+     "ref": "Résumé IA du 20 septembre 2026, point 1"
+    },
+    {
+     "titre": "Une ignorance religieuse et morale",
+     "texte": "Les Arabes maîtrisaient la poésie, la mémoire, le commerce, l'orientation par les astres et la généalogie. L'ignorance concerne surtout le tawḥīd, l'association et les injustices.",
+     "ref": "Résumé IA du 20 septembre 2026, point 2"
+    },
+    {
+     "titre": "La déviation",
+     "texte": "Ils connaissaient l'héritage d'Ibrāhīm (AS) et d'Ismāʿīl (AS), mais ont associé des divinités à Allah et adoré des statues.",
+     "ref": "Résumé IA du 20 septembre 2026, point 3"
+    },
+    {
+     "titre": "Le rôle de l'islam",
+     "texte": "Corriger les croyances, réformer les mœurs, supprimer les injustices, garder ou perfectionner les qualités.",
+     "ref": "Résumé IA du 20 septembre 2026, point 4"
+    },
+    {
+     "titre": "L'Arabie",
+     "texte": "La péninsule est plus vaste que l'Arabie saoudite actuelle : pays du Golfe, Yémen, déserts, montagnes, plateaux et oasis.",
+     "ref": "Résumé IA du 20 septembre 2026, point 5"
+    },
+    {
+     "titre": "Les voisins",
+     "texte": "L'Empire byzantin (Rūm), chrétien. L'Empire sassanide, les Perses (al-Furs). Au Yémen, Sabaʾ et Najrān. Al-Ḥabasha, l'Abyssinie, royaume chrétien.",
+     "ref": "Résumé IA du 20 septembre 2026, point 6"
+    },
+    {
+     "titre": "L'Abyssinie",
+     "texte": "Le Négus, roi juste, protège les musulmans persécutés. Jaʿfar (RA) récite la sourate Maryam devant lui. Une seconde migration suit.",
+     "ref": "Résumé IA du 20 septembre 2026, point 7"
+    },
+    {
+     "titre": "L'année de l'Éléphant",
+     "texte": "Abraha veut attaquer la Kaaba. L'éléphant refuse d'avancer, et des oiseaux portant des projectiles d'argile détruisent l'armée. C'est peu avant la naissance du Prophète ﷺ.",
+     "ref": "Résumé IA du 20 septembre 2026, point 8"
+    },
+    {
+     "titre": "Une société tribale",
+     "texte": "Pas de roi commun. La qabīlah est la tribu, le clan est un groupe familial plus proche. Le Prophète ﷺ est de Quraysh, des Banū Hāshim.",
+     "ref": "Résumé IA du 20 septembre 2026, point 9"
+    },
+    {
+     "titre": "Deux compagnons",
+     "texte": "Suhayb ar-Rūmī (RA), originaire de Byzance, abandonne ses biens pour émigrer.\nSalmān al-Fārisī (RA), originaire de Perse, propose de creuser un fossé.",
+     "ref": "Résumé IA du 20 septembre 2026, exemples"
+    },
+    {
+     "titre": "À faire",
+     "texte": "Lire l'histoire de Salmān al-Fārisī (RA) dans un ouvrage ou un article de référence. Consulter les cartes et les supports du cours.",
+     "ref": "Résumé IA du 20 septembre 2026, travail à faire"
+    }
+   ]
+  },
+  {
+   "id": "histoire-ia-03",
+   "origine": "ia",
+   "titre": "La société arabe et La Mecque avant l'islam",
+   "date": "cours du 27 septembre 2026",
+   "sections": [
+    {
+     "titre": "L'héritage arabe",
+     "texte": "L'islam garde et renforce les bonnes mœurs, et réforme les mauvaises pratiques. Ne pas généraliser : toutes les tribus ne pratiquaient pas l'infanticide.",
+     "ref": "Résumé IA du 27 septembre 2026, point 1"
+    },
+    {
+     "titre": "Les valeurs conservées",
+     "texte": "Générosité, hospitalité, courage, fidélité à la parole, protection, respect des engagements, éloquence, solidarité.",
+     "ref": "Résumé IA du 27 septembre 2026, point 2"
+    },
+    {
+     "titre": "Le pacte de protection",
+     "texte": "Conclu avant la révélation pour protéger les victimes d'injustice à La Mecque. Le Prophète ﷺ y a assisté dans sa jeunesse et a dit qu'il y participerait de nouveau.",
+     "ref": "Résumé IA du 27 septembre 2026, point 3"
+    },
+    {
+     "titre": "Les pratiques combattues",
+     "texte": "Infanticide, dévalorisation des filles, prêt à intérêt, certaines relations matrimoniales, jeux de hasard, boissons enivrantes, injustices envers les orphelins ou au nom de la tribu.",
+     "ref": "Résumé IA du 27 septembre 2026, point 4"
+    },
+    {
+     "titre": "Une réforme progressive",
+     "texte": "1. Purifier le cœur.\n2. Reconnaître son Seigneur.\n3. Établir la foi.\n4. Mettre en pratique les préceptes.",
+     "ref": "Résumé IA du 27 septembre 2026, point 5"
+    },
+    {
+     "titre": "Les trois catégories d'Arabes",
+     "texte": "Disparus : il n'en reste plus de traces.\nOriginels : Arabes du Sud, Yémen.\nArabisés : descendants d'Ismāʿīl (AS), qui a appris l'arabe auprès de la tribu de Jorum. Le Prophète ﷺ est de cette lignée, celle d'Adnan.\nAvant Adnan, la généalogie est incertaine.",
+     "ref": "Résumé IA du 27 septembre 2026, point 6"
+    },
+    {
+     "titre": "La Mecque",
+     "texte": "Ville ancienne, sanctuaire, lieu de pèlerinage et carrefour commercial. Ibrāhīm (AS) a élevé les fondations de la Kaaba.",
+     "ref": "Résumé IA du 27 septembre 2026, point 7"
+    },
+    {
+     "titre": "Les noms et le sacré",
+     "texte": "La Mecque est aussi appelée Bakka. Dans al-Masjid al-Ḥarām, ḥarām signifie sacré.",
+     "ref": "Résumé IA du 27 septembre 2026, point 8"
+    },
+    {
+     "titre": "Les croyances présentes",
+     "texte": "Ḥunafāʾ (monothéisme d'Ibrāhīm), chrétiens, juifs, mages ou zoroastriens, associateurs, Sabéens.\nPlus de 360 statues auraient été présentes autour de la Kaaba à l'aube de l'islam.",
+     "ref": "Résumé IA du 27 septembre 2026, point 9"
+    },
+    {
+     "titre": "Un nom corrigé par le cours",
+     "texte": "Le résumé écrit « Rāmūr Hay » pour celui qui introduit la première statue. Le cours écrit ʿAmr ibn Luḥayy.",
+     "ref": "Résumé IA du 27 septembre 2026, point 9 ; document « Cours 3 », p. 3 et 6"
+    }
+   ]
+  },
+  {
+   "id": "histoire-ia-04",
+   "origine": "ia",
+   "titre": "La révélation et la période prophétique",
+   "date": "cours du 4 octobre 2026",
+   "sections": [
+    {
+     "titre": "Les repères",
+     "texte": "De 610 environ à 632, soit environ 23 années : 13 à La Mecque et 10 à Médine.\nAvant l'Hégire, on date en années « avant l'Hégire » ou depuis le début de la révélation.",
+     "ref": "Résumé IA du 4 octobre 2026, point 1"
+    },
+    {
+     "titre": "Une révélation progressive",
+     "texte": "Elle accompagne les besoins, les questions et les épreuves. L'ordre de révélation n'est pas toujours l'ordre final du Coran. Jibrīl la transmet.",
+     "ref": "Résumé IA du 4 octobre 2026, point 2"
+    },
+    {
+     "titre": "Mecquoise ou médinoise",
+     "texte": "Mecquoise : avant l'Hégire. Médinoise : après l'Hégire. C'est la période qui compte, pas forcément le lieu.",
+     "ref": "Résumé IA du 4 octobre 2026, point 3"
+    },
+    {
+     "titre": "Les priorités à La Mecque",
+     "texte": "L'unicité d'Allah, le rejet du polythéisme, la prophétie, la résurrection, le Paradis, l'Enfer, les anges et le bon comportement. Peu de prescriptions détaillées.",
+     "ref": "Résumé IA du 4 octobre 2026, point 4"
+    },
+    {
+     "titre": "La première révélation",
+     "texte": "Dans la grotte de Ḥirāʾ, Jibrīl demande à Muhammad ﷺ de lire. Bouleversé, il retourne auprès de Khadīja (RA), qui le rassure. Un homme connaissant les anciens Livres confirme la venue d'un messager.",
+     "ref": "Résumé IA du 4 octobre 2026, point 5"
+    },
+    {
+     "titre": "L'accompagnement",
+     "texte": "La révélation enseigne peu à peu la croyance, l'adoration, les comportements et les règles. Elle connaît une période d'interruption.",
+     "ref": "Résumé IA du 4 octobre 2026, point 6"
+    },
+    {
+     "titre": "Les premiers musulmans",
+     "texte": "Khadīja (RA), la première. Abū Bakr (RA), le premier parmi les hommes. ʿAlī (RA), le premier parmi les enfants. Zayd ibn Ḥāritha (RA).",
+     "ref": "Résumé IA du 4 octobre 2026, point 7"
+    },
+    {
+     "titre": "L'opposition",
+     "texte": "Appel ciblé, puis public à Ṣafā, où Abū Lahab le rejette.\nEnsuite : deux émigrations en Abyssinie, boycott des Banū Hāshim, année de la tristesse (décès de Khadīja et d'Abū Ṭālib), Ṭāʾif, pacte d'al-ʿAqaba, préparation de l'Hégire.",
+     "ref": "Résumé IA du 4 octobre 2026, point 8"
+    },
+    {
+     "titre": "Muhājirūn et Anṣār",
+     "texte": "Les Muhājirūn émigrent de La Mecque. Les Anṣār, à Médine, les accueillent et les soutiennent.",
+     "ref": "Résumé IA du 4 octobre 2026, point 9"
+    },
+    {
+     "titre": "Lecture facultative",
+     "texte": "L'extrait sur la révélation dans « Initiation au Coran » de Muhammad ʿAbdullah Draz.",
+     "ref": "Résumé IA du 4 octobre 2026, travail à faire"
+    }
+   ]
+  },
+  {
+   "id": "histoire-ia-05",
+   "origine": "ia",
+   "titre": "La période médinoise : la communauté et les événements",
+   "date": "cours du 11 octobre 2026",
+   "sections": [
+    {
+     "titre": "Yathrib devient Médine",
+     "texte": "La Hijra a lieu en 622. Yathrib prend le nom de Médine.",
+     "ref": "Résumé IA du 11 octobre 2026, point 1"
+    },
+    {
+     "titre": "Muhājirūn et Anṣār",
+     "texte": "Les Anṣār viennent notamment des tribus d'Aws et de Khazraj. Un pacte de fraternité unit les croyants par la foi.",
+     "ref": "Résumé IA du 11 octobre 2026, point 2"
+    },
+    {
+     "titre": "Le pacte de citoyenneté",
+     "texte": "Il rend les habitants solidaires face aux menaces extérieures, quelles que soient leur tribu ou leur religion. Les hypocrites affichent l'islam mais gardent la mécréance dans leur cœur.",
+     "ref": "Résumé IA du 11 octobre 2026, point 3"
+    },
+    {
+     "titre": "La nouvelle communauté",
+     "texte": "Le Prophète ﷺ construit la mosquée et établit des règles. La direction de la prière passe de Jérusalem à La Mecque.",
+     "ref": "Résumé IA du 11 octobre 2026, point 4"
+    },
+    {
+     "titre": "Le Coran médinois",
+     "texte": "Prière, zakāt, jeûne, tazkiya, licite et illicite, hypocrites.",
+     "ref": "Résumé IA du 11 octobre 2026, point 5"
+    },
+    {
+     "titre": "Des affrontements défensifs",
+     "texte": "Présentés comme préventifs ou défensifs. Distinguer ghazwa et sariyya, plutôt que tout appeler « bataille ».",
+     "ref": "Résumé IA du 11 octobre 2026, point 6"
+    },
+    {
+     "titre": "Badr",
+     "texte": "Liée à la récupération des biens laissés à La Mecque. Abū Sufyān détourne la caravane et appelle Quraysh. Victoire accordée par Allah.",
+     "ref": "Résumé IA du 11 octobre 2026, point 7"
+    },
+    {
+     "titre": "Uhud",
+     "texte": "La revanche de Quraysh. Une partie des archers quitte sa position, et l'ennemi prend les musulmans à revers. Ḥamza (RA) meurt.",
+     "ref": "Résumé IA du 11 octobre 2026, point 7"
+    },
+    {
+     "titre": "Al-Aḥzāb, le Fossé",
+     "texte": "An 5 de l'Hégire. Une coalition vise Médine. Salmān al-Fārisī (RA) propose le fossé. Un vent violent fait partir le camp adverse.",
+     "ref": "Résumé IA du 11 octobre 2026, point 7"
+    },
+    {
+     "titre": "Hudaybiyyah",
+     "texte": "Pas d'entrée à La Mecque cette année-là, retour l'année suivante, renvoi de certaines personnes, trêve de dix ans. Le Prophète ﷺ suit le conseil de Umm Salama (RA).",
+     "ref": "Résumé IA du 11 octobre 2026, point 8"
+    },
+    {
+     "titre": "La conquête de La Mecque",
+     "texte": "La trêve est rompue par une attaque contre des alliés. Le Prophète ﷺ pardonne largement, même à Wahshī. La Kaaba est nettoyée des statues.",
+     "ref": "Résumé IA du 11 octobre 2026, point 9"
+    },
+    {
+     "titre": "Les versets cités",
+     "texte": "Al-Ḥajj, 38-39 : l'autorisation donnée à ceux qui sont injustement combattus. Al-Anfāl, 41 : Badr. Al-Aḥzāb, sourate 33 : les Coalisés.",
+     "ref": "Résumé IA du 11 octobre 2026, références citées"
+    }
+   ]
+  },
+  {
+   "id": "histoire-ia-06",
+   "origine": "ia",
+   "titre": "De la conquête de La Mecque aux derniers jours du Prophète ﷺ",
+   "date": "cours du 18 octobre 2026",
+   "sections": [
+    {
+     "titre": "Lire la frise",
+     "texte": "Situer, relier les personnes et les événements, comprendre les conséquences. L'histoire ne se résume pas aux batailles.",
+     "ref": "Résumé IA du 18 octobre 2026, point 1"
+    },
+    {
+     "titre": "Des conflits défensifs",
+     "texte": "Des réponses à des attaques, à des violations de traités ou à des menaces.",
+     "ref": "Résumé IA du 18 octobre 2026, point 2"
+    },
+    {
+     "titre": "La conquête de La Mecque",
+     "texte": "Le pacte de Ḥudaybiyya est rompu par l'attaque d'une tribu alliée. Pas de véritable combat, et un pardon général.",
+     "ref": "Résumé IA du 18 octobre 2026, point 3"
+    },
+    {
+     "titre": "Ḥunayn et Ṭāʾif",
+     "texte": "À Ḥunayn, les musulmans sont impressionnés par leur nombre : la victoire est accordée par Allah. Ṭāʾif est assiégée, puis devient un territoire musulman.",
+     "ref": "Résumé IA du 18 octobre 2026, point 4"
+    },
+    {
+     "titre": "L'année des délégations",
+     "texte": "Des tribus viennent à Médine pour une protection, une alliance, une garantie de sécurité, la jizya ou une conversion.",
+     "ref": "Résumé IA du 18 octobre 2026, point 5"
+    },
+    {
+     "titre": "Après la mort du Prophète ﷺ",
+     "texte": "Certaines tribus refusent de reconnaître Abū Bakr (RA), cessent de payer la zakat ou apostasient.",
+     "ref": "Résumé IA du 18 octobre 2026, point 6"
+    },
+    {
+     "titre": "Tabūk",
+     "texte": "La dernière expédition, dite « de la difficulté » : chaleur, manque de montures et de nourriture, période des récoltes. Pas de combat.\nElle distingue les sincères des hypocrites. Trois compagnons, dont Kaʿb ibn Mālik (RA), sont mis à l'écart cinquante jours avant l'acceptation de leur repentir.",
+     "ref": "Résumé IA du 18 octobre 2026, point 7"
+    },
+    {
+     "titre": "Les pèlerinages",
+     "texte": "Abū Bakr (RA) dirige un pèlerinage avec environ trois cents musulmans. ʿAlī (RA) transmet le début d'At-Tawbah.\nLe pèlerinage d'adieu a lieu en l'an 10. Verset cité comme le dernier : Al-Māʾida, 3.",
+     "ref": "Résumé IA du 18 octobre 2026, point 8"
+    },
+    {
+     "titre": "La maladie",
+     "texte": "En l'an 11. Abū Bakr (RA) dirige la prière. Les savants ont discuté si cela désigne le successeur.",
+     "ref": "Résumé IA du 18 octobre 2026, point 8"
+    },
+    {
+     "titre": "Les versets cités",
+     "texte": "At-Tawbah, 80 : les hypocrites. At-Tawbah, 109 : la mosquée des hypocrites.",
+     "ref": "Résumé IA du 18 octobre 2026, références citées"
+    }
+   ]
+  },
+  {
+   "id": "histoire-ia-07",
+   "origine": "ia",
+   "titre": "Le décès du Prophète ﷺ et la transition vers le califat",
+   "date": "cours du 25 octobre 2026",
+   "sections": [
+    {
+     "titre": "Le décès",
+     "texte": "Un lundi, à 63 ans et quatre jours. Il n'y aura plus de prophète après lui. Le retour de ʿĪsā (AS) n'est pas l'envoi d'un nouveau prophète.",
+     "ref": "Résumé IA du 25 octobre 2026, point 1"
+    },
+    {
+     "titre": "Les signes",
+     "texte": "Iʿtikāf prolongé, Coran révisé deux fois avec Jibrīl (AS), pèlerinage annoncé comme peut-être le dernier, visites aux martyrs de Uḥud et à al-Baqīʿ, recommandations.",
+     "ref": "Résumé IA du 25 octobre 2026, point 2"
+    },
+    {
+     "titre": "La révision du Coran",
+     "texte": "Elle confirme l'ordre des sourates et l'intégralité de la révélation.",
+     "ref": "Résumé IA du 25 octobre 2026, point 3"
+    },
+    {
+     "titre": "Les visites aux tombes",
+     "texte": "Rappeler la mort et invoquer pour les défunts. Les tombes ne doivent pas devenir des lieux de prière.",
+     "ref": "Résumé IA du 25 octobre 2026, point 4"
+    },
+    {
+     "titre": "La maladie",
+     "texte": "Il continue à diriger la prière plusieurs jours, puis demande à Abu Bakr (RA) de la diriger. Il séjourne dans la chambre de ʿĀʾisha (RA), avec l'accord de ses autres épouses.",
+     "ref": "Résumé IA du 25 octobre 2026, point 5"
+    },
+    {
+     "titre": "Les recommandations",
+     "texte": "La prière, le respect des femmes, le soin des Ansar, ne pas faire de sa tombe un lieu de prière, rester attaché à la religion, ne pas se diviser.",
+     "ref": "Résumé IA du 25 octobre 2026, point 6"
+    },
+    {
+     "titre": "L'armée d'Usāma ibn Zayd (RA)",
+     "texte": "Il est jeune, et certains s'interrogent. Le Prophète ﷺ défend sa nomination, et Abu Bakr (RA) la maintient.",
+     "ref": "Résumé IA du 25 octobre 2026, point 7"
+    },
+    {
+     "titre": "Les derniers instants",
+     "texte": "« La prière, la prière. » Il utilise le siwāk préparé par ʿĀʾisha (RA). Sa tête repose contre elle.",
+     "ref": "Résumé IA du 25 octobre 2026, point 8"
+    },
+    {
+     "titre": "Le rappel d'Abu Bakr (RA)",
+     "texte": "ʿUmar (RA), sous le choc, refuse d'y croire. Abu Bakr récite : « Muhammad n'est qu'un Messager ; des messagers sont passés avant lui… »",
+     "ref": "Résumé IA du 25 octobre 2026, point 9"
+    },
+    {
+     "titre": "La Saqīfa",
+     "texte": "Les Ansar se réunissent pour la succession. Ils craignent les anciens conflits et la division. Abu Bakr (RA) et ʿUmar (RA) les rejoignent.",
+     "ref": "Résumé IA du 25 octobre 2026, point 10"
+    },
+    {
+     "titre": "La date",
+     "texte": "Le résumé donne le 12e jour d'un mois incertain. Le document donne le 12 ou le 13 Rabīʿ I de l'an 11 H.",
+     "ref": "Résumé IA du 25 octobre 2026, point 1 ; document « La révélation », p. 4"
+    },
+    {
+     "titre": "À vérifier : la durée de la maladie",
+     "texte": "Environ 13 ou 14 jours ici et dans la Synthèse chronologique du cours, treize jours dans le résumé du 18 octobre (point 8).",
+     "ref": "Résumé IA du 25 octobre 2026, point 5"
+    }
+   ]
+  },
+  {
+   "id": "histoire-ia-08",
+   "origine": "ia",
+   "titre": "La succession et la naissance du califat : premières notions",
+   "date": "cours du 8 novembre 2026",
+   "sections": [
+    {
+     "titre": "La période",
+     "texte": "Les califes bien guidés : de 632 à 661, une trentaine d'années. Ensuite viennent une année de réconciliation, puis les dynasties.",
+     "ref": "Résumé IA du 8 novembre 2026, point 1"
+    },
+    {
+     "titre": "Le sens du califat",
+     "texte": "Khalīfa : successeur, pour gérer l'État et les affaires des musulmans, pas pour la prophétie.",
+     "ref": "Résumé IA du 8 novembre 2026, point 2"
+    },
+    {
+     "titre": "Al-Rāshidūn",
+     "texte": "« Les bien guidés. » Un titre honorifique pour les quatre califes. Certains savants l'ont étendu à Al-Hassan ou à Omar ibn ʿAbd al-ʿAzīz, sans unanimité.",
+     "ref": "Résumé IA du 8 novembre 2026, point 3"
+    },
+    {
+     "titre": "Le choc",
+     "texte": "Abou Bakr (RA) rappelle que Muhammad ﷺ est mort, et qu'Allah est vivant et ne meurt pas.",
+     "ref": "Résumé IA du 8 novembre 2026, point 4"
+    },
+    {
+     "titre": "Choisir un dirigeant",
+     "texte": "Il y a un risque de retour des divisions entre Aws et Khazraj. Les compagnons font un ijtihād.",
+     "ref": "Résumé IA du 8 novembre 2026, point 5"
+    },
+    {
+     "titre": "La Saqīfa",
+     "texte": "Pas une réunion secrète. Critères discutés : ancienneté, rôle auprès du Prophète ﷺ, unité, appartenance à Quraysh, reconnaissance par les tribus.",
+     "ref": "Résumé IA du 8 novembre 2026, point 6"
+    },
+    {
+     "titre": "La bayʿah",
+     "texte": "Un engagement réciproque. Abou Bakr demande à être corrigé s'il ne suit pas les voies d'Allah.",
+     "ref": "Résumé IA du 8 novembre 2026, point 7"
+    },
+    {
+     "titre": "Sunnites et chiites",
+     "texte": "Sunnites : discussions et bayʿah ; diriger la prière n'est pas forcément une désignation. Chiites : Ali (RA) devait succéder. Shīʿah signifie à l'origine « partisans ».",
+     "ref": "Résumé IA du 8 novembre 2026, point 8"
+    },
+    {
+     "titre": "Le respect des compagnons",
+     "texte": "Préserver sa langue et étudier ces événements avec justice.",
+     "ref": "Résumé IA du 8 novembre 2026, point 9"
+    },
+    {
+     "titre": "À faire",
+     "texte": "Pour chacun des quatre califes : nom complet, ordre de succession, relation avec le Prophète ﷺ, dates de début et de fin du califat.",
+     "ref": "Résumé IA du 8 novembre 2026, travail à faire"
+    }
+   ]
+  },
+  {
+   "id": "histoire-ia-09",
+   "origine": "ia",
+   "titre": "La Saqīfa, la bayʿa et les conceptions du califat",
+   "date": "cours du 15 novembre 2026",
+   "sections": [
+    {
+     "titre": "La question",
+     "texte": "Qui dirige, comment est-il désigné, avec quelle autorité ? Le Prophète ﷺ n'a pas désigné explicitement un successeur, mais a donné des indications, comme la direction de la prière.",
+     "ref": "Résumé IA du 15 novembre 2026, point 1"
+    },
+    {
+     "titre": "La shūrā",
+     "texte": "La consultation, déjà pratiquée par le Prophète ﷺ. L'urgence s'explique par la crainte de troubles à Médine.",
+     "ref": "Résumé IA du 15 novembre 2026, point 2"
+    },
+    {
+     "titre": "Deux étapes",
+     "texte": "1. Une première bayʿa à la Saqīfa.\n2. Une bayʿa publique, le lendemain à la mosquée.",
+     "ref": "Résumé IA du 15 novembre 2026, point 3"
+    },
+    {
+     "titre": "La bayʿa",
+     "texte": "Reconnaître l'autorité, soutenir le dirigeant, accepter une direction commune.",
+     "ref": "Résumé IA du 15 novembre 2026, point 4"
+    },
+    {
+     "titre": "Les limites du calife",
+     "texte": "Pas de révélation, pas de prophétie. Le titre Amīr al-Muʾminīn, « chef des croyants », apparaît ensuite.",
+     "ref": "Résumé IA du 15 novembre 2026, point 5"
+    },
+    {
+     "titre": "Sunnites et chiites",
+     "texte": "Sunnites : consultation et reconnaissance. Chiites : l'imāma liée à ʿAlī et à Fāṭima ; les duodécimains attendent un dernier imam, al-Mahdī.",
+     "ref": "Résumé IA du 15 novembre 2026, point 6"
+    },
+    {
+     "titre": "L'absence de ʿAlī (RA)",
+     "texte": "Il s'occupe des funérailles. Cette absence ne prouve pas une opposition.",
+     "ref": "Résumé IA du 15 novembre 2026, point 7"
+    },
+    {
+     "titre": "Les premiers défis",
+     "texte": "Engagements remis en cause, refus de la zakāt, prétendants à la prophétie.",
+     "ref": "Résumé IA du 15 novembre 2026, point 8"
+    }
+   ]
+  },
+  {
+   "id": "histoire-ia-10",
+   "origine": "ia",
+   "titre": "Le califat d'Abou Bakr aṣ-Ṣiddīq",
+   "date": "cours du 22 novembre 2026",
+   "sections": [
+    {
+     "titre": "Qui est-il ?",
+     "texte": "« Abou Bakr » est une kunya. Des Banū Taym, premier homme à embrasser l'islam. Aṣ-Ṣiddīq : pour sa véracité, notamment lors du voyage nocturne.",
+     "ref": "Résumé IA du 22 novembre 2026, point 1"
+    },
+    {
+     "titre": "Sa proximité avec le Prophète ﷺ",
+     "texte": "Avant l'islam, pendant la Hijra et dans la grotte. Le verset le désigne par le mot ṣāḥib.",
+     "ref": "Résumé IA du 22 novembre 2026, point 2"
+    },
+    {
+     "titre": "Une autorité fragile",
+     "texte": "Les chefs de tribus gardent leur influence. Certaines tribus reconnaissaient le Prophète ﷺ, mais pas Abou Bakr.",
+     "ref": "Résumé IA du 22 novembre 2026, point 3"
+    },
+    {
+     "titre": "Les causes de la Ridda",
+     "texte": "Abandon de l'islam, refus de son autorité, refus de la zakat, faux prophètes comme Musaylima et Ṭulayḥa.",
+     "ref": "Résumé IA du 22 novembre 2026, point 4"
+    },
+    {
+     "titre": "La fraternité",
+     "texte": "L'islam régule l'esprit tribal et le dépasse par une fraternité fondée sur la foi.",
+     "ref": "Résumé IA du 22 novembre 2026, point 5"
+    },
+    {
+     "titre": "Cinq réalisations",
+     "texte": "1. L'unité de la communauté.\n2. La lutte contre l'apostasie.\n3. Le maintien de la zakat.\n4. L'armée d'Usāma.\n5. Le rassemblement du Coran.",
+     "ref": "Résumé IA du 22 novembre 2026, point 6"
+    },
+    {
+     "titre": "La zakat",
+     "texte": "Un droit attaché aux biens. L'abandonner aurait créé un précédent.",
+     "ref": "Résumé IA du 22 novembre 2026, point 7"
+    },
+    {
+     "titre": "Le rôle du calife",
+     "texte": "Il n'est ni prophète ni infaillible. Il s'appuie sur le Coran, la Sunnah et la consultation.",
+     "ref": "Résumé IA du 22 novembre 2026, point 8"
+    }
+   ]
+  },
+  {
+   "id": "histoire-ia-11",
+   "origine": "ia",
+   "titre": "Les premières réalisations d'Abu Bakr",
+   "date": "cours du 29 novembre 2026",
+   "sections": [
+    {
+     "titre": "Le défi",
+     "texte": "Maintenir l'unité et empêcher le retour à un fonctionnement tribal.",
+     "ref": "Résumé IA du 29 novembre 2026, point 1"
+    },
+    {
+     "titre": "La zakāt",
+     "texte": "Une obligation, sur l'or, l'argent, le bétail, les récoltes et les fruits. Elle est redistribuée et a un sens de purification.",
+     "ref": "Résumé IA du 29 novembre 2026, point 2"
+    },
+    {
+     "titre": "Religieux et politique",
+     "texte": "La refuser, c'est refuser une obligation et contester l'autorité du calife.",
+     "ref": "Résumé IA du 29 novembre 2026, point 3"
+    },
+    {
+     "titre": "La consultation",
+     "texte": "ʿUmar s'interroge, Abu Bakr ne sépare pas les obligations. Le cours rattache cet échange à l'ijtihād.",
+     "ref": "Résumé IA du 29 novembre 2026, point 4"
+    },
+    {
+     "titre": "Les guerres de la Ridda",
+     "texte": "Émissaires et avertissements d'abord. Ceux qui reviennent sur leur décision ont la vie sauve. Khalid ibn al-Walīd joue un rôle important.",
+     "ref": "Résumé IA du 29 novembre 2026, point 5"
+    },
+    {
+     "titre": "L'armée d'Usāma",
+     "texte": "Vers le nord, contre les Byzantins. Son départ montre aux tribus que la communauté reste organisée.",
+     "ref": "Résumé IA du 29 novembre 2026, point 6"
+    },
+    {
+     "titre": "Al-Yamāma",
+     "texte": "Contre Musaylima et les Banū Ḥanīfa. Beaucoup de mémorisateurs meurent.",
+     "ref": "Résumé IA du 29 novembre 2026, point 7"
+    },
+    {
+     "titre": "Le rassemblement du Coran",
+     "texte": "Décidé au nom de l'intérêt général (maṣlaḥa), avec Zayd ibn Thābit.",
+     "ref": "Résumé IA du 29 novembre 2026, point 8"
+    },
+    {
+     "titre": "Les versets cités",
+     "texte": "At-Tawbah, 60 : les bénéficiaires de la zakāt. At-Tawbah, 103 : le prélèvement et la purification.",
+     "ref": "Résumé IA du 29 novembre 2026, références citées"
+    }
+   ]
+  },
+  {
+   "id": "histoire-ia-12",
+   "origine": "ia",
+   "titre": "La première compilation du Coran",
+   "date": "cours du 6 décembre 2026",
+   "sections": [
+    {
+     "titre": "La cause",
+     "texte": "Les morts de Yamâmah. Les écrits existaient, mais dispersés.",
+     "ref": "Résumé IA du 6 décembre 2026, point 1"
+    },
+    {
+     "titre": "Mémoriser et pratiquer",
+     "texte": "Les compagnons cherchaient d'abord à comprendre et à appliquer. Tous ne connaissaient pas le Coran entier par cœur.",
+     "ref": "Résumé IA du 6 décembre 2026, point 2"
+    },
+    {
+     "titre": "La décision",
+     "texte": "Abou Bakr hésite, puis accepte au nom de la maṣlaḥah, l'intérêt général.",
+     "ref": "Résumé IA du 6 décembre 2026, point 3"
+    },
+    {
+     "titre": "Zayd ibn Thâbit",
+     "texte": "Secrétaire du Prophète ﷺ, mémorisateur, présent à la dernière récitation complète. Ne pas le confondre avec Zayd ibn Hârithah.",
+     "ref": "Résumé IA du 6 décembre 2026, point 4"
+    },
+    {
+     "titre": "Les supports",
+     "texte": "Parchemins, feuilles, morceaux de palmier, ossements. L'ordre final était déjà établi.",
+     "ref": "Résumé IA du 6 décembre 2026, point 5"
+    },
+    {
+     "titre": "La vérification",
+     "texte": "1. La mémoire collective.\n2. Les écrits faits du vivant du Prophète ﷺ.\n3. Deux témoins pour chaque passage écrit.",
+     "ref": "Résumé IA du 6 décembre 2026, point 6"
+    },
+    {
+     "titre": "Le résultat",
+     "texte": "Des feuillets complets et dans l'ordre, non reliés, sans numéros de versets.",
+     "ref": "Résumé IA du 6 décembre 2026, point 7"
+    },
+    {
+     "titre": "Abou Bakr et ʿUthmân",
+     "texte": "D'abord le rassemblement (al-jamʿ). Plus tard, des copies à partir du corpus gardé par Hafṣah, envoyées avec des récitateurs.",
+     "ref": "Résumé IA du 6 décembre 2026, point 8"
+    },
+    {
+     "titre": "Aḥruf et lectures",
+     "texte": "Les sept aḥruf : des formes autorisées de la révélation. Les dix lectures : les récitations transmises. Ce sont deux notions différentes.",
+     "ref": "Résumé IA du 6 décembre 2026, point 9"
+    },
+    {
+     "titre": "À faire",
+     "texte": "Réécouter le cours. Prendre des notes sur la différence entre le rassemblement, les copies de ʿUthmân, les aḥruf et les lectures.",
+     "ref": "Résumé IA du 6 décembre 2026, travail à faire"
+    }
+   ]
+  },
+  {
+   "id": "histoire-ia-13",
+   "origine": "ia",
+   "titre": "Du rassemblement du Coran à la succession de ʿUmar",
+   "date": "cours du 13 décembre 2026",
+   "sections": [
+    {
+     "titre": "Le premier rassemblement",
+     "texte": "Chercher, réunir, ordonner et conserver des feuilles (ṣuḥuf). Gardées par Abū Bakr, puis ʿUmar, puis Ḥafṣa.",
+     "ref": "Résumé IA du 13 décembre 2026, point 1"
+    },
+    {
+     "titre": "L'écriture ancienne",
+     "texte": "Texte continu, sans séparation des versets, sans points ni vocalisation.",
+     "ref": "Résumé IA du 13 décembre 2026, point 2"
+    },
+    {
+     "titre": "Le besoin sous ʿUthmān",
+     "texte": "Des divergences de récitation entre des groupes venus de différentes armées.",
+     "ref": "Résumé IA du 13 décembre 2026, point 3"
+    },
+    {
+     "titre": "Les copies",
+     "texte": "Une commission reproduit la copie de Ḥafṣa. Chaque copie part avec un récitant.",
+     "ref": "Résumé IA du 13 décembre 2026, point 4"
+    },
+    {
+     "titre": "La différence",
+     "texte": "Abū Bakr : rassembler ce qui était dispersé.\nʿUthmān : reproduire et diffuser des copies officielles.",
+     "ref": "Résumé IA du 13 décembre 2026, point 5"
+    },
+    {
+     "titre": "L'évolution du muṣḥaf",
+     "texte": "Les points et les voyelles sont ajoutés plus tard. Ce n'est pas une falsification : la mémorisation et la transmission orale accompagnent l'écrit.",
+     "ref": "Résumé IA du 13 décembre 2026, point 6"
+    },
+    {
+     "titre": "La fin d'Abū Bakr",
+     "texte": "Deux ans et quelques mois de califat. Il consulte plusieurs Compagnons, puis recommande ʿUmar, sans l'imposer. ʿUmar devient calife en l'an 13.",
+     "ref": "Résumé IA du 13 décembre 2026, point 7"
+    },
+    {
+     "titre": "ʿUmar ibn al-Khaṭṭāb",
+     "texte": "Surnommé al-Fārūq, celui qui distingue le vrai du faux. D'abord opposé à l'islam, il en devient un grand soutien. Environ dix ans de califat.",
+     "ref": "Résumé IA du 13 décembre 2026, point 8"
+    },
+    {
+     "titre": "Pas un héritage",
+     "texte": "Ni Abū Bakr ni ʿUmar n'ont désigné leur fils.",
+     "ref": "Résumé IA du 13 décembre 2026, point 9"
+    }
+   ]
+  },
+  {
+   "id": "histoire-tab-01",
+   "origine": "tableau",
+   "titre": "Les grandes périodes et les quatre califes",
+   "sections": [
+    {
+     "titre": "La frise générale",
+     "texte": "",
+     "ref": "Frise générale (image du cours)",
+     "colonnes": [
+      "Période",
+      "Dates"
+     ],
+     "lignes": [
+      {
+       "c": [
+        "Histoire avant l'avènement de l'islam",
+        "Repère 571"
+       ]
+      },
+      {
+       "c": [
+        "Période prophétique",
+        "610 à 632"
+       ]
+      },
+      {
+       "c": [
+        "Califes bien guidés",
+        "632 à 661"
+       ]
+      },
+      {
+       "c": [
+        "Dynasties musulmanes",
+        "À partir de 661, repère 1517"
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Les quatre califes bien guidés",
+     "texte": "",
+     "ref": "Tableau et frise « La période des quatre califes bien guidés » (images du cours)",
+     "colonnes": [
+      "Calife",
+      "Hégire",
+      "Ère commune",
+      "Durée"
+     ],
+     "lignes": [
+      {
+       "c": [
+        "Abū Bakr as-Ṣiddīq",
+        "11 à 13 H",
+        "632 à 634",
+        "2 ans"
+       ]
+      },
+      {
+       "c": [
+        "ʿUmar ibn al-Khaṭṭāb",
+        "13 à 23 H",
+        "634 à 644",
+        "10 ans"
+       ]
+      },
+      {
+       "c": [
+        "ʿUthmān ibn ʿAffān",
+        "23 à 35 H",
+        "644 à 656",
+        "12 ans"
+       ]
+      },
+      {
+       "c": [
+        "ʿAlī ibn Abī Ṭālib",
+        "35 à 40 H",
+        "656 à 661",
+        "5 ans"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "histoire-tab-02",
+   "origine": "tableau",
+   "titre": "Le califat d'Abū Bakr, année par année",
+   "sections": [
+    {
+     "titre": "De 11 à 13 H",
+     "texte": "",
+     "ref": "Frise « Abû Bakr as-Siddîq » (image du cours)",
+     "colonnes": [
+      "Événement",
+      "Date",
+      "À retenir"
+     ],
+     "lignes": [
+      {
+       "c": [
+        "1. L'allégeance (bayʿa)",
+        "11 H / 632",
+        "La Saqīfa des Banū Sāʿida, puis l'allégeance générale à la mosquée"
+       ]
+      },
+      {
+       "c": [
+        "2. L'armée d'Usāma ibn Zayd",
+        "11 H / 632",
+        "Abū Bakr exécute l'ordre du Prophète ﷺ malgré le danger"
+       ]
+      },
+      {
+       "c": [
+        "3. La défense de Médine",
+        "11 H / 632",
+        "Refus de la zakāt, combat de Dhū l-Qaṣṣa"
+       ]
+      },
+      {
+       "c": [
+        "4. Les onze étendards contre la ridda",
+        "11 H / 632",
+        "Buzākha contre Ṭulayḥa, soumission des Banū Tamīm"
+       ]
+      },
+      {
+       "c": [
+        "5. La bataille d'al-Yamāma",
+        "Fin 11 ou début 12 H",
+        "Mort de Musaylima, beaucoup de mémorisateurs du Coran tombent"
+       ]
+      },
+      {
+       "c": [
+        "6. Le rassemblement du Coran",
+        "12 H / 633",
+        "Zayd ibn Thābit réunit les ṣuḥuf, gardées chez Abū Bakr"
+       ]
+      },
+      {
+       "c": [
+        "7. Khālid ibn al-Walīd en Irak",
+        "12 H / 633",
+        "Dhāt as-Salāsil, al-Walaja, Ullayṣ, capitulation d'al-Ḥīra"
+       ]
+      },
+      {
+       "c": [
+        "8. Quatre armées vers la Syrie",
+        "13 H / 634",
+        "Khālid les rejoint, victoire d'Ajnadayn"
+       ]
+      },
+      {
+       "c": [
+        "9. Mort d'Abū Bakr",
+        "13 H / 634",
+        "Il a désigné ʿUmar pour lui succéder"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "histoire-1-introduction",
+   "titre": "Quiz 1 : méthode et calendrier",
+   "questions": [
+    {
+     "question": "Lequel de ces mois est sacré ?",
+     "choix": [
+      "Ramaḍān",
+      "Rajab",
+      "Shaʿbān",
+      "Ṣafar"
+     ],
+     "bonne": 1,
+     "explication": "Les autres sont Muḥarram, Dhū al-Qaʿda et Dhū al-Ḥijja.",
+     "source": "Document « Cours 1 », p. 10"
+    },
+    {
+     "question": "Sous quel calife l'ère hégirienne est-elle adoptée ?",
+     "choix": [
+      "Abū Bakr",
+      "ʿUthmān",
+      "ʿAlī",
+      "ʿUmar ibn al-Khaṭṭāb"
+     ],
+     "bonne": 3,
+     "explication": "Vers 17 H / 638, après consultation.",
+     "source": "Document « Cours 1 », p. 11"
+    },
+    {
+     "question": "Quels sont les trois fils rouges du cours ?",
+     "choix": [
+      "Le lieu, le temps, les événements",
+      "Les dates, les batailles, les dynasties",
+      "Le Coran, la Sunna, la poésie",
+      "La cause, la date, le nom"
+     ],
+     "bonne": 0,
+     "explication": "Où, quand, que s'est-il passé, et avec quelles conséquences.",
+     "source": "Document « Cours 1 », p. 1"
+    },
+    {
+     "question": "Que signifie ʿibra ?",
+     "choix": [
+      "Compter les années",
+      "Réciter une généalogie",
+      "Prêter allégeance",
+      "Tirer un enseignement de ce que l'on observe"
+     ],
+     "bonne": 3,
+     "explication": "Le terme se trouve dans la sourate Yūsuf, verset 111.",
+     "source": "Document « Cours 1 », p. 4"
+    },
+    {
+     "question": "L'Hégire a-t-elle eu lieu le 1er Muḥarram ?",
+     "choix": [
+      "Oui, en 610",
+      "Oui, en 638",
+      "Non, Muḥarram est seulement le premier mois de l'année",
+      "Oui, d'où le début de l'année"
+     ],
+     "bonne": 2,
+     "explication": "L'Hégire est l'événement à partir duquel on compte les années.",
+     "source": "Document « Cours 1 », p. 11"
+    },
+    {
+     "question": "Quelle forme prend l'examen final ?",
+     "choix": [
+      "Un oral de dix minutes",
+      "Un dossier à rendre",
+      "Un écrit sur table, surveillé",
+      "Un QCM à la maison"
+     ],
+     "bonne": 2,
+     "explication": "Il faut montrer qu'on comprend la progression historique.",
+     "source": "Document « Présentation et méthodologie », p. 3"
+    },
+    {
+     "question": "Combien de jours compte l'année hégirienne ?",
+     "choix": [
+      "365 ou 366",
+      "354 ou 355",
+      "360",
+      "340 ou 341"
+     ],
+     "bonne": 1,
+     "explication": "Elle est plus courte de 10 à 11 jours que l'année grégorienne.",
+     "source": "Document « Cours 1 », p. 9"
+    }
+   ]
+  },
+  {
+   "id": "histoire-2-arabie-avant-islam",
+   "titre": "Quiz 2 : l'Arabie avant l'islam",
+   "questions": [
+    {
+     "question": "Que signifie al-ʿArab al-mustaʿriba ?",
+     "choix": [
+      "Les Arabes disparus",
+      "Les Arabes arabisés",
+      "Les Arabes originels",
+      "Les Arabes nomades"
+     ],
+     "bonne": 1,
+     "explication": "Disparus : al-bāʾida. Originels : al-ʿāriba.",
+     "source": "Document « Cours 2 », p. 4"
+    },
+    {
+     "question": "Quelles sont les deux grandes puissances voisines ?",
+     "choix": [
+      "L'Empire byzantin et l'Empire sassanide",
+      "L'Empire ottoman et l'Empire byzantin",
+      "Les Omeyyades et les Abbassides",
+      "Le Yémen et l'Abyssinie"
+     ],
+     "bonne": 0,
+     "explication": "L'Arabie n'est pas coupée du monde.",
+     "source": "Document « Cours 2 », p. 3"
+    },
+    {
+     "question": "Quelle ville deviendra Médine ?",
+     "choix": [
+      "Ṭāʾif",
+      "Najrān",
+      "Khaybar",
+      "Yathrib"
+     ],
+     "bonne": 3,
+     "explication": "C'est une oasis au nord de La Mecque.",
+     "source": "Document « Cours 2 », p. 2"
+    },
+    {
+     "question": "Que désigne al-jahl dans son sens premier ?",
+     "choix": [
+      "Le désert",
+      "La tribu",
+      "L'ignorance",
+      "Le pèlerinage"
+     ],
+     "bonne": 2,
+     "explication": "C'est aussi une manière d'agir sans discernement.",
+     "source": "Document « Cours 2 », p. 1"
+    },
+    {
+     "question": "À quel clan de Quraysh le Prophète ﷺ appartient-il ?",
+     "choix": [
+      "Banū Taym",
+      "Banū Hāshim",
+      "Banū Ḥanīfa",
+      "Banū Asad"
+     ],
+     "bonne": 1,
+     "explication": "Hāshim est fils de ʿAbd Manāf.",
+     "source": "Document « Cours 2 », p. 6"
+    },
+    {
+     "question": "Que désigne qabīla ?",
+     "choix": [
+      "Le clan proche",
+      "La généalogie",
+      "Le chef",
+      "La tribu"
+     ],
+     "bonne": 3,
+     "explication": "Le clan ou la parenté proche se dit ʿashīra.",
+     "source": "Document « Cours 2 », p. 5"
+    },
+    {
+     "question": "Que devient la solidarité tribale avec l'islam ?",
+     "choix": [
+      "Elle reste, mais ne soutient plus l'injustice",
+      "Elle est supprimée",
+      "Elle ne change pas",
+      "Elle remplace la foi"
+     ],
+     "bonne": 0,
+     "explication": "C'est l'injustice commise en son nom qui est combattue.",
+     "source": "Document « Cours 2 », p. 6"
+    }
+   ]
+  },
+  {
+   "id": "histoire-3-la-mecque-et-les-croyances",
+   "titre": "Quiz 3 : La Mecque et les croyances",
+   "questions": [
+    {
+     "question": "Quelle est la définition de la ḥanīfiyya ?",
+     "choix": [
+      "La religion de l'Empire sassanide",
+      "Une branche du christianisme",
+      "Le monothéisme associé à Ibrāhīm",
+      "Le culte de Hubal"
+     ],
+     "bonne": 2,
+     "explication": "Reconnaître Allah seul et rejeter l'association.",
+     "source": "Document « Cours 3 », p. 6"
+    },
+    {
+     "question": "Quelle tribu s'installe près de Zamzam et contrôle d'abord La Mecque ?",
+     "choix": [
+      "Jurhum",
+      "Quraysh",
+      "Khuzāʿa",
+      "Aws"
+     ],
+     "bonne": 0,
+     "explication": "Khuzāʿa prend ensuite le contrôle.",
+     "source": "Document « Cours 3 », p. 3"
+    },
+    {
+     "question": "Qui organise Quraysh à La Mecque ?",
+     "choix": [
+      "Abraha",
+      "Quṣayy ibn Kilāb",
+      "Hāshim",
+      "ʿAbd al-Muṭṭalib"
+     ],
+     "bonne": 1,
+     "explication": "Il regroupe les clans autour du sanctuaire.",
+     "source": "Document « Cours 3 », p. 4"
+    },
+    {
+     "question": "Quelle idole n'est pas nommée dans le Coran ?",
+     "choix": [
+      "Hubal",
+      "Al-Lāt",
+      "Al-ʿUzzā",
+      "Manāt"
+     ],
+     "bonne": 0,
+     "explication": "Elle est associée particulièrement à la Kaʿba.",
+     "source": "Document « Cours 3 », p. 7"
+    },
+    {
+     "question": "Comment certains polythéistes justifiaient-ils leurs idoles ?",
+     "choix": [
+      "Elles avaient créé le monde",
+      "Elles remplaçaient les anges",
+      "Elles étaient de simples décorations",
+      "Elles les rapprochaient d'Allah"
+     ],
+     "bonne": 3,
+     "explication": "Coran, 39 : 3.",
+     "source": "Document « Cours 3 », p. 8"
+    },
+    {
+     "question": "Que désigne al-Ḥaram ?",
+     "choix": [
+      "L'édifice de la Kaʿba",
+      "La cité entière et ses marchés",
+      "Le puits de Zamzam",
+      "Le territoire sacré de La Mecque"
+     ],
+     "bonne": 3,
+     "explication": "La Kaʿba est al-Bayt al-Ḥarām, la Maison sacrée.",
+     "source": "Document « Cours 3 », p. 2"
+    },
+    {
+     "question": "Quel rôle la tradition attribue-t-elle à ʿAmr ibn Luḥayy ?",
+     "choix": [
+      "La construction de la Kaʿba",
+      "L'organisation de Quraysh",
+      "La diffusion du culte des idoles",
+      "La découverte de Zamzam"
+     ],
+     "bonne": 2,
+     "explication": "Il est chef des Khuzāʿa.",
+     "source": "Document « Cours 3 », p. 6"
+    },
+    {
+     "question": "À quelle ville al-Lāt est-elle associée ?",
+     "choix": [
+      "Nakhla",
+      "Ṭāʾif",
+      "Yathrib",
+      "Najrān"
+     ],
+     "bonne": 1,
+     "explication": "Al-ʿUzzā est associée à Nakhla.",
+     "source": "Document « Cours 3 », p. 7"
+    }
+   ]
+  },
+  {
+   "id": "histoire-4-periode-prophetique",
+   "titre": "Quiz 4 : la période prophétique",
+   "questions": [
+    {
+     "question": "Quel arbitrage rend-il à trente-cinq ans ?",
+     "choix": [
+      "La pose de la Pierre Noire",
+      "Le partage de Zamzam",
+      "Le pacte de Hudaybiya",
+      "Le conflit entre Aws et Khazraj"
+     ],
+     "bonne": 0,
+     "explication": "Chaque chef tient une extrémité du manteau.",
+     "source": "Document « La vie du Prophète avant la Révélation », p. 3"
+    },
+    {
+     "question": "Pourquoi « l'année de la tristesse » ?",
+     "choix": [
+      "La défaite de Uhud",
+      "Le départ de La Mecque",
+      "La mort de ʿAbd al-Muṭṭalib",
+      "La mort de Khadīja et d'Abū Ṭālib"
+     ],
+     "bonne": 3,
+     "explication": "ʿĀm al-Ḥuzn, vers 619.",
+     "source": "Document « Cours 4 », p. 3"
+    },
+    {
+     "question": "Qui sont les Anṣār ?",
+     "choix": [
+      "Les émigrés de La Mecque",
+      "Les musulmans de Médine qui accueillent les émigrés",
+      "Les chefs de Quraysh",
+      "Les récitateurs du Coran"
+     ],
+     "bonne": 1,
+     "explication": "Les émigrés sont les Muhājirūn.",
+     "source": "Document « Cours 4 », p. 3"
+    },
+    {
+     "question": "Que reconnaît Ouaraqā dans le récit ?",
+     "choix": [
+      "Un rêve ordinaire",
+      "Le moine Bahîra",
+      "La fin des temps",
+      "Le Namous qui visitait Moïse"
+     ],
+     "bonne": 3,
+     "explication": "Il annonce aussi que son peuple le chassera.",
+     "source": "Document « La révélation », p. 2"
+    },
+    {
+     "question": "De quand à quand s'étend la période prophétique ?",
+     "choix": [
+      "De 571 à 610",
+      "De 622 à 661",
+      "De 610 à 632",
+      "De 632 à 661"
+     ],
+     "bonne": 2,
+     "explication": "Environ vingt-trois années.",
+     "source": "Document « Cours 4 », p. 1"
+    },
+    {
+     "question": "Quelle sourate contient les premiers versets révélés ?",
+     "choix": [
+      "Al-Fātiḥa",
+      "Al-ʿAlaq",
+      "Yā-Sīn",
+      "Al-Naṣr"
+     ],
+     "bonne": 1,
+     "explication": "« Lis au nom de ton Seigneur qui a créé. »",
+     "source": "Document « Cours 4 », p. 2"
+    },
+    {
+     "question": "Que se passe-t-il en 615 ?",
+     "choix": [
+      "L'année de la tristesse",
+      "L'Hégire",
+      "La première émigration en Abyssinie",
+      "La bataille de Badr"
+     ],
+     "bonne": 2,
+     "explication": "Le boycott vient ensuite, vers 616 à 619.",
+     "source": "Document « Cours 4 », p. 3"
+    }
+   ]
+  },
+  {
+   "id": "histoire-5-abu-bakr",
+   "titre": "Quiz 5 : la succession et le califat d'Abū Bakr",
+   "questions": [
+    {
+     "question": "Qu'est-ce que la bayʿa ?",
+     "choix": [
+      "Une élection moderne",
+      "Un héritage familial",
+      "Un engagement d'allégeance",
+      "Un impôt"
+     ],
+     "bonne": 2,
+     "explication": "Elle est donnée à la Saqīfa, puis publiquement à Médine.",
+     "source": "Document « La question de la succession », p. 3"
+    },
+    {
+     "question": "Où est tué Musaylima ?",
+     "choix": [
+      "À Yamāma",
+      "À Buzākha",
+      "À Ajnadayn",
+      "À Badr"
+     ],
+     "bonne": 0,
+     "explication": "Dans un espace appelé « le jardin de la mort ».",
+     "source": "Document « Préserver l'unité », p. 3"
+    },
+    {
+     "question": "Que répond Abū Bakr au sujet de la zakāt ?",
+     "choix": [
+      "Elle devient facultative",
+      "Elle est reportée d'un an",
+      "Il combattra celui qui la distingue de la prière",
+      "Elle ira aux chefs de tribus"
+     ],
+     "bonne": 2,
+     "explication": "« La zakāt est un droit attaché aux biens. »",
+     "source": "Document « Le refus de la zakāt », p. 1"
+    },
+    {
+     "question": "Qui propose de rassembler le Coran ?",
+     "choix": [
+      "ʿAlī",
+      "Zayd ibn Thābit",
+      "ʿUthmān",
+      "ʿUmar"
+     ],
+     "bonne": 3,
+     "explication": "Il s'inquiète des récitateurs morts à Yamāma.",
+     "source": "Document « Préserver l'unité », p. 3"
+    },
+    {
+     "question": "Où les Anṣār se réunissent-ils ?",
+     "choix": [
+      "À Ṣafā",
+      "À la Saqīfa des Banū Sāʿida",
+      "À Ḥudaybiyya",
+      "À Yamāma"
+     ],
+     "bonne": 1,
+     "explication": "Abū Bakr, ʿUmar et Abū ʿUbayda les rejoignent.",
+     "source": "Document « La question de la succession », p. 2"
+    },
+    {
+     "question": "À qui Abū Bakr confie-t-il ce travail ?",
+     "choix": [
+      "Khālid ibn al-Walīd",
+      "Zayd ibn Thābit",
+      "Usāma ibn Zayd",
+      "Ḥafṣa"
+     ],
+     "bonne": 1,
+     "explication": "Il était scribe de la Révélation.",
+     "source": "Document « Préserver l'unité », p. 4"
+    },
+    {
+     "question": "Chez qui les feuillets passent-ils après ʿUmar ?",
+     "choix": [
+      "Chez ʿĀʾisha",
+      "Chez sa fille Ḥafṣa",
+      "Chez ʿAlī",
+      "Chez Khālid ibn al-Walīd"
+     ],
+     "bonne": 1,
+     "explication": "ʿUthmān s'en servira pour les copies de référence.",
+     "source": "Document « Préserver l'unité », p. 4"
+    },
+    {
+     "question": "Que se termine-t-il avec la mort du Prophète ﷺ ?",
+     "choix": [
+      "La prophétie et la révélation",
+      "La communauté",
+      "La direction collective",
+      "La zakāt"
+     ],
+     "bonne": 0,
+     "explication": "La direction de la communauté doit continuer.",
+     "source": "Document « Succession et naissance du califat », p. 2"
+    },
+    {
+     "question": "Où est ʿAlī pendant la Saqīfa ?",
+     "choix": [
+      "En expédition avec Usāma",
+      "Au Yémen",
+      "Parmi les orateurs",
+      "Occupé par les funérailles du Prophète ﷺ"
+     ],
+     "bonne": 3,
+     "explication": "Comme plusieurs membres des Banū Hāshim.",
+     "source": "Document « La question de la succession », p. 3"
+    },
+    {
+     "question": "Combien d'années dure le califat d'Abū Bakr ?",
+     "choix": [
+      "Deux",
+      "Cinq",
+      "Dix",
+      "Douze"
+     ],
+     "bonne": 0,
+     "explication": "De 11 à 13 H, soit 632 à 634.",
+     "source": "Document « Préserver l'unité », p. 5"
+    }
+   ]
+  }
+ ],
+ "themes": {
+  "2026-09-13-1430": {
+   "theme": "Programme, méthode et premiers repères",
+   "fiche": "histoire-ia-01"
+  },
+  "2026-09-20-1430": {
+   "theme": "La période de la Jāhiliyyah",
+   "fiche": "histoire-ia-02"
+  },
+  "2026-09-27-1430": {
+   "theme": "La société arabe et La Mecque avant l'islam",
+   "fiche": "histoire-ia-03"
+  },
+  "2026-10-04-1430": {
+   "theme": "La révélation et la période prophétique",
+   "fiche": "histoire-ia-04"
+  },
+  "2026-10-11-1430": {
+   "theme": "La période médinoise : la communauté et les événements",
+   "fiche": "histoire-ia-05"
+  },
+  "2026-10-18-1430": {
+   "theme": "De la conquête de La Mecque aux derniers jours du Prophète ﷺ",
+   "fiche": "histoire-ia-06"
+  },
+  "2026-10-25-1430": {
+   "theme": "Le décès du Prophète ﷺ et la transition vers le califat",
+   "fiche": "histoire-ia-07"
+  },
+  "2026-11-08-1430": {
+   "theme": "La succession et la naissance du califat : premières notions",
+   "fiche": "histoire-ia-08"
+  },
+  "2026-11-15-1430": {
+   "theme": "La Saqīfa, la bayʿa et les conceptions du califat",
+   "fiche": "histoire-ia-09"
+  },
+  "2026-11-22-1430": {
+   "theme": "Le califat d'Abou Bakr aṣ-Ṣiddīq",
+   "fiche": "histoire-ia-10"
+  },
+  "2026-11-29-1430": {
+   "theme": "Les premières réalisations d'Abu Bakr",
+   "fiche": "histoire-ia-11"
+  },
+  "2026-12-06-1430": {
+   "theme": "La première compilation du Coran",
+   "fiche": "histoire-ia-12"
+  },
+  "2026-12-13-1430": {
+   "theme": "Du rassemblement du Coran à la succession de ʿUmar",
+   "fiche": "histoire-ia-13"
+  }
+ },
+ "devoirs": []
+}
